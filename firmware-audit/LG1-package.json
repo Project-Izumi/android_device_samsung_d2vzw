@@ -1,0 +1,83 @@
+{
+  "file": "I535VRALG1_I535VZWALG1_743127_REV09_user_low_ship.tar.md5",
+  "size": 1241559140,
+  "sha256": "0092e09275aedcbf3a7ec471a5cd7edad5e6bfc21d567ad2c22d439725dd1733",
+  "odin_md5": "8e4678ce25611184c89d30b934f45649",
+  "odin_md5_verified": true,
+  "authenticity_verified": false,
+  "members": [
+    {
+      "name": "sbl1.mbn",
+      "size": 94992,
+      "type": "0",
+      "sha256": "ad3300ed93aaa25efee41d43505f7314326ca1822eb634478b3abebfc86ad042"
+    },
+    {
+      "name": "sbl2.mbn",
+      "size": 129736,
+      "type": "0",
+      "sha256": "00b0ea19c8d7fa5ff63284ee5e75499841649364e5f29e90a6f36842d9ee5e39"
+    },
+    {
+      "name": "sbl3.mbn",
+      "size": 291348,
+      "type": "0",
+      "sha256": "83e429d633bf66f14c6b74aafb2c109de5b767debff21665307be262075ecd22"
+    },
+    {
+      "name": "aboot.mbn",
+      "size": 1213536,
+      "type": "0",
+      "sha256": "9643ac838b5dae5d5cc5bfc296acfbb4eaf31ae85a18b19a36a504fa9a3d41db"
+    },
+    {
+      "name": "rpm.mbn",
+      "size": 136756,
+      "type": "0",
+      "sha256": "8a4bac51810dbf80a5294be150d764c6798cf944b1292068d854412403472b84"
+    },
+    {
+      "name": "tz.mbn",
+      "size": 187192,
+      "type": "0",
+      "sha256": "ef905fc0ea2c08479dbbdd7bed843d7dbbbeac4c250e9677f5641c2b37afb777"
+    },
+    {
+      "name": "boot.img",
+      "size": 5712128,
+      "type": "0",
+      "sha256": "6d59565038dcbdc507d4b8f26b59676098004e27f6f3e7a40ba50aacf5d4edcd"
+    },
+    {
+      "name": "recovery.img",
+      "size": 6404352,
+      "type": "0",
+      "sha256": "85aefc0a623f64ec3addebf733ea349481a3d162fec98c82a2520a419447a225"
+    },
+    {
+      "name": "system.img.ext4",
+      "size": 1144648428,
+      "type": "0",
+      "sha256": "9439e779c634626adb7645c0b771017e9782b8fb75cad71d46eb6fb211375a51"
+    },
+    {
+      "name": "persist.img.ext4",
+      "size": 4378760,
+      "type": "0",
+      "sha256": "030558aefc3c6cdb8d2694a56ba6ea7a293fd023da9e1aba38f5276439b5e6e7"
+    },
+    {
+      "name": "NON-HLOS.bin",
+      "size": 43534080,
+      "type": "0",
+      "sha256": "c9095b550cefe597766c0d978545b59d91b2abbc561ae4f3cabf196eded9278c"
+    },
+    {
+      "name": "cache.img.ext4",
+      "size": 34808232,
+      "type": "0",
+      "sha256": "6e63ee25e244100da3b5a2680692064553bd012c1890ab0a39021a26a54a195f"
+    }
+  ],
+  "note": "Checksums establish integrity, not provenance or flashing safety. No archive members were executed or extracted."
+}

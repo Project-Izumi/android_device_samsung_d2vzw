@@ -15,7 +15,16 @@ Contains sbl2, sbl3, aboot, rpm, tz, boot, recovery, system, NON-HLOS.bin and
 cache. No sbl1 or persist member occurs in this particular MF1 archive.
 The modem image is 43042560 bytes.
 
-Both are complete factory packages, not modem-only installers. Neither contains
+NE1: ALL_VZW_I535VRUDNE1_I535VZWDNE1_1542239_REV09_user_low_ship.tar.md5
+SHA256 2e29873d4e3c834cfcd42d43f90a10f7f20334849f73bd2ba64b1a73eeb5a18f
+Odin MD5 4579e1dfa59bd087b95a547efc56461d: verified.
+System fingerprint: Verizon/d2vzw/d2vzw:4.4.2/KOT49H/I535VRUDNE1:user/release-keys
+Contains aboot, sbl1, sbl2, sbl3, rpm, tz, boot, recovery, system, persist,
+NON-HLOS.bin and cache. The modem-partition payload is 43681536 bytes.
+This full NE1 package includes bootloader components beyond the owner's ceiling.
+It is not an approved flashing candidate.
+
+All three are complete factory packages, not modem-only installers. None contains
 a PIT or recovery update script. Odin selects destinations using its protocol
 and the device's partition table; archive names alone do not prove the current
 device's capacities or authorize flashing. LG1 additionally includes persist.
@@ -45,7 +54,12 @@ records/firmware-audit/{LG1,MF1}-userspace.json. Stock files are preserved local
 under out/firmware-audit/{LG1,MF1}/system-files for dependency analysis.
 
 NE1 modem-only use with a pre-4.3 unlocked bootloader is still under
-investigation. Neither the above inventories nor MF1 library matches establish
-that compatibility. Await the exact NE1 package, identify its modem payload,
-and inspect any proposed installer before recommending it. The MF1 bootloader
+investigation. Neither the above inventories nor library matches establish
+that compatibility. The exact NE1 package has now been inspected and its
+NON-HLOS.bin isolated locally; it is distinct from aboot/sbl/tz/rpm. No modem-only
+installer has been built or approved. Note that NON-HLOS is a filesystem image
+containing additional peripheral/secure-app firmware, not merely one cellular
+modem executable (the MF1 image also contains dsps, q6, vidc and tzapps files).
+Review compatibility of the relevant payloads before recommending an installer.
+The MF1 bootloader
 ceiling and ban on firmware writes by the Izumi ROM installer remain in force.

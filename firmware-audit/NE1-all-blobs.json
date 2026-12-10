@@ -1,0 +1,1910 @@
+{
+  "label": "NE1",
+  "stock_regular_files": 2531,
+  "stock_symlinks": [
+    "/lib/libGLESv3.so",
+    "/fonts/DroidSans-Bold.ttf",
+    "/fonts/DroidSans.ttf",
+    "/etc/firmware/wcd9310/wcd9310_anc.bin",
+    "/etc/firmware/wcd9310/wcd9310_mbhc.bin",
+    "/bin/cat",
+    "/bin/chcon",
+    "/bin/chmod",
+    "/bin/chown",
+    "/bin/clear",
+    "/bin/cmp",
+    "/bin/cp",
+    "/bin/date",
+    "/bin/dd",
+    "/bin/df",
+    "/bin/dmesg",
+    "/bin/du",
+    "/bin/freshsebool",
+    "/bin/getenforce",
+    "/bin/getevent",
+    "/bin/getprop",
+    "/bin/getsebool",
+    "/bin/grep",
+    "/bin/hd",
+    "/bin/id",
+    "/bin/ifconfig",
+    "/bin/iftop",
+    "/bin/insmod",
+    "/bin/ioctl",
+    "/bin/ionice",
+    "/bin/kill",
+    "/bin/ln",
+    "/bin/load_policy",
+    "/bin/log",
+    "/bin/ls",
+    "/bin/lsmod",
+    "/bin/lsof",
+    "/bin/md5",
+    "/bin/mkdir",
+    "/bin/mkswap",
+    "/bin/mount",
+    "/bin/mv",
+    "/bin/nandread",
+    "/bin/netstat",
+    "/bin/newfs_msdos",
+    "/bin/notify",
+    "/bin/printenv",
+    "/bin/ps",
+    "/bin/readlink",
+    "/bin/renice",
+    "/bin/restorecon",
+    "/bin/rm",
+    "/bin/rmdir",
+    "/bin/rmmod",
+    "/bin/route",
+    "/bin/runcon",
+    "/bin/schedtop",
+    "/bin/sendevent",
+    "/bin/setconsole",
+    "/bin/setenforce",
+    "/bin/setprop",
+    "/bin/setsebool",
+    "/bin/sh",
+    "/bin/sleep",
+    "/bin/smd",
+    "/bin/start",
+    "/bin/stop",
+    "/bin/swapoff",
+    "/bin/swapon",
+    "/bin/sync",
+    "/bin/top",
+    "/bin/touch",
+    "/bin/umount",
+    "/bin/uptime",
+    "/bin/vmstat",
+    "/bin/watchprops",
+    "/bin/wipe"
+  ],
+  "hashed_stock_files": 145,
+  "counts": {
+    "exact_same_path": 86,
+    "exact_after_audioserver_adaptation": 1,
+    "build_timestamp_only": 2,
+    "different": 11,
+    "no_counterpart_found": 13,
+    "exact_other_path": 1
+  },
+  "blobs": [
+    {
+      "vendor_path": "d2vzw/proprietary/lib/libril.so",
+      "vendor_sha256": "e7131811958fd7af49326c18f60621124b21af7e81ed89cb0f8ec5ca468725c6",
+      "vendor_bytes": 53660,
+      "exact_stock_paths": [
+        "/lib/libril.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libril.so",
+          "bytes": 53660,
+          "inode": 1796,
+          "sha256": "e7131811958fd7af49326c18f60621124b21af7e81ed89cb0f8ec5ca468725c6"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2vzw/proprietary/lib/libsec-ril.so",
+      "vendor_sha256": "09c74ce4e3d4aca46df68ba379e724b94799f6061e2c23ccee94cd0265855a1e",
+      "vendor_bytes": 2586596,
+      "exact_stock_paths": [],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libsec-ril.so",
+          "bytes": 2586596,
+          "inode": 1817,
+          "sha256": "57e96f6661022f070f915b6903efe96940aaf6f9e0e4f6ffdc7a2a4f2098db1c",
+          "differing_bytes": 6
+        }
+      ],
+      "status": "exact_after_audioserver_adaptation"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/bin/ds_fmc_appd",
+      "vendor_sha256": "1a72c23fc26b272f14597be7ca6c981f8524ecc418e5163879a050932c2073a8",
+      "vendor_bytes": 58776,
+      "exact_stock_paths": [
+        "/bin/ds_fmc_appd"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/bin/ds_fmc_appd",
+          "bytes": 58776,
+          "inode": 356,
+          "sha256": "1a72c23fc26b272f14597be7ca6c981f8524ecc418e5163879a050932c2073a8"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/bin/efsks",
+      "vendor_sha256": "300ea4a4bbb9eec065ec7f26c319729edb7575a2fa21b0f4da745cb28281af66",
+      "vendor_bytes": 12108,
+      "exact_stock_paths": [],
+      "stock_counterparts": [
+        {
+          "path": "/bin/efsks",
+          "bytes": 12108,
+          "inode": 363,
+          "sha256": "0e4ccfdfb1dad3ea36b04c37e0c5344e3d2a78fecfbea95f6e4d805aa925d7ee",
+          "differing_bytes": 6,
+          "stock_build_timestamps": [
+            "May 20 2014 00:27:24"
+          ],
+          "vendor_build_timestamps": [
+            "May 27 2014 18:42:25"
+          ]
+        }
+      ],
+      "status": "build_timestamp_only"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/bin/irsc_util",
+      "vendor_sha256": "5b74fc725799632e9f3ba9187156ff6cd5c146f337dd67bbacf30610cbbabe08",
+      "vendor_bytes": 5284,
+      "exact_stock_paths": [
+        "/bin/irsc_util"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/bin/irsc_util",
+          "bytes": 5284,
+          "inode": 401,
+          "sha256": "5b74fc725799632e9f3ba9187156ff6cd5c146f337dd67bbacf30610cbbabe08"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/bin/ks",
+      "vendor_sha256": "b14766a28008b9f17d55834a24cdaf8730e6d241b72a22246e4ed2eb3264a0e3",
+      "vendor_bytes": 34420,
+      "exact_stock_paths": [
+        "/bin/ks"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/bin/ks",
+          "bytes": 34420,
+          "inode": 405,
+          "sha256": "b14766a28008b9f17d55834a24cdaf8730e6d241b72a22246e4ed2eb3264a0e3"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/bin/mm-qcamera-daemon",
+      "vendor_sha256": "a81fbcaf6302f3ea45c78b0bfa83625362e766fc5ed25b1f4761bc94adf68a0d",
+      "vendor_bytes": 474396,
+      "exact_stock_paths": [
+        "/bin/mm-qcamera-daemon"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/bin/mm-qcamera-daemon",
+          "bytes": 474396,
+          "inode": 435,
+          "sha256": "a81fbcaf6302f3ea45c78b0bfa83625362e766fc5ed25b1f4761bc94adf68a0d"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/bin/mpdecision",
+      "vendor_sha256": "38997a0c77f9e1d13c2c6a044cd883555280a9cf552ecf77e071fab38ec4d1fe",
+      "vendor_bytes": 47416,
+      "exact_stock_paths": [],
+      "stock_counterparts": [
+        {
+          "path": "/bin/mpdecision",
+          "bytes": 43076,
+          "inode": 441,
+          "sha256": "57330aa50932297cb9a4791707d6ef7741267f7cc3c56ff4f05b497c558738f4"
+        }
+      ],
+      "status": "different"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/bin/qcks",
+      "vendor_sha256": "cc399ff9b5d475f215eb6bf24b49e4a0a948ccc5036b59849c82977d38bd9d0a",
+      "vendor_bytes": 28080,
+      "exact_stock_paths": [],
+      "stock_counterparts": [
+        {
+          "path": "/bin/qcks",
+          "bytes": 28080,
+          "inode": 465,
+          "sha256": "e9f82ed6c199c9706c9162fb6983ec458de2f922998f9a6f21029d150331d899",
+          "differing_bytes": 6,
+          "stock_build_timestamps": [
+            "May 20 2014 00:27:33"
+          ],
+          "vendor_build_timestamps": [
+            "May 27 2014 18:42:34"
+          ]
+        }
+      ],
+      "status": "build_timestamp_only"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/bin/qmiproxy",
+      "vendor_sha256": "457d6389ebc9e6bddfa03b436bffcc121df637dba7db7248da104b9a9001b57c",
+      "vendor_bytes": 166944,
+      "exact_stock_paths": [
+        "/bin/qmiproxy"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/bin/qmiproxy",
+          "bytes": 166944,
+          "inode": 466,
+          "sha256": "457d6389ebc9e6bddfa03b436bffcc121df637dba7db7248da104b9a9001b57c"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/bin/qmuxd",
+      "vendor_sha256": "6cc16e802b865c7d245886d1f3dd843890be5debf87ae283865f251d22afe552",
+      "vendor_bytes": 60184,
+      "exact_stock_paths": [
+        "/bin/qmuxd"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/bin/qmuxd",
+          "bytes": 60184,
+          "inode": 467,
+          "sha256": "6cc16e802b865c7d245886d1f3dd843890be5debf87ae283865f251d22afe552"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/bin/radish",
+      "vendor_sha256": "c6fb35e156e4101900e3e1b3e14db5088c74e237d54dc6de73eaf76ba8f85164",
+      "vendor_bytes": 30024,
+      "exact_stock_paths": [
+        "/bin/radish"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/bin/radish",
+          "bytes": 30024,
+          "inode": 474,
+          "sha256": "c6fb35e156e4101900e3e1b3e14db5088c74e237d54dc6de73eaf76ba8f85164"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/bin/rild",
+      "vendor_sha256": "c18996ee3cd979a3573981315c040d8e32e2e82dff9b70aeb1237994e42ed181",
+      "vendor_bytes": 9492,
+      "exact_stock_paths": [
+        "/bin/rild"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/bin/rild",
+          "bytes": 9492,
+          "inode": 480,
+          "sha256": "c18996ee3cd979a3573981315c040d8e32e2e82dff9b70aeb1237994e42ed181"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/bin/rmt_storage",
+      "vendor_sha256": "08a782a682da423ca0ce78882185a4d337517cb7a7cd75c6d21c41248177f7f5",
+      "vendor_bytes": 27836,
+      "exact_stock_paths": [],
+      "stock_counterparts": [
+        {
+          "path": "/bin/rmt_storage",
+          "bytes": 19336,
+          "inode": 484,
+          "sha256": "9140c656dd9f25630cb34c34cdd128c2f02c09beb459a0c9c2a5cdc8d9b5bbf6"
+        }
+      ],
+      "status": "different"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/cameradata/SlimISP_BH.bin",
+      "vendor_sha256": "a81d44c1132e42045c25469bcc8f77186498d50490a3ac2671e0e7c56e0af74e",
+      "vendor_bytes": 377056,
+      "exact_stock_paths": [],
+      "stock_counterparts": [],
+      "status": "no_counterpart_found"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/cameradata/SlimISP_GC.bin",
+      "vendor_sha256": "c5664125ed27d96cecdd428ab95d2f6f940063bc7c4029fdab3d3b969513339f",
+      "vendor_bytes": 373220,
+      "exact_stock_paths": [
+        "/cameradata/SlimISP_GC.bin"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/cameradata/SlimISP_GC.bin",
+          "bytes": 373220,
+          "inode": 555,
+          "sha256": "c5664125ed27d96cecdd428ab95d2f6f940063bc7c4029fdab3d3b969513339f"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/cameradata/SlimISP_GD.bin",
+      "vendor_sha256": "8f5d53c3c21b065c973caccdc6a6bb8c589f0bc4dcb80c5da1350cb38df19f1f",
+      "vendor_bytes": 373104,
+      "exact_stock_paths": [
+        "/cameradata/SlimISP_GD.bin"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/cameradata/SlimISP_GD.bin",
+          "bytes": 373104,
+          "inode": 556,
+          "sha256": "8f5d53c3c21b065c973caccdc6a6bb8c589f0bc4dcb80c5da1350cb38df19f1f"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/cameradata/SlimISP_GE.bin",
+      "vendor_sha256": "582382babe6bbaf0f4e300022134a56a1892a6b697351e92f75c45c485fd6fdc",
+      "vendor_bytes": 369852,
+      "exact_stock_paths": [
+        "/cameradata/SlimISP_GE.bin"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/cameradata/SlimISP_GE.bin",
+          "bytes": 369852,
+          "inode": 557,
+          "sha256": "582382babe6bbaf0f4e300022134a56a1892a6b697351e92f75c45c485fd6fdc"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/cameradata/SlimISP_GH.bin",
+      "vendor_sha256": "8346a935081839c71701c65e011a1ace75b40ca6d4bbb721502d09b6d0540e2c",
+      "vendor_bytes": 377056,
+      "exact_stock_paths": [],
+      "stock_counterparts": [],
+      "status": "no_counterpart_found"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/cameradata/SlimISP_GK.bin",
+      "vendor_sha256": "05ce013ca3b0bede533ad18cff3d732f30e26c9c69b2e617ccf97ce7f6c88018",
+      "vendor_bytes": 374784,
+      "exact_stock_paths": [],
+      "stock_counterparts": [],
+      "status": "no_counterpart_found"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/cameradata/SlimISP_JH.bin",
+      "vendor_sha256": "2218a6c55979050a0b4f44889b5508878b7b18fa46c54f3a4bdee3a9d61618e5",
+      "vendor_bytes": 377056,
+      "exact_stock_paths": [],
+      "stock_counterparts": [],
+      "status": "no_counterpart_found"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/cameradata/SlimISP_PH.bin",
+      "vendor_sha256": "8ae9af555bdb6b1fbec122425ff810a17f672cd2d98f291af2bb521f0c300b6b",
+      "vendor_bytes": 377056,
+      "exact_stock_paths": [],
+      "stock_counterparts": [],
+      "status": "no_counterpart_found"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/cameradata/SlimISP_WH.bin",
+      "vendor_sha256": "fd524b4178db49e1cbaaf59660ef1974e3e5b993120aeed5bda7f4d4fcf36d3c",
+      "vendor_bytes": 377056,
+      "exact_stock_paths": [],
+      "stock_counterparts": [],
+      "status": "no_counterpart_found"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/cameradata/SlimISP_ZC.bin",
+      "vendor_sha256": "25bc912d3fc318ae64831e58e9045ac51205dfe20a80f4d00ac01faf76ed5f83",
+      "vendor_bytes": 368772,
+      "exact_stock_paths": [
+        "/cameradata/SlimISP_ZC.bin"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/cameradata/SlimISP_ZC.bin",
+          "bytes": 368772,
+          "inode": 558,
+          "sha256": "25bc912d3fc318ae64831e58e9045ac51205dfe20a80f4d00ac01faf76ed5f83"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/cameradata/SlimISP_ZD.bin",
+      "vendor_sha256": "353c19b74bd613389d715840eac71a51e43e25263a05114c089cfeebb15dddd5",
+      "vendor_bytes": 379936,
+      "exact_stock_paths": [
+        "/cameradata/SlimISP_ZD.bin"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/cameradata/SlimISP_ZD.bin",
+          "bytes": 379936,
+          "inode": 559,
+          "sha256": "353c19b74bd613389d715840eac71a51e43e25263a05114c089cfeebb15dddd5"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/cameradata/SlimISP_ZE.bin",
+      "vendor_sha256": "32c6e427290add91a40d6fab21ac6c30ed2b09ea2bf85bb1950dd1c532773405",
+      "vendor_bytes": 365416,
+      "exact_stock_paths": [
+        "/cameradata/SlimISP_ZE.bin"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/cameradata/SlimISP_ZE.bin",
+          "bytes": 365416,
+          "inode": 560,
+          "sha256": "32c6e427290add91a40d6fab21ac6c30ed2b09ea2bf85bb1950dd1c532773405"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/cameradata/SlimISP_ZH.bin",
+      "vendor_sha256": "271194dd10d4863f8d78416a158ee4779f9313ed5744c2477f5f6266e92f7468",
+      "vendor_bytes": 384576,
+      "exact_stock_paths": [],
+      "stock_counterparts": [],
+      "status": "no_counterpart_found"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/cameradata/SlimISP_ZK.bin",
+      "vendor_sha256": "91aa98e807a5262fc4b1fdfbf77e41fbff428a6eb62dc91f3e440d75f0c0c9dc",
+      "vendor_bytes": 378496,
+      "exact_stock_paths": [],
+      "stock_counterparts": [],
+      "status": "no_counterpart_found"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/cameradata/SlimISP_ZM.bin",
+      "vendor_sha256": "4620769ace05cb3f8283f6860adead66e03b92b83eccb099abb414bbb84d894e",
+      "vendor_bytes": 386272,
+      "exact_stock_paths": [],
+      "stock_counterparts": [],
+      "status": "no_counterpart_found"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/cameradata/datapattern_420sp.yuv",
+      "vendor_sha256": "6bcddf97428b5c3afa82047b92e85a8dedc485840ed1098d7403532fdf07799c",
+      "vendor_bytes": 460800,
+      "exact_stock_paths": [
+        "/cameradata/datapattern_420sp.yuv"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/cameradata/datapattern_420sp.yuv",
+          "bytes": 460800,
+          "inode": 561,
+          "sha256": "6bcddf97428b5c3afa82047b92e85a8dedc485840ed1098d7403532fdf07799c"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/cameradata/datapattern_front_420sp.yuv",
+      "vendor_sha256": "f3481b9416d049115ec7f7cc5b9b01f5d35f075c7c2599cd96c7ab6045d64827",
+      "vendor_bytes": 259200,
+      "exact_stock_paths": [
+        "/cameradata/datapattern_front_420sp.yuv"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/cameradata/datapattern_front_420sp.yuv",
+          "bytes": 259200,
+          "inode": 562,
+          "sha256": "f3481b9416d049115ec7f7cc5b9b01f5d35f075c7c2599cd96c7ab6045d64827"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/etc/sec_config",
+      "vendor_sha256": "14a5e2599d2a23eb69f0a6e5752492bce3e1d53f30e7b65bcdbfa87f3dc295d4",
+      "vendor_bytes": 5282,
+      "exact_stock_paths": [],
+      "stock_counterparts": [
+        {
+          "path": "/etc/sec_config",
+          "bytes": 138,
+          "inode": 739,
+          "sha256": "05099f46142f3b808ebaf9f598753cd8c8d9a867716752cec6003829111bff8a"
+        }
+      ],
+      "status": "different"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/etc/wifi/bcmdhd_apsta.bin_b2",
+      "vendor_sha256": "2121623ad1d54f38359f7ae57963a7fe50f72da36a6920505d86d68c1901bb29",
+      "vendor_bytes": 313941,
+      "exact_stock_paths": [
+        "/etc/wifi/bcmdhd_apsta.bin_b2"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/etc/wifi/bcmdhd_apsta.bin_b2",
+          "bytes": 313941,
+          "inode": 970,
+          "sha256": "2121623ad1d54f38359f7ae57963a7fe50f72da36a6920505d86d68c1901bb29"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/etc/wifi/bcmdhd_mfg.bin_b2",
+      "vendor_sha256": "c9ffa228d4c850399adc0e16cd02de5816f66723b53b33b48e5adb4157ffb5f8",
+      "vendor_bytes": 432155,
+      "exact_stock_paths": [
+        "/etc/wifi/bcmdhd_mfg.bin_b2"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/etc/wifi/bcmdhd_mfg.bin_b2",
+          "bytes": 432155,
+          "inode": 971,
+          "sha256": "c9ffa228d4c850399adc0e16cd02de5816f66723b53b33b48e5adb4157ffb5f8"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/etc/wifi/bcmdhd_p2p.bin_b2",
+      "vendor_sha256": "c74b302f5ece52c8d4ab8ce0c09d62b022493e9fa41225b19ef6c222cb8d2a1d",
+      "vendor_bytes": 345227,
+      "exact_stock_paths": [
+        "/etc/wifi/bcmdhd_p2p.bin_b2"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/etc/wifi/bcmdhd_p2p.bin_b2",
+          "bytes": 345227,
+          "inode": 972,
+          "sha256": "c74b302f5ece52c8d4ab8ce0c09d62b022493e9fa41225b19ef6c222cb8d2a1d"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/etc/wifi/bcmdhd_sta.bin_b2",
+      "vendor_sha256": "214b14102303ed727ca53b9c78bfe91bd94f21a31e12533d9ed87f88d3fb8ed5",
+      "vendor_bytes": 347258,
+      "exact_stock_paths": [
+        "/etc/wifi/bcmdhd_sta.bin_b2"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/etc/wifi/bcmdhd_sta.bin_b2",
+          "bytes": 347258,
+          "inode": 973,
+          "sha256": "214b14102303ed727ca53b9c78bfe91bd94f21a31e12533d9ed87f88d3fb8ed5"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/etc/wifi/nvram_mfg.txt",
+      "vendor_sha256": "51fb492f8cb784d8f4dee25242114982a2f719f2687203d9de7f9cd42595500d",
+      "vendor_bytes": 2732,
+      "exact_stock_paths": [
+        "/etc/wifi/nvram_mfg.txt"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/etc/wifi/nvram_mfg.txt",
+          "bytes": 2732,
+          "inode": 975,
+          "sha256": "51fb492f8cb784d8f4dee25242114982a2f719f2687203d9de7f9cd42595500d"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/etc/wifi/nvram_mfg.txt_murata",
+      "vendor_sha256": "75f11c8b21d803941d325a767810294855ce5a78e78e1f8738a210e8b75d3cc3",
+      "vendor_bytes": 2070,
+      "exact_stock_paths": [
+        "/etc/wifi/nvram_mfg.txt_murata",
+        "/etc/wifi/nvram_mfg.txt_murata_b2"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/etc/wifi/nvram_mfg.txt_murata",
+          "bytes": 2070,
+          "inode": 976,
+          "sha256": "75f11c8b21d803941d325a767810294855ce5a78e78e1f8738a210e8b75d3cc3"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/etc/wifi/nvram_mfg.txt_murata_b2",
+      "vendor_sha256": "75f11c8b21d803941d325a767810294855ce5a78e78e1f8738a210e8b75d3cc3",
+      "vendor_bytes": 2070,
+      "exact_stock_paths": [
+        "/etc/wifi/nvram_mfg.txt_murata",
+        "/etc/wifi/nvram_mfg.txt_murata_b2"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/etc/wifi/nvram_mfg.txt_murata_b2",
+          "bytes": 2070,
+          "inode": 977,
+          "sha256": "75f11c8b21d803941d325a767810294855ce5a78e78e1f8738a210e8b75d3cc3"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/etc/wifi/nvram_mfg.txt_semcosh",
+      "vendor_sha256": "627bde570a441efca7a2af087ce7a0a32351f28d3c61e663c63c744ff205ee75",
+      "vendor_bytes": 2757,
+      "exact_stock_paths": [],
+      "stock_counterparts": [],
+      "status": "no_counterpart_found"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/etc/wifi/nvram_net.txt",
+      "vendor_sha256": "d8dd379c5de7fa86d54397c1fe03aeebb5d4085f0df2c285388eae7403fa386a",
+      "vendor_bytes": 2748,
+      "exact_stock_paths": [
+        "/etc/wifi/nvram_net.txt"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/etc/wifi/nvram_net.txt",
+          "bytes": 2748,
+          "inode": 978,
+          "sha256": "d8dd379c5de7fa86d54397c1fe03aeebb5d4085f0df2c285388eae7403fa386a"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/etc/wifi/nvram_net.txt_murata",
+      "vendor_sha256": "49abf02bf7f46204fe715ab281805d7ee7ba81fe55e40823e2d7f53c6575f61f",
+      "vendor_bytes": 2083,
+      "exact_stock_paths": [
+        "/etc/wifi/nvram_net.txt_murata",
+        "/etc/wifi/nvram_net.txt_murata_b2"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/etc/wifi/nvram_net.txt_murata",
+          "bytes": 2083,
+          "inode": 979,
+          "sha256": "49abf02bf7f46204fe715ab281805d7ee7ba81fe55e40823e2d7f53c6575f61f"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/etc/wifi/nvram_net.txt_murata_b2",
+      "vendor_sha256": "49abf02bf7f46204fe715ab281805d7ee7ba81fe55e40823e2d7f53c6575f61f",
+      "vendor_bytes": 2083,
+      "exact_stock_paths": [
+        "/etc/wifi/nvram_net.txt_murata",
+        "/etc/wifi/nvram_net.txt_murata_b2"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/etc/wifi/nvram_net.txt_murata_b2",
+          "bytes": 2083,
+          "inode": 980,
+          "sha256": "49abf02bf7f46204fe715ab281805d7ee7ba81fe55e40823e2d7f53c6575f61f"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/etc/wifi/nvram_net.txt_semcosh",
+      "vendor_sha256": "5df3ad42d1cffe72f8e06d6ebb5ed00a6dc22488e366a16bd24d855d8a55df8c",
+      "vendor_bytes": 2760,
+      "exact_stock_paths": [],
+      "stock_counterparts": [],
+      "status": "no_counterpart_found"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/hw/camera.vendor.msm8960.so",
+      "vendor_sha256": "786030e697464331fc8126e92546879839e7a38745ae055694e65ac141c83303",
+      "vendor_bytes": 202752,
+      "exact_stock_paths": [
+        "/lib/hw/camera.msm8960.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/hw/camera.msm8960.so",
+          "bytes": 202752,
+          "inode": 1393,
+          "sha256": "786030e697464331fc8126e92546879839e7a38745ae055694e65ac141c83303"
+        }
+      ],
+      "status": "exact_other_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/hw/sensors.msm8960.so",
+      "vendor_sha256": "87e29a7706b2b59de88296cd1e28289dd7791ce080125b199e04cd1b2e200154",
+      "vendor_bytes": 30476,
+      "exact_stock_paths": [],
+      "stock_counterparts": [
+        {
+          "path": "/lib/hw/sensors.msm8960.so",
+          "bytes": 21852,
+          "inode": 1403,
+          "sha256": "bc96c000a31a4614d593d772127456aed62fd72d4ea32e3126cb886e4b36e6ff"
+        }
+      ],
+      "status": "different"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libacdbloader.so",
+      "vendor_sha256": "0781b64fb9c9110b2bc1eae3731aef85de279787ac719422ed5d6dcb3579e64f",
+      "vendor_bytes": 25648,
+      "exact_stock_paths": [
+        "/lib/libacdbloader.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libacdbloader.so",
+          "bytes": 25648,
+          "inode": 1506,
+          "sha256": "0781b64fb9c9110b2bc1eae3731aef85de279787ac719422ed5d6dcb3579e64f"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libakmd.so",
+      "vendor_sha256": "6da72d5f3b36890d8da64779546fff333c3e211b8a24e98542d362e702ad5c19",
+      "vendor_bytes": 70065,
+      "exact_stock_paths": [
+        "/lib/libakmd.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libakmd.so",
+          "bytes": 70065,
+          "inode": 1508,
+          "sha256": "6da72d5f3b36890d8da64779546fff333c3e211b8a24e98542d362e702ad5c19"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libaudcal.so",
+      "vendor_sha256": "01df08d5b223fc17999b2abc3d57d89689f579124c3ab832b23812acdc622562",
+      "vendor_bytes": 1571080,
+      "exact_stock_paths": [],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libaudcal.so",
+          "bytes": 1736120,
+          "inode": 1529,
+          "sha256": "5f7389e21bbde41cc52174bc23c6c39c736564ab813af8e3229486688a4a6108"
+        }
+      ],
+      "status": "different"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libchromatix_s5k6a3yx_default_video.so",
+      "vendor_sha256": "5950d05449dfbed54f62f1adf80416bd960a51b29d7379a21413665288017d89",
+      "vendor_bytes": 59496,
+      "exact_stock_paths": [
+        "/lib/libchromatix_s5k6a3yx_default_video.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libchromatix_s5k6a3yx_default_video.so",
+          "bytes": 59496,
+          "inode": 1557,
+          "sha256": "5950d05449dfbed54f62f1adf80416bd960a51b29d7379a21413665288017d89"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libchromatix_s5k6a3yx_preview.so",
+      "vendor_sha256": "01d22522620d0cadee9c451f78e7f045cab1ff0ef1be99e9d98de8e92dd3ebce",
+      "vendor_bytes": 59496,
+      "exact_stock_paths": [
+        "/lib/libchromatix_s5k6a3yx_preview.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libchromatix_s5k6a3yx_preview.so",
+          "bytes": 59496,
+          "inode": 1558,
+          "sha256": "01d22522620d0cadee9c451f78e7f045cab1ff0ef1be99e9d98de8e92dd3ebce"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libchromatix_s5k6a3yx_smart_stay.so",
+      "vendor_sha256": "79e2adfc17eb33e6da16417e4053ca97e28676281b23fbcc6dad7b20af0d139c",
+      "vendor_bytes": 59496,
+      "exact_stock_paths": [
+        "/lib/libchromatix_s5k6a3yx_smart_stay.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libchromatix_s5k6a3yx_smart_stay.so",
+          "bytes": 59496,
+          "inode": 1559,
+          "sha256": "79e2adfc17eb33e6da16417e4053ca97e28676281b23fbcc6dad7b20af0d139c"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libchromatix_s5k6a3yx_vt.so",
+      "vendor_sha256": "a23b343c2a3e666e25a01913468179e5441ba6a763901d3de8f097a8f997c655",
+      "vendor_bytes": 59496,
+      "exact_stock_paths": [
+        "/lib/libchromatix_s5k6a3yx_vt.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libchromatix_s5k6a3yx_vt.so",
+          "bytes": 59496,
+          "inode": 1560,
+          "sha256": "a23b343c2a3e666e25a01913468179e5441ba6a763901d3de8f097a8f997c655"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libchromatix_s5k6a3yx_vt_hd.so",
+      "vendor_sha256": "f17fa91dba3cb944ba699bf0203e742d3494c7b4a34fa2fabb91be47d6e05b3c",
+      "vendor_bytes": 59496,
+      "exact_stock_paths": [
+        "/lib/libchromatix_s5k6a3yx_vt_hd.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libchromatix_s5k6a3yx_vt_hd.so",
+          "bytes": 59496,
+          "inode": 1561,
+          "sha256": "f17fa91dba3cb944ba699bf0203e742d3494c7b4a34fa2fabb91be47d6e05b3c"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libcsd-client.so",
+      "vendor_sha256": "f595038c2c0880b73ab44e7813aab404c2c340e83ddad25cdc772db8b58615b3",
+      "vendor_bytes": 50396,
+      "exact_stock_paths": [
+        "/lib/libcsd-client.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libcsd-client.so",
+          "bytes": 50396,
+          "inode": 1578,
+          "sha256": "f595038c2c0880b73ab44e7813aab404c2c340e83ddad25cdc772db8b58615b3"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libgemini.so",
+      "vendor_sha256": "40eb82acfdcd8185c153513bd0b61a5ac4736ab82615999f6d39fcb0d99eabbb",
+      "vendor_bytes": 26720,
+      "exact_stock_paths": [
+        "/lib/libgemini.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libgemini.so",
+          "bytes": 26720,
+          "inode": 1652,
+          "sha256": "40eb82acfdcd8185c153513bd0b61a5ac4736ab82615999f6d39fcb0d99eabbb"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libimage-jpeg-enc-omx-comp.so",
+      "vendor_sha256": "f24461024bf31ff3b278c1a259f056e46a758da44cbe9b08a1e8248044321848",
+      "vendor_bytes": 21640,
+      "exact_stock_paths": [
+        "/lib/libimage-jpeg-enc-omx-comp.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libimage-jpeg-enc-omx-comp.so",
+          "bytes": 21640,
+          "inode": 1672,
+          "sha256": "f24461024bf31ff3b278c1a259f056e46a758da44cbe9b08a1e8248044321848"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libinvensense_hal.so",
+      "vendor_sha256": "d0ce9c50922c1f9dc52cf99a2033121b69b8f2ec9a0dbc94564ad7a703c0ee73",
+      "vendor_bytes": 46724,
+      "exact_stock_paths": [],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libinvensense_hal.so",
+          "bytes": 29884,
+          "inode": 1677,
+          "sha256": "768cc8c64270fa284c922408b45bcd581d8e52750480d0f6e9fefff66996ad46"
+        }
+      ],
+      "status": "different"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libloc_api_v02.so",
+      "vendor_sha256": "5f55c34ea1101a212ca227ce471791b8eddfccd95d10df0bb9d1cb5c110ab129",
+      "vendor_bytes": 100376,
+      "exact_stock_paths": [
+        "/lib/libloc_api_v02.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libloc_api_v02.so",
+          "bytes": 100376,
+          "inode": 1699,
+          "sha256": "5f55c34ea1101a212ca227ce471791b8eddfccd95d10df0bb9d1cb5c110ab129"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libmllite.so",
+      "vendor_sha256": "f9144c616f6331eabcc880d4b56330ab4a8ed920180e499a8e5ee0b6d683a059",
+      "vendor_bytes": 295059,
+      "exact_stock_paths": [
+        "/lib/libmllite.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libmllite.so",
+          "bytes": 295059,
+          "inode": 1717,
+          "sha256": "f9144c616f6331eabcc880d4b56330ab4a8ed920180e499a8e5ee0b6d683a059"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libmlplatform.so",
+      "vendor_sha256": "fa5909bcb1a54770d3afb577bc093b293300c089c2c0c644d1b86c55c5699091",
+      "vendor_bytes": 17299,
+      "exact_stock_paths": [
+        "/lib/libmlplatform.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libmlplatform.so",
+          "bytes": 17299,
+          "inode": 1718,
+          "sha256": "fa5909bcb1a54770d3afb577bc093b293300c089c2c0c644d1b86c55c5699091"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libmmcamera_faceproc.so",
+      "vendor_sha256": "105372d1ce9b5f08cbe3b0d97de99e18357f25e93bdb8953c520d784840d74e1",
+      "vendor_bytes": 1101888,
+      "exact_stock_paths": [
+        "/lib/libmmcamera_faceproc.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libmmcamera_faceproc.so",
+          "bytes": 1101888,
+          "inode": 1725,
+          "sha256": "105372d1ce9b5f08cbe3b0d97de99e18357f25e93bdb8953c520d784840d74e1"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libmmcamera_frameproc.so",
+      "vendor_sha256": "4726e0462b611a6755a83fa6c956e40ea138c47073cae23593fd5a80d8a3f162",
+      "vendor_bytes": 83364,
+      "exact_stock_paths": [
+        "/lib/libmmcamera_frameproc.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libmmcamera_frameproc.so",
+          "bytes": 83364,
+          "inode": 1726,
+          "sha256": "4726e0462b611a6755a83fa6c956e40ea138c47073cae23593fd5a80d8a3f162"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libmmcamera_statsproc30.so",
+      "vendor_sha256": "db88f0817977aa80dd039c819fcc85227fb96742732f6410350561d51a7aa755",
+      "vendor_bytes": 71368,
+      "exact_stock_paths": [
+        "/lib/libmmcamera_statsproc30.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libmmcamera_statsproc30.so",
+          "bytes": 71368,
+          "inode": 1727,
+          "sha256": "db88f0817977aa80dd039c819fcc85227fb96742732f6410350561d51a7aa755"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libmmjpeg.so",
+      "vendor_sha256": "cc7837467042443fd8070a9243f0d95126380655432e21748de6ebde74a0594f",
+      "vendor_bytes": 213820,
+      "exact_stock_paths": [
+        "/lib/libmmjpeg.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libmmjpeg.so",
+          "bytes": 213820,
+          "inode": 1734,
+          "sha256": "cc7837467042443fd8070a9243f0d95126380655432e21748de6ebde74a0594f"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libmmstillomx.so",
+      "vendor_sha256": "bd4f98256d72a12355f8864e577b77ec4793dec85ada174ae74a3d8f6c6aad33",
+      "vendor_bytes": 5228,
+      "exact_stock_paths": [
+        "/lib/libmmstillomx.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libmmstillomx.so",
+          "bytes": 5228,
+          "inode": 1740,
+          "sha256": "bd4f98256d72a12355f8864e577b77ec4793dec85ada174ae74a3d8f6c6aad33"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libmplmpu.so",
+      "vendor_sha256": "72301711fd941b8b80ad83d8aa531778f6f06ced20ea082c22e5f2c6935d57c0",
+      "vendor_bytes": 265093,
+      "exact_stock_paths": [
+        "/lib/libmplmpu.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libmplmpu.so",
+          "bytes": 265093,
+          "inode": 1746,
+          "sha256": "72301711fd941b8b80ad83d8aa531778f6f06ced20ea082c22e5f2c6935d57c0"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/liboemcamera.so",
+      "vendor_sha256": "64cf733f177fad3335d6eb2b77171d83e3e83f450ee700315b57d382061ab689",
+      "vendor_bytes": 515596,
+      "exact_stock_paths": [
+        "/lib/liboemcamera.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/liboemcamera.so",
+          "bytes": 515596,
+          "inode": 1763,
+          "sha256": "64cf733f177fad3335d6eb2b77171d83e3e83f450ee700315b57d382061ab689"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libreference-ril.so",
+      "vendor_sha256": "940b99663becf94cf91a30be4f97e4b8ebd7162583a54ef243580ffcd89917dc",
+      "vendor_bytes": 29876,
+      "exact_stock_paths": [
+        "/lib/libreference-ril.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libreference-ril.so",
+          "bytes": 29876,
+          "inode": 1793,
+          "sha256": "940b99663becf94cf91a30be4f97e4b8ebd7162583a54ef243580ffcd89917dc"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libsecnativefeature.so",
+      "vendor_sha256": "55c17eb544f8133110eba2cfcfda171eb166a3d8e933103fd6e8505fa058d387",
+      "vendor_bytes": 13412,
+      "exact_stock_paths": [
+        "/lib/libsecnativefeature.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libsecnativefeature.so",
+          "bytes": 13412,
+          "inode": 1831,
+          "sha256": "55c17eb544f8133110eba2cfcfda171eb166a3d8e933103fd6e8505fa058d387"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libsecril-client.so",
+      "vendor_sha256": "057846ac5b1b27f143c35578f189a7fa50a83cdfe95e40e3ba698ca8e1420774",
+      "vendor_bytes": 17464,
+      "exact_stock_paths": [
+        "/lib/libsecril-client.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libsecril-client.so",
+          "bytes": 17464,
+          "inode": 1833,
+          "sha256": "057846ac5b1b27f143c35578f189a7fa50a83cdfe95e40e3ba698ca8e1420774"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libvdis.so",
+      "vendor_sha256": "f58095115109bf96b310fc879a5799f25c77e7274fafe7f798bffcef92da8135",
+      "vendor_bytes": 22136,
+      "exact_stock_paths": [
+        "/lib/libvdis.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libvdis.so",
+          "bytes": 22136,
+          "inode": 1952,
+          "sha256": "f58095115109bf96b310fc879a5799f25c77e7274fafe7f798bffcef92da8135"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libxml.so",
+      "vendor_sha256": "d329e71a24298dcb56183591cbac76842334827c058ce896f177507e33abbbf1",
+      "vendor_bytes": 25792,
+      "exact_stock_paths": [
+        "/lib/libxml.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libxml.so",
+          "bytes": 25792,
+          "inode": 1995,
+          "sha256": "d329e71a24298dcb56183591cbac76842334827c058ce896f177507e33abbbf1"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/lib/libyamaha.so",
+      "vendor_sha256": "57abb5f0a7cf9753eddc4530a5616a49e1222f2cf8e06185b7610209db900f78",
+      "vendor_bytes": 89756,
+      "exact_stock_paths": [
+        "/lib/libyamaha.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/lib/libyamaha.so",
+          "bytes": 89756,
+          "inode": 1997,
+          "sha256": "57abb5f0a7cf9753eddc4530a5616a49e1222f2cf8e06185b7610209db900f78"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/vendor/firmware/bcm4334.hcd",
+      "vendor_sha256": "897faa2c68495b4bce86d5e21c66545eeedbfdecbee6763a5b1f4d70b26e9ede",
+      "vendor_bytes": 51951,
+      "exact_stock_paths": [],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/firmware/bcm4334.hcd",
+          "bytes": 49916,
+          "inode": 2487,
+          "sha256": "7595b3002e92a4357b43068876e90a393d84c1b425b5b2eff3d277f6edcaa713"
+        }
+      ],
+      "status": "different"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/vendor/firmware/bcm4334_murata.hcd",
+      "vendor_sha256": "897faa2c68495b4bce86d5e21c66545eeedbfdecbee6763a5b1f4d70b26e9ede",
+      "vendor_bytes": 51951,
+      "exact_stock_paths": [],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/firmware/bcm4334_murata.hcd",
+          "bytes": 49876,
+          "inode": 2488,
+          "sha256": "905d42ebdacdb1c4a64c25066ba84ea049d5cc49728574b5c0b73108568ea604"
+        }
+      ],
+      "status": "different"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/vendor/firmware/bcm4334_semcosh.hcd",
+      "vendor_sha256": "897faa2c68495b4bce86d5e21c66545eeedbfdecbee6763a5b1f4d70b26e9ede",
+      "vendor_bytes": 51951,
+      "exact_stock_paths": [],
+      "stock_counterparts": [],
+      "status": "no_counterpart_found"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/vendor/lib/libconfigdb.so",
+      "vendor_sha256": "3a9bab86f067a81f6cba9a89ca733d2833adc5bb289510cae93fef7d94e48144",
+      "vendor_bytes": 13420,
+      "exact_stock_paths": [],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libconfigdb.so",
+          "bytes": 13420,
+          "inode": 2528,
+          "sha256": "9d95ffde19ddc20f3ce117d4aa38b4514650ba74eb8a56b19f9c8a65e82e256b",
+          "differing_bytes": 6877
+        }
+      ],
+      "status": "different"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/vendor/lib/libdiag.so",
+      "vendor_sha256": "3f2bc866effea11d14a38fb6921bedf2d06aab1612ca62406aeaf344dbce02cd",
+      "vendor_bytes": 60352,
+      "exact_stock_paths": [
+        "/vendor/lib/libdiag.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libdiag.so",
+          "bytes": 60352,
+          "inode": 2529,
+          "sha256": "3f2bc866effea11d14a38fb6921bedf2d06aab1612ca62406aeaf344dbce02cd"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/vendor/lib/libdsutils.so",
+      "vendor_sha256": "31aff2f9ebf03c74baa4db6e5bc051977c477e40f98a006cbc050a85b4a223f3",
+      "vendor_bytes": 38052,
+      "exact_stock_paths": [
+        "/vendor/lib/libdsutils.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libdsutils.so",
+          "bytes": 38052,
+          "inode": 2531,
+          "sha256": "31aff2f9ebf03c74baa4db6e5bc051977c477e40f98a006cbc050a85b4a223f3"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/vendor/lib/libgeofence.so",
+      "vendor_sha256": "9c37fb75ae00d9663daeb81bdba299a94b4e0a0534a770755d8db457e842d7d0",
+      "vendor_bytes": 34080,
+      "exact_stock_paths": [
+        "/vendor/lib/libgeofence.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libgeofence.so",
+          "bytes": 34080,
+          "inode": 2533,
+          "sha256": "9c37fb75ae00d9663daeb81bdba299a94b4e0a0534a770755d8db457e842d7d0"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/vendor/lib/libidl.so",
+      "vendor_sha256": "18ec998842ebc7b0a453637682563f117cb2a0a02a3b2579815f421db136947b",
+      "vendor_bytes": 9224,
+      "exact_stock_paths": [
+        "/vendor/lib/libidl.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libidl.so",
+          "bytes": 9224,
+          "inode": 2535,
+          "sha256": "18ec998842ebc7b0a453637682563f117cb2a0a02a3b2579815f421db136947b"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/vendor/lib/libizat_core.so",
+      "vendor_sha256": "0c79a467a0d10816e569c4c10d0e8f1ce9aea9ecf8d8f8b9862e5761b191c6f7",
+      "vendor_bytes": 29900,
+      "exact_stock_paths": [
+        "/vendor/lib/libizat_core.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libizat_core.so",
+          "bytes": 29900,
+          "inode": 2536,
+          "sha256": "0c79a467a0d10816e569c4c10d0e8f1ce9aea9ecf8d8f8b9862e5761b191c6f7"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/vendor/lib/liblbs_core.so",
+      "vendor_sha256": "357432b3e68711052b1e896c052421027e887dcc61f4361ca4f602db47fbbec3",
+      "vendor_bytes": 25752,
+      "exact_stock_paths": [
+        "/vendor/lib/liblbs_core.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/liblbs_core.so",
+          "bytes": 25752,
+          "inode": 2537,
+          "sha256": "357432b3e68711052b1e896c052421027e887dcc61f4361ca4f602db47fbbec3"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/vendor/lib/liblocationservice.so",
+      "vendor_sha256": "11410e479e9f468cbb62fb42c258022704ad5bf9474e218953417bf6b198d53c",
+      "vendor_bytes": 17712,
+      "exact_stock_paths": [
+        "/vendor/lib/liblocationservice.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/liblocationservice.so",
+          "bytes": 17712,
+          "inode": 2538,
+          "sha256": "11410e479e9f468cbb62fb42c258022704ad5bf9474e218953417bf6b198d53c"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/vendor/lib/libqcci_legacy.so",
+      "vendor_sha256": "da1c3f5c23f2fbea6b3945440550bc2ed73b5875daee1c67572a67824bd6f4fe",
+      "vendor_bytes": 9316,
+      "exact_stock_paths": [
+        "/vendor/lib/libqcci_legacy.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libqcci_legacy.so",
+          "bytes": 9316,
+          "inode": 2540,
+          "sha256": "da1c3f5c23f2fbea6b3945440550bc2ed73b5875daee1c67572a67824bd6f4fe"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/vendor/lib/libqmi.so",
+      "vendor_sha256": "ae1ddee88540b731b634409b167e795ff0912bf8a10c6346ba77cae0fc4566c7",
+      "vendor_bytes": 132360,
+      "exact_stock_paths": [],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libqmi.so",
+          "bytes": 132360,
+          "inode": 2541,
+          "sha256": "74b2e708a4ebc0f887a79a6a662285f7ecf98067bd98f01d4674d5c204034539",
+          "differing_bytes": 96527
+        }
+      ],
+      "status": "different"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/vendor/lib/libqmi_cci.so",
+      "vendor_sha256": "ebc6c8d44d02bb2c57576ad549ee0bd2b287e77b42e32b7727a0b5073f2a3ff1",
+      "vendor_bytes": 29900,
+      "exact_stock_paths": [
+        "/vendor/lib/libqmi_cci.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libqmi_cci.so",
+          "bytes": 29900,
+          "inode": 2542,
+          "sha256": "ebc6c8d44d02bb2c57576ad549ee0bd2b287e77b42e32b7727a0b5073f2a3ff1"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/vendor/lib/libqmi_client_qmux.so",
+      "vendor_sha256": "61a72a9563adb0182f6697073fee4cade60d14673a722719bc9085cbfa1f6189",
+      "vendor_bytes": 25768,
+      "exact_stock_paths": [
+        "/vendor/lib/libqmi_client_qmux.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libqmi_client_qmux.so",
+          "bytes": 25768,
+          "inode": 2543,
+          "sha256": "61a72a9563adb0182f6697073fee4cade60d14673a722719bc9085cbfa1f6189"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/vendor/lib/libqmi_common_so.so",
+      "vendor_sha256": "01a935028f5d7aef968687f3dbc67bdba050e737baaab978873a43ae7e956f6e",
+      "vendor_bytes": 5136,
+      "exact_stock_paths": [
+        "/vendor/lib/libqmi_common_so.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libqmi_common_so.so",
+          "bytes": 5136,
+          "inode": 2544,
+          "sha256": "01a935028f5d7aef968687f3dbc67bdba050e737baaab978873a43ae7e956f6e"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/vendor/lib/libqmi_csi.so",
+      "vendor_sha256": "73a141b9a45258fa076e01c9ace03a336db13a9cb239c5f3aa3240f49b9422ce",
+      "vendor_bytes": 17600,
+      "exact_stock_paths": [
+        "/vendor/lib/libqmi_csi.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libqmi_csi.so",
+          "bytes": 17600,
+          "inode": 2545,
+          "sha256": "73a141b9a45258fa076e01c9ace03a336db13a9cb239c5f3aa3240f49b9422ce"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/vendor/lib/libqmi_encdec.so",
+      "vendor_sha256": "ea24666598175122def5fc151e451c63520d2e12b19b54d288d0d8cca3e46824",
+      "vendor_bytes": 13268,
+      "exact_stock_paths": [
+        "/vendor/lib/libqmi_encdec.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libqmi_encdec.so",
+          "bytes": 13268,
+          "inode": 2547,
+          "sha256": "ea24666598175122def5fc151e451c63520d2e12b19b54d288d0d8cca3e46824"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/vendor/lib/libqmiservices.so",
+      "vendor_sha256": "eaf06e8708de91d0c51f75335f25dbd526c56b65e8360894d6a07da2705956b3",
+      "vendor_bytes": 80272,
+      "exact_stock_paths": [
+        "/vendor/lib/libqmiservices.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libqmiservices.so",
+          "bytes": 80272,
+          "inode": 2548,
+          "sha256": "eaf06e8708de91d0c51f75335f25dbd526c56b65e8360894d6a07da2705956b3"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "d2-common/proprietary/vendor/lib/libril-qcril-hook-oem.so",
+      "vendor_sha256": "105bc6f00467ac13f5498b12abd1f4004dfab28534a0c95ba2ca17b18d12c59d",
+      "vendor_bytes": 5076,
+      "exact_stock_paths": [
+        "/vendor/lib/libril-qcril-hook-oem.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libril-qcril-hook-oem.so",
+          "bytes": 5076,
+          "inode": 2549,
+          "sha256": "105bc6f00467ac13f5498b12abd1f4004dfab28534a0c95ba2ca17b18d12c59d"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "msm8960-common/proprietary/etc/firmware/a225_pfp.fw",
+      "vendor_sha256": "a3f169a7c873c8895d4bf0d4cc0ef3f3a83e33bd1b5a0e26eed67cde187f491c",
+      "vendor_bytes": 1156,
+      "exact_stock_paths": [
+        "/etc/firmware/a225_pfp.fw"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/etc/firmware/a225_pfp.fw",
+          "bytes": 1156,
+          "inode": 612,
+          "sha256": "a3f169a7c873c8895d4bf0d4cc0ef3f3a83e33bd1b5a0e26eed67cde187f491c"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "msm8960-common/proprietary/etc/firmware/a225_pm4.fw",
+      "vendor_sha256": "b35674bf10c0e4235b8642e4bf995aa05758b349872c174123dab6ad0635c4c7",
+      "vendor_bytes": 9220,
+      "exact_stock_paths": [
+        "/etc/firmware/a225_pm4.fw"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/etc/firmware/a225_pm4.fw",
+          "bytes": 9220,
+          "inode": 613,
+          "sha256": "b35674bf10c0e4235b8642e4bf995aa05758b349872c174123dab6ad0635c4c7"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "msm8960-common/proprietary/etc/firmware/a225p5_pm4.fw",
+      "vendor_sha256": "096a8abaf484e74a4f084d3cdd396cc2809d7f89cee3f25645a629a845ea37cf",
+      "vendor_bytes": 9220,
+      "exact_stock_paths": [
+        "/etc/firmware/a225p5_pm4.fw"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/etc/firmware/a225p5_pm4.fw",
+          "bytes": 9220,
+          "inode": 614,
+          "sha256": "096a8abaf484e74a4f084d3cdd396cc2809d7f89cee3f25645a629a845ea37cf"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "msm8960-common/proprietary/etc/firmware/vidc_1080p.fw",
+      "vendor_sha256": "c9abb9c6c1c69fd86c37d34244c7ca757ac68eacf233655baedf73896368f89a",
+      "vendor_bytes": 605396,
+      "exact_stock_paths": [
+        "/etc/firmware/vidc_1080p.fw"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/etc/firmware/vidc_1080p.fw",
+          "bytes": 605396,
+          "inode": 621,
+          "sha256": "c9abb9c6c1c69fd86c37d34244c7ca757ac68eacf233655baedf73896368f89a"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "msm8960-common/proprietary/vendor/lib/egl/eglsubAndroid.so",
+      "vendor_sha256": "555d9d6f882ab302f36486402bc7675ea1f16446d05b50dde1887de7ffa450c7",
+      "vendor_bytes": 38128,
+      "exact_stock_paths": [
+        "/vendor/lib/egl/eglsubAndroid.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/egl/eglsubAndroid.so",
+          "bytes": 38128,
+          "inode": 2493,
+          "sha256": "555d9d6f882ab302f36486402bc7675ea1f16446d05b50dde1887de7ffa450c7"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "msm8960-common/proprietary/vendor/lib/egl/libEGL_adreno.so",
+      "vendor_sha256": "5fd138bc4e60351397dba19ca5a4b7786b39842b8a926f21a99cdcb588031048",
+      "vendor_bytes": 153724,
+      "exact_stock_paths": [
+        "/vendor/lib/egl/libEGL_adreno.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/egl/libEGL_adreno.so",
+          "bytes": 153724,
+          "inode": 2494,
+          "sha256": "5fd138bc4e60351397dba19ca5a4b7786b39842b8a926f21a99cdcb588031048"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "msm8960-common/proprietary/vendor/lib/egl/libGLESv1_CM_adreno.so",
+      "vendor_sha256": "fb4a7eb19ba0d7c58580757b7103b588c6703dad8ae2eea77a15ba602c2a17c8",
+      "vendor_bytes": 202132,
+      "exact_stock_paths": [
+        "/vendor/lib/egl/libGLESv1_CM_adreno.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/egl/libGLESv1_CM_adreno.so",
+          "bytes": 202132,
+          "inode": 2495,
+          "sha256": "fb4a7eb19ba0d7c58580757b7103b588c6703dad8ae2eea77a15ba602c2a17c8"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "msm8960-common/proprietary/vendor/lib/egl/libGLESv2S3D_adreno.so",
+      "vendor_sha256": "8dad9f4a94c1ddb397c84b59a0bd420e1b39b8544fa24e9a0d982fc24468ec71",
+      "vendor_bytes": 66756,
+      "exact_stock_paths": [
+        "/vendor/lib/egl/libGLESv2S3D_adreno.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/egl/libGLESv2S3D_adreno.so",
+          "bytes": 66756,
+          "inode": 2496,
+          "sha256": "8dad9f4a94c1ddb397c84b59a0bd420e1b39b8544fa24e9a0d982fc24468ec71"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "msm8960-common/proprietary/vendor/lib/egl/libGLESv2_adreno.so",
+      "vendor_sha256": "faafdbc4af4d356bb382b2c83ca76bb5b930863181bf593f3081f3e4c6d66380",
+      "vendor_bytes": 1009216,
+      "exact_stock_paths": [
+        "/vendor/lib/egl/libGLESv2_adreno.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/egl/libGLESv2_adreno.so",
+          "bytes": 1009216,
+          "inode": 2497,
+          "sha256": "faafdbc4af4d356bb382b2c83ca76bb5b930863181bf593f3081f3e4c6d66380"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "msm8960-common/proprietary/vendor/lib/egl/libq3dtools_adreno.so",
+      "vendor_sha256": "b374b512a99f528fba66f5078308d0a4cf38c4d737dc9a82a8f8cb4e6f2c62e0",
+      "vendor_bytes": 554616,
+      "exact_stock_paths": [
+        "/vendor/lib/egl/libq3dtools_adreno.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/egl/libq3dtools_adreno.so",
+          "bytes": 554616,
+          "inode": 2498,
+          "sha256": "b374b512a99f528fba66f5078308d0a4cf38c4d737dc9a82a8f8cb4e6f2c62e0"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "msm8960-common/proprietary/vendor/lib/libC2D2.so",
+      "vendor_sha256": "dc53b50f23aed8e711d949bc72dbc6c540489caf2a5cfbbd388f3faa9c2c85c8",
+      "vendor_bytes": 9336,
+      "exact_stock_paths": [
+        "/vendor/lib/libC2D2.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libC2D2.so",
+          "bytes": 9336,
+          "inode": 2517,
+          "sha256": "dc53b50f23aed8e711d949bc72dbc6c540489caf2a5cfbbd388f3faa9c2c85c8"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "msm8960-common/proprietary/vendor/lib/libCB.so",
+      "vendor_sha256": "beed3fbe1fa083da0c32ed059116ed19c4a1485ab21b10833bd268b5a090927f",
+      "vendor_bytes": 216364,
+      "exact_stock_paths": [
+        "/vendor/lib/libCB.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libCB.so",
+          "bytes": 216364,
+          "inode": 2518,
+          "sha256": "beed3fbe1fa083da0c32ed059116ed19c4a1485ab21b10833bd268b5a090927f"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "msm8960-common/proprietary/vendor/lib/libOpenCL.so",
+      "vendor_sha256": "8610124aaafa504893cbce1d7e8f248e0404d2c260f0c199afc4ef4dd9c29839",
+      "vendor_bytes": 50404,
+      "exact_stock_paths": [
+        "/vendor/lib/libOpenCL.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libOpenCL.so",
+          "bytes": 50404,
+          "inode": 2521,
+          "sha256": "8610124aaafa504893cbce1d7e8f248e0404d2c260f0c199afc4ef4dd9c29839"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "msm8960-common/proprietary/vendor/lib/libOpenVG.so",
+      "vendor_sha256": "1792a00b6541fad96d2b508ba333e88b9ec8afb44bab46b8e5fe51d0225c2687",
+      "vendor_bytes": 242900,
+      "exact_stock_paths": [
+        "/vendor/lib/libOpenVG.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libOpenVG.so",
+          "bytes": 242900,
+          "inode": 2522,
+          "sha256": "1792a00b6541fad96d2b508ba333e88b9ec8afb44bab46b8e5fe51d0225c2687"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "msm8960-common/proprietary/vendor/lib/libadreno_utils.so",
+      "vendor_sha256": "d285d9d8ace7a91bdd45228080a06b204c8c2aa8ccffe65919e3666a1f7e54dc",
+      "vendor_bytes": 5252,
+      "exact_stock_paths": [
+        "/vendor/lib/libadreno_utils.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libadreno_utils.so",
+          "bytes": 5252,
+          "inode": 2524,
+          "sha256": "d285d9d8ace7a91bdd45228080a06b204c8c2aa8ccffe65919e3666a1f7e54dc"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "msm8960-common/proprietary/vendor/lib/libc2d2_z180.so",
+      "vendor_sha256": "b82a4cf7014331b5e001e860724c19b94d55d6dfc69bce9e26fd6ac4dadd752d",
+      "vendor_bytes": 58800,
+      "exact_stock_paths": [
+        "/vendor/lib/libc2d2_z180.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libc2d2_z180.so",
+          "bytes": 58800,
+          "inode": 2527,
+          "sha256": "b82a4cf7014331b5e001e860724c19b94d55d6dfc69bce9e26fd6ac4dadd752d"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "msm8960-common/proprietary/vendor/lib/libgsl.so",
+      "vendor_sha256": "d3c0074c7842fdbdb833502f86530e6c384d18caec5dccf7522dcaee5b54b852",
+      "vendor_bytes": 63060,
+      "exact_stock_paths": [
+        "/vendor/lib/libgsl.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libgsl.so",
+          "bytes": 63060,
+          "inode": 2534,
+          "sha256": "d3c0074c7842fdbdb833502f86530e6c384d18caec5dccf7522dcaee5b54b852"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "msm8960-common/proprietary/vendor/lib/libsc-a2xx.so",
+      "vendor_sha256": "2192121d2d0d8e1874fe0d8468aaca1abba49dda4e1f5d0a611db38f81e3815d",
+      "vendor_bytes": 1555644,
+      "exact_stock_paths": [
+        "/vendor/lib/libsc-a2xx.so"
+      ],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/libsc-a2xx.so",
+          "bytes": 1555644,
+          "inode": 2550,
+          "sha256": "2192121d2d0d8e1874fe0d8468aaca1abba49dda4e1f5d0a611db38f81e3815d"
+        }
+      ],
+      "status": "exact_same_path"
+    },
+    {
+      "vendor_path": "msm8960-common/proprietary/vendor/lib/libuiblur.so",
+      "vendor_sha256": "a73037fb69a78f141f450c5b0d93e6a7a188445af3d037aeebfb6cb337018e01",
+      "vendor_bytes": 29980,
+      "exact_stock_paths": [],
+      "stock_counterparts": [],
+      "status": "no_counterpart_found"
+    },
+    {
+      "vendor_path": "msm8960-common/proprietary/vendor/lib/mediadrm/libwvdrmengine.so",
+      "vendor_sha256": "acfc1539f6b81ea0abbd42f5c34e8980c510efe7ed09cb54fdb76341e3229f93",
+      "vendor_bytes": 1635456,
+      "exact_stock_paths": [],
+      "stock_counterparts": [
+        {
+          "path": "/vendor/lib/mediadrm/libwvdrmengine.so",
+          "bytes": 763424,
+          "inode": 2555,
+          "sha256": "102509b64f6f7868188da1447c2adff6d014369645a6dea8620c34834995a9d9"
+        }
+      ],
+      "status": "different"
+    }
+  ],
+  "method": "Full directory traversal. Every same-size regular file hashed regardless of name; same-name and known camera/Adreno rename counterparts compared even when sizes differ.",
+  "limitations": "No counterpart means none identified by name/known alias/hash. It does not prove absence of a renamed and modified equivalent. Comparison is not runtime compatibility."
+}

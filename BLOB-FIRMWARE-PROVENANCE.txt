@@ -12,11 +12,15 @@ Verified by current Git object identity against upstream import commits:
   camera.vendor.msm8960.so. These are S3 A225 libraries, not S4 A320 blobs.
 * Verizon radio: KitKat-era import f558ba853cecb24da3c1502539620d357a6761ad.
   Current libril.so is exactly its Verizon object a28ccf32...; rild and multiple
-  QMI support libraries also match this import. The commit does NOT identify
-  an exact Samsung firmware build; do not claim that the RIL is proven NE1.
+  QMI support libraries also match this import. The commit itself does NOT
+  identify an exact Samsung firmware build. Subsequent inspection of the
+  owner's NE1 archive confirms libril.so and rild are exact stock NE1 matches.
   libsec-ril.so descends from that import's object 0b6c9e68... and differs only
   in six bytes: NUL-delimited media -> audio and /system/bin/mediaserver ->
   /system/bin/audioserver, applied by e7cfb37405f0692e418837e2a8bf6b81c242b718.
+  Its unmodified donor is now verified byte-for-byte against stock NE1 too.
+  Do not generalize this to the entire radio cohort: current libqmi.so and
+  libconfigdb.so differ from the supplied NE1 stock files.
   The temporary Galaxy A5 RIL replacement was reverted in 7b8be407... .
 * The MF1-era snapshot 72e4ccf620906eefe8ef5faedf014af982ba5d43 instead contains
   libril-qc-qmi-1.so (b56038af...) and libril.so (b8d96e9c...). It is a different
@@ -77,3 +81,7 @@ is not an EFS/NV backup and does not substitute for preserving those separately.
 No need to send device identifiers, EFS contents or modem NV to GitHub.
 
 No package has been flashed. No bootloader/baseband upgrade is prescribed.
+
+Full stock-system comparison now covers all 114 blobs against LG1, MF1 and NE1,
+including every possible same-size regular-file match under any stock path.
+See ALL-BLOB-COMPARISON.txt and records/firmware-audit/all-firmware-blob-comparison.csv.

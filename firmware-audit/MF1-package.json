@@ -1,0 +1,71 @@
+{
+  "file": "KIES_HOME_I535VRBMF1_1152558_REV09_user_low_ship.tar.md5",
+  "size": 1279375447,
+  "sha256": "7856f415c9248f90b7357bb9d88c219f04b463d4be238176c8d029056212e25b",
+  "odin_md5": "313108d9b535196fa3a50c6030d01f2f",
+  "odin_md5_verified": true,
+  "authenticity_verified": false,
+  "members": [
+    {
+      "name": "sbl2.mbn",
+      "size": 130632,
+      "type": "0",
+      "sha256": "17727926b5ea79e40c07a9608b740a0fd3f277c38625db7bf8c3c032ab1f1a94"
+    },
+    {
+      "name": "sbl3.mbn",
+      "size": 292164,
+      "type": "0",
+      "sha256": "5a3a96fb4e709269d27395ca024107f79e967f0c758d026a52abb95037d64e1c"
+    },
+    {
+      "name": "aboot.mbn",
+      "size": 1222624,
+      "type": "0",
+      "sha256": "044a1c53494289880ed4f7ef9286845f68fc1b171b1cbaa0f7e94b80a8c4510f"
+    },
+    {
+      "name": "rpm.mbn",
+      "size": 136556,
+      "type": "0",
+      "sha256": "c05261439608ee170c53303c2a48953671c10c5ec41e936f9acf86b9555c2875"
+    },
+    {
+      "name": "tz.mbn",
+      "size": 191296,
+      "type": "0",
+      "sha256": "f7d88f971661532ee907bca853b935cdb7385186dfbfbe6a7d8696ba2271d07a"
+    },
+    {
+      "name": "boot.img",
+      "size": 5945600,
+      "type": "0",
+      "sha256": "17defa523f2b6bb5cf819dd9eafd50caf85525980caf594dcddd08433d7e2287"
+    },
+    {
+      "name": "recovery.img",
+      "size": 6654208,
+      "type": "0",
+      "sha256": "6881ff5e68542fb6313cda65381b5ed9668d527822675ebc8e298f980ae663b0"
+    },
+    {
+      "name": "system.img.ext4",
+      "size": 1186517740,
+      "type": "0",
+      "sha256": "73cd64e74aad558575f61ac3c0df49adb44b2d252e7505476e8ac90aaae1f52f"
+    },
+    {
+      "name": "NON-HLOS.bin",
+      "size": 43042560,
+      "type": "0",
+      "sha256": "9f8df467b52bdd7d841616e820a6ca441ba0ba121c5d27f0ff2d808e35b9e743"
+    },
+    {
+      "name": "cache.img.ext4",
+      "size": 35226024,
+      "type": "0",
+      "sha256": "e4cad830d8de5fe467515ec3e411a9c85fcdd023a7f930c25b6bef748f19e38a"
+    }
+  ],
+  "note": "Checksums establish integrity, not provenance or flashing safety. No archive members were executed or extracted."
+}
