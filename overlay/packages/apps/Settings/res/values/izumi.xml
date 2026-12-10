@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright 2026 Project Izumi. SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <!-- Reuse Settings' native persistent bootanimation sound control. -->
+    <bool name="has_boot_sounds">true</bool>
+</resources>
