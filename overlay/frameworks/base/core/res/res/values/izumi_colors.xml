@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright 2026 Project Izumi. SPDX-License-Identifier: Apache-2.0 -->
+<resources>
+    <!-- Muted blue on light surfaces; pastel blue on dark surfaces. -->
+    <color name="accent_device_default_700">#4C5E96</color>
+    <color name="accent_device_default_light">#586FA8</color>
+    <color name="accent_device_default_dark">#B5CFFF</color>
+</resources>
