@@ -1,0 +1,27 @@
+# Copyright 2026 Project Izumi
+# SPDX-License-Identifier: Apache-2.0
+# Bring-up product; hardware compatibility work remains in the common trees.
+TARGET_FACE_UNLOCK_SUPPORTED := false
+KASUMI_BUILD_TYPE := vanilla
+KASUMI_SHIP_LAWNCHAIR := false
+KASUMI_SHIP_ADAWAY := false
+WITH_SU := false
+TARGET_SCREEN_WIDTH := 720
+TARGET_SCREEN_HEIGHT := 1280
+TARGET_BOOT_ANIMATION_RES := 720
+
+$(call inherit-product, vendor/kasumi/config/common_full_phone.mk)
+$(call inherit-product, device/samsung/d2vzw/full_d2vzw.mk)
+
+PRODUCT_NAME := izumi_d2vzw
+PRODUCT_DEVICE := d2vzw
+PRODUCT_BRAND := samsung
+PRODUCT_MANUFACTURER := samsung
+PRODUCT_MODEL := SCH-I535
+PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
+    ro.izumi.name=ProjectIzumi \
+    ro.izumi.version=0.1-bringup
+
+# Do not spoof a stock firmware fingerprint or raise PLATFORM_SECURITY_PATCH.
+# Startup audio defaults to enabled in native bootanimation; do not overwrite
+# persist.sys.bootanim.play_sound at boot, so the user's preference survives.
