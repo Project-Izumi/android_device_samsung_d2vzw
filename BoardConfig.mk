@@ -29,6 +29,9 @@
 # Assert
 TARGET_OTA_ASSERT_DEVICE := d2vzw
 
+# Recovery is installed and tested separately; never replace it from ROM boot.
+BOARD_SKIP_RECOVERY_INSTALL := true
+
 ifeq ($(IZUMI_USE_MF1_RADIO),true)
 TARGET_PROVIDES_RILD_INIT_RC := true
 DEVICE_MANIFEST_FILE += device/samsung/d2vzw/mf1-radio/manifest.xml
