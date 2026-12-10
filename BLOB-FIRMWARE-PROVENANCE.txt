@@ -21,6 +21,10 @@ Verified by current Git object identity against upstream import commits:
 * The MF1-era snapshot 72e4ccf620906eefe8ef5faedf014af982ba5d43 instead contains
   libril-qc-qmi-1.so (b56038af...) and libril.so (b8d96e9c...). It is a different
   radio stack. Merely renaming the current vendor directory would not restore it.
+  Subsequent inspection of the owner's MF1 factory archive confirmed both
+  objects are byte-identical to its stock /system libraries. The archive's
+  embedded MD5 passed and build.prop identifies I535VRBMF1/d2vzw/Android 4.1.2.
+  See records/firmware-audit/MF1-package.json and MF1-userspace.json.
 * Wi-Fi: current objects match both I535 ML1 import a1e941a7... and Sprint NB8
   import 5df2068d... (three *_b2 images). Driver/runtime compatibility remains
   to be tested; these files are not bootloaders.
@@ -43,8 +47,11 @@ Full upstream commit history was fetched; no archived WSL disk was accessed.
 
 Decision for LG1/MF1 device
 
-Do not upgrade the bootloader or modem to match a blob donor label. MF1 remains
-an absolute ceiling. The source's old NE1 fingerprint is not proof of a modem
+Do not upgrade the bootloader or modem merely to match a blob donor label. MF1
+remains the bootloader/full-stock-firmware ceiling. The owner has requested
+investigation of NE1 modem-only use with the older, unlockable bootloader;
+compatibility and the exact package's partition writes remain unverified.
+The source's old NE1 fingerprint is not proof of a modem
 requirement; Izumi's product does not inherit that fingerprint override.
 An NE1 userspace library does not itself install an NE1 bootloader. Conversely,
 its successful compilation does not prove compatibility with LG1/MF1 modem,

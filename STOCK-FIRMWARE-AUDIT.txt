@@ -1,0 +1,51 @@
+Owner-supplied d2vzw factory archive audit -- 2026-12-10
+
+LG1: I535VRALG1_I535VZWALG1_743127_REV09_user_low_ship.tar.md5
+SHA256 0092e09275aedcbf3a7ec471a5cd7edad5e6bfc21d567ad2c22d439725dd1733
+Odin MD5 8e4678ce25611184c89d30b934f45649: verified.
+System fingerprint: Verizon/d2vzw/d2vzw:4.0.4/IMM76D/I535VRALG1:user/release-keys
+Contains sbl1, sbl2, sbl3, aboot, rpm, tz, boot, recovery, system, persist,
+NON-HLOS.bin and cache. The modem image is 43534080 bytes.
+
+MF1: KIES_HOME_I535VRBMF1_1152558_REV09_user_low_ship.tar.md5
+SHA256 7856f415c9248f90b7357bb9d88c219f04b463d4be238176c8d029056212e25b
+Odin MD5 313108d9b535196fa3a50c6030d01f2f: verified.
+System fingerprint: Verizon/d2vzw/d2vzw:4.1.2/JZO54K/I535VRBMF1:user/release-keys
+Contains sbl2, sbl3, aboot, rpm, tz, boot, recovery, system, NON-HLOS.bin and
+cache. No sbl1 or persist member occurs in this particular MF1 archive.
+The modem image is 43042560 bytes.
+
+Both are complete factory packages, not modem-only installers. Neither contains
+a PIT or recovery update script. Odin selects destinations using its protocol
+and the device's partition table; archive names alone do not prove the current
+device's capacities or authorize flashing. LG1 additionally includes persist.
+No image has been flashed. No archived WSL disk was accessed.
+
+The MD5 checks establish file integrity against their trailers, not independent
+Samsung provenance. Archive and per-member SHA256 values are recorded in
+records/firmware-audit/{LG1,MF1}-package.json. These system/modem factory images
+contain no extracted owner EFS/NV data. They have not been publicly uploaded.
+
+Selected stock userspace files were read with debugfs without mounting or
+writing the filesystem images. Both firmware versions use libril-qc-qmi-1.so;
+neither has /system/lib/libsec-ril.so. Their different rild/RIL/QMI sets should
+be treated as cohorts, not interchanged one library at a time.
+
+MF1's exact stock Git object identities:
+  libril.so             b8d96e9cd8f54e6dbf81813a240140247a33d2db
+  libril-qc-qmi-1.so     b56038afeb704fbf7dcf36f00ebf60dcd388c9b1
+Both match the earlier upstream snapshot 72e4ccf620906eefe8ef5faedf014af982ba5d43.
+This resolves the earlier uncertainty about whether those two upstream objects
+actually occur in MF1, even though their original imports predated that label.
+
+Same-path comparison of the current 114 vendor files finds 18 exact matches
+in MF1 and 9 in LG1. This is not a compatibility score: renamed, transformed,
+or absent paths require separate investigation. Reports are
+records/firmware-audit/{LG1,MF1}-userspace.json. Stock files are preserved locally
+under out/firmware-audit/{LG1,MF1}/system-files for dependency analysis.
+
+NE1 modem-only use with a pre-4.3 unlocked bootloader is still under
+investigation. Neither the above inventories nor MF1 library matches establish
+that compatibility. Await the exact NE1 package, identify its modem payload,
+and inspect any proposed installer before recommending it. The MF1 bootloader
+ceiling and ban on firmware writes by the Izumi ROM installer remain in force.
