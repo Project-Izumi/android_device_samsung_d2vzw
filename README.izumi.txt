@@ -10,7 +10,9 @@ Bundled su: disabled. Root integration deferred to the owner.
 Startup sound: existing persistent Settings toggle exposed; actual playback
 and speaker routing still require integration and hardware testing.
 
-Device owner retains LG1-era firmware and a currently locked bootloader.
+The owner has unlocked the bootloader and booted another custom ROM.
+Confirmed properties: ro.bootloader=I535VRALE6, baseband=I535VRBMF1.
+The first Izumi build selects the audited MF1 radio cohort; see mf1-radio/.
 MF1 IS THE HARD MAXIMUM PERMITTED FIRMWARE. Do not prescribe newer stock OTAs
 or overwrite bootloader, modem, EFS/NV or provisioning partitions.
 Nothing in this repository is an instruction to flash an unverified image.

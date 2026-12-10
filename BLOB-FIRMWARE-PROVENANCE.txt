@@ -49,38 +49,26 @@ records/ril-blob-lineage.json records the exact verified RIL transformation.
 Regenerate with: python3 tools/audit_vendor_provenance.py
 Full upstream commit history was fetched; no archived WSL disk was accessed.
 
-Decision for LG1/MF1 device
+Selected bring-up baseline: LE6 bootloader + MF1 modem
 
-Do not upgrade the bootloader or modem merely to match a blob donor label. MF1
-remains the bootloader/full-stock-firmware ceiling. The owner has requested
-investigation of NE1 modem-only use with the older, unlockable bootloader;
-compatibility and the exact package's partition writes remain unverified.
-The source's old NE1 fingerprint is not proof of a modem
-requirement; Izumi's product does not inherit that fingerprint override.
-An NE1 userspace library does not itself install an NE1 bootloader. Conversely,
-its successful compilation does not prove compatibility with LG1/MF1 modem,
-TrustZone, provisioning or kernel interfaces.
+The owner has unlocked the bootloader and verified it by booting another custom
+ROM. ADB reports I535VRALE6 and I535VRBMF1. MF1 remains the hard upper limit for
+bootloader/full-stock firmware. NE1 is a comparison donor only; no modem or
+bootloader upgrade is selected for Izumi.
 
-Keep the current vendor snapshot as a comparison candidate, and retain an
-LG1/MF1 stock radio cohort before changing the phone's installed system.
-The MF1-era upstream radio cohort is available in history. If replacement is
-needed, import matching RIL/daemon/QMI dependencies and adapt their integration
-as a unit, retaining upstream attribution and recording binary modifications.
-There is no evidence yet requiring a wholesale device/kernel tree restart.
-There is also no evidence yet establishing that the current radio stack works
-with the owner's LG1/MF1 baseband. Hardware testing must resolve that.
+The current product now selects the 22-file MF1 radio dependency cohort, with
+source-built Android 11 rild/libril and a small native Parcel/UTF ABI adapter.
+Radio QMI libraries are isolated in /vendor/lib/mf1. The other imported blobs
+retain the donors described above. The auditable import hashes, unchanged
+code/data verification and compatibility limitations are in mf1-radio/README.txt
+and vendor/samsung/d2vzw/mf1/provenance.json. Static symbol/build tests pass;
+radio registration, provisioning selection and coexistence still need hardware
+tests. This does not establish MF1 security maintenance or runtime compatibility.
 
-Before replacing stock /system, a read-only capture on the owner's computer:
-  adb shell getprop ro.build.fingerprint
-  adb shell getprop ro.bootloader
-  adb shell getprop gsm.version.baseband
-  adb pull /system stock-d2vzw-lg1/system
-Record those three property values with the dump. The directory name should
-match the actual installed firmware. This captures userspace donor files; it
-is not an EFS/NV backup and does not substitute for preserving those separately.
-No need to send device identifiers, EFS contents or modem NV to GitHub.
-
-No package has been flashed. No bootloader/baseband upgrade is prescribed.
+The source's NE1 fingerprint is not proof of a modem requirement; Izumi does not
+inherit that fingerprint override. No firmware, EFS, NV or provisioning images
+are included. Do not send device identifiers, EFS contents or modem NV to GitHub.
+No Izumi package has been flashed. No bootloader/baseband upgrade is prescribed.
 
 Full stock-system comparison now covers all 114 blobs against LG1, MF1 and NE1,
 including every possible same-size regular-file match under any stock path.
