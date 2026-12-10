@@ -1,0 +1,16 @@
+{
+  "cohort_files": 22,
+  "total_libraries_and_executables_scanned": 49,
+  "unbuilt_dependencies": [
+    {
+      "consumer": "android/out/target/product/d2vzw/system/lib/libsqlite.so",
+      "needed": "libandroidicu.so"
+    },
+    {
+      "consumer": "android/out/target/product/d2vzw/system/lib/libvndksupport.so",
+      "needed": "libdl_android.so"
+    }
+  ],
+  "unresolved_strong_imports": {},
+  "limitation": "Union of dependency exports; symbol presence does not prove namespace resolution, ABI or runtime behavior."
+}

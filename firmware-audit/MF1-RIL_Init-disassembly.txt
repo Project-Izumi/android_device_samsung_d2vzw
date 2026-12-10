@@ -1,0 +1,1966 @@
+
+out/firmware-audit/MF1/system-files/lib/libril-qc-qmi-1.so:	file format ELF32-arm-little
+
+
+Disassembly of section .text:
+
+0007664c RIL_Init:
+   7664c: 10 b5                        	push	{r4, lr}
+   7664e: 88 b0                        	sub	sp, #32
+   76650: 05 90                        	str	r0, [sp, #20]
+   76652: 04 91                        	str	r1, [sp, #16]
+   76654: 03 92                        	str	r2, [sp, #12]
+   76656: df f8 60 45                  	ldr.w	r4, [pc, #1376]
+   7665a: 7c 44                        	add	r4, pc
+   7665c: e9 f7 9a ec                  	blx	#-91852
+   76660: 03 46                        	mov	r3, r0
+   76662: 18 46                        	mov	r0, r3
+   76664: df f8 54 35                  	ldr.w	r3, [pc, #1364]
+   76668: 7b 44                        	add	r3, pc
+   7666a: 19 46                        	mov	r1, r3
+   7666c: 11 f0 d0 f9                  	bl	#70560
+   76670: 0e f0 60 fc                  	bl	#59584
+   76674: 4f f0 00 03                  	mov.w	r3, #0
+   76678: 06 93                        	str	r3, [sp, #24]
+   7667a: 4f f0 ff 33                  	mov.w	r3, #4294967295
+   7667e: 07 93                        	str	r3, [sp, #28]
+   76680: 3d e1                        	b	#634 <RIL_Init+0x2b2>
+   76682: 07 9b                        	ldr	r3, [sp, #28]
+   76684: 63 2b                        	cmp	r3, #99
+   76686: 40 f0 ad 80                  	bne.w	#346 <RIL_Init+0x198>
+   7668a: df f8 34 35                  	ldr.w	r3, [pc, #1332]
+   7668e: e3 58                        	ldr	r3, [r4, r3]
+   76690: 1b 68                        	ldr	r3, [r3]
+   76692: 18 46                        	mov	r0, r3
+   76694: e9 f7 ca eb                  	blx	#-92268
+   76698: 03 46                        	mov	r3, r0
+   7669a: 06 93                        	str	r3, [sp, #24]
+   7669c: df f8 24 35                  	ldr.w	r3, [pc, #1316]
+   766a0: e3 58                        	ldr	r3, [r4, r3]
+   766a2: 18 46                        	mov	r0, r3
+   766a4: e9 f7 fc ea                  	blx	#-92680
+   766a8: e9 f7 74 ec                  	blx	#-91928
+   766ac: 03 46                        	mov	r3, r0
+   766ae: 18 46                        	mov	r0, r3
+   766b0: df f8 14 35                  	ldr.w	r3, [pc, #1300]
+   766b4: e3 58                        	ldr	r3, [r4, r3]
+   766b6: 19 46                        	mov	r1, r3
+   766b8: 11 f0 04 fa                  	bl	#70664
+   766bc: 03 46                        	mov	r3, r0
+   766be: 01 2b                        	cmp	r3, #1
+   766c0: 39 d1                        	bne	#114 <RIL_Init+0xea>
+   766c2: df f8 08 35                  	ldr.w	r3, [pc, #1288]
+   766c6: e3 58                        	ldr	r3, [r4, r3]
+   766c8: 18 46                        	mov	r0, r3
+   766ca: df f8 04 35                  	ldr.w	r3, [pc, #1284]
+   766ce: 7b 44                        	add	r3, pc
+   766d0: 19 46                        	mov	r1, r3
+   766d2: 4f f4 00 72                  	mov.w	r2, #512
+   766d6: e9 f7 64 ec                  	blx	#-91960
+   766da: df f8 f0 34                  	ldr.w	r3, [pc, #1264]
+   766de: e3 58                        	ldr	r3, [r4, r3]
+   766e0: 18 46                        	mov	r0, r3
+   766e2: df f8 f0 34                  	ldr.w	r3, [pc, #1264]
+   766e6: 7b 44                        	add	r3, pc
+   766e8: 19 46                        	mov	r1, r3
+   766ea: 4f f4 00 72                  	mov.w	r2, #512
+   766ee: e9 f7 5e ec                  	blx	#-91972
+   766f2: df f8 d8 34                  	ldr.w	r3, [pc, #1240]
+   766f6: e3 58                        	ldr	r3, [r4, r3]
+   766f8: 18 46                        	mov	r0, r3
+   766fa: df f8 dc 34                  	ldr.w	r3, [pc, #1244]
+   766fe: 7b 44                        	add	r3, pc
+   76700: 19 46                        	mov	r1, r3
+   76702: 4f f4 00 72                  	mov.w	r2, #512
+   76706: e9 f7 52 ec                  	blx	#-91996
+   7670a: df f8 d0 34                  	ldr.w	r3, [pc, #1232]
+   7670e: 7b 44                        	add	r3, pc
+   76710: 00 93                        	str	r3, [sp]
+   76712: 06 9b                        	ldr	r3, [sp, #24]
+   76714: 01 93                        	str	r3, [sp, #4]
+   76716: df f8 c8 34                  	ldr.w	r3, [pc, #1224]
+   7671a: e3 58                        	ldr	r3, [r4, r3]
+   7671c: 18 46                        	mov	r0, r3
+   7671e: 4f f4 00 71                  	mov.w	r1, #512
+   76722: df f8 a8 34                  	ldr.w	r3, [pc, #1192]
+   76726: e3 58                        	ldr	r3, [r4, r3]
+   76728: 1a 46                        	mov	r2, r3
+   7672a: df f8 9c 34                  	ldr.w	r3, [pc, #1180]
+   7672e: e3 58                        	ldr	r3, [r4, r3]
+   76730: 0f f0 b6 f8                  	bl	#61804
+   76734: 28 e0                        	b	#80 <RIL_Init+0x13c>
+   76736: df f8 94 34                  	ldr.w	r3, [pc, #1172]
+   7673a: e3 58                        	ldr	r3, [r4, r3]
+   7673c: 18 46                        	mov	r0, r3
+   7673e: df f8 a4 34                  	ldr.w	r3, [pc, #1188]
+   76742: 7b 44                        	add	r3, pc
+   76744: 19 46                        	mov	r1, r3
+   76746: 4f f4 00 72                  	mov.w	r2, #512
+   7674a: e9 f7 2a ec                  	blx	#-92076
+   7674e: df f8 7c 34                  	ldr.w	r3, [pc, #1148]
+   76752: e3 58                        	ldr	r3, [r4, r3]
+   76754: 18 46                        	mov	r0, r3
+   76756: df f8 90 34                  	ldr.w	r3, [pc, #1168]
+   7675a: 7b 44                        	add	r3, pc
+   7675c: 19 46                        	mov	r1, r3
+   7675e: 4f f4 00 72                  	mov.w	r2, #512
+   76762: e9 f7 24 ec                  	blx	#-92088
+   76766: 06 9b                        	ldr	r3, [sp, #24]
+   76768: 00 93                        	str	r3, [sp]
+   7676a: df f8 74 34                  	ldr.w	r3, [pc, #1140]
+   7676e: e3 58                        	ldr	r3, [r4, r3]
+   76770: 18 46                        	mov	r0, r3
+   76772: 4f f4 00 71                  	mov.w	r1, #512
+   76776: df f8 54 34                  	ldr.w	r3, [pc, #1108]
+   7677a: e3 58                        	ldr	r3, [r4, r3]
+   7677c: 1a 46                        	mov	r2, r3
+   7677e: df f8 6c 34                  	ldr.w	r3, [pc, #1132]
+   76782: 7b 44                        	add	r3, pc
+   76784: 0f f0 8c f8                  	bl	#61720
+   76788: 4f f0 01 00                  	mov.w	r0, #1
+   7678c: ee f7 d4 fe                  	bl	#-70232
+   76790: 03 46                        	mov	r3, r0
+   76792: 00 2b                        	cmp	r3, #0
+   76794: 0d d0                        	beq	#26 <RIL_Init+0x166>
+   76796: fe f7 8b f8                  	bl	#-7914
+   7679a: 03 46                        	mov	r3, r0
+   7679c: 01 2b                        	cmp	r3, #1
+   7679e: 08 d1                        	bne	#16 <RIL_Init+0x166>
+   767a0: 4f f0 02 00                  	mov.w	r0, #2
+   767a4: df f8 38 34                  	ldr.w	r3, [pc, #1080]
+   767a8: e3 58                        	ldr	r3, [r4, r3]
+   767aa: 19 46                        	mov	r1, r3
+   767ac: 10 f0 32 ff                  	bl	#69220
+   767b0: 12 e0                        	b	#36 <RIL_Init+0x18c>
+   767b2: 4f f0 02 00                  	mov.w	r0, #2
+   767b6: df f8 28 34                  	ldr.w	r3, [pc, #1064]
+   767ba: e3 58                        	ldr	r3, [r4, r3]
+   767bc: 19 46                        	mov	r1, r3
+   767be: 0f f0 f5 fc                  	bl	#63978
+   767c2: df f8 1c 34                  	ldr.w	r3, [pc, #1052]
+   767c6: e3 58                        	ldr	r3, [r4, r3]
+   767c8: 1a 46                        	mov	r2, r3
+   767ca: df f8 24 34                  	ldr.w	r3, [pc, #1060]
+   767ce: 7b 44                        	add	r3, pc
+   767d0: 18 46                        	mov	r0, r3
+   767d2: 11 46                        	mov	r1, r2
+   767d4: e9 f7 f0 eb                  	blx	#-92192
+   767d8: fa 4b                        	ldr	r3, [pc, #1000]
+   767da: e3 58                        	ldr	r3, [r4, r3]
+   767dc: 18 46                        	mov	r0, r3
+   767de: e9 f7 66 ea                  	blx	#-92980
+   767e2: 8c e0                        	b	#280 <RIL_Init+0x2b2>
+   767e4: f7 4b                        	ldr	r3, [pc, #988]
+   767e6: e3 58                        	ldr	r3, [r4, r3]
+   767e8: 18 46                        	mov	r0, r3
+   767ea: e9 f7 5a ea                  	blx	#-93004
+   767ee: e9 f7 d2 eb                  	blx	#-92252
+   767f2: 03 46                        	mov	r3, r0
+   767f4: 18 46                        	mov	r0, r3
+   767f6: f4 4b                        	ldr	r3, [pc, #976]
+   767f8: e3 58                        	ldr	r3, [r4, r3]
+   767fa: 19 46                        	mov	r1, r3
+   767fc: 11 f0 62 f9                  	bl	#70340
+   76800: 03 46                        	mov	r3, r0
+   76802: 01 2b                        	cmp	r3, #1
+   76804: 2f d1                        	bne	#94 <RIL_Init+0x21a>
+   76806: f1 4b                        	ldr	r3, [pc, #964]
+   76808: e3 58                        	ldr	r3, [r4, r3]
+   7680a: 18 46                        	mov	r0, r3
+   7680c: f9 4b                        	ldr	r3, [pc, #996]
+   7680e: 7b 44                        	add	r3, pc
+   76810: 19 46                        	mov	r1, r3
+   76812: 4f f4 00 72                  	mov.w	r2, #512
+   76816: e9 f7 c4 eb                  	blx	#-92280
+   7681a: ec 4b                        	ldr	r3, [pc, #944]
+   7681c: e3 58                        	ldr	r3, [r4, r3]
+   7681e: 18 46                        	mov	r0, r3
+   76820: f5 4b                        	ldr	r3, [pc, #980]
+   76822: 7b 44                        	add	r3, pc
+   76824: 19 46                        	mov	r1, r3
+   76826: 4f f4 00 72                  	mov.w	r2, #512
+   7682a: e9 f7 c0 eb                  	blx	#-92288
+   7682e: e7 4b                        	ldr	r3, [pc, #924]
+   76830: e3 58                        	ldr	r3, [r4, r3]
+   76832: 18 46                        	mov	r0, r3
+   76834: f1 4b                        	ldr	r3, [pc, #964]
+   76836: 7b 44                        	add	r3, pc
+   76838: 19 46                        	mov	r1, r3
+   7683a: 4f f4 00 72                  	mov.w	r2, #512
+   7683e: e9 f7 b6 eb                  	blx	#-92308
+   76842: ef 4b                        	ldr	r3, [pc, #956]
+   76844: 7b 44                        	add	r3, pc
+   76846: 00 93                        	str	r3, [sp]
+   76848: 07 9b                        	ldr	r3, [sp, #28]
+   7684a: 01 93                        	str	r3, [sp, #4]
+   7684c: e4 4b                        	ldr	r3, [pc, #912]
+   7684e: e3 58                        	ldr	r3, [r4, r3]
+   76850: 18 46                        	mov	r0, r3
+   76852: 4f f4 00 71                  	mov.w	r1, #512
+   76856: dd 4b                        	ldr	r3, [pc, #884]
+   76858: e3 58                        	ldr	r3, [r4, r3]
+   7685a: 1a 46                        	mov	r2, r3
+   7685c: da 4b                        	ldr	r3, [pc, #872]
+   7685e: e3 58                        	ldr	r3, [r4, r3]
+   76860: 0f f0 1e f8                  	bl	#61500
+   76864: 21 e0                        	b	#66 <RIL_Init+0x25e>
+   76866: d9 4b                        	ldr	r3, [pc, #868]
+   76868: e3 58                        	ldr	r3, [r4, r3]
+   7686a: 18 46                        	mov	r0, r3
+   7686c: e5 4b                        	ldr	r3, [pc, #916]
+   7686e: 7b 44                        	add	r3, pc
+   76870: 19 46                        	mov	r1, r3
+   76872: 4f f4 00 72                  	mov.w	r2, #512
+   76876: e9 f7 94 eb                  	blx	#-92376
+   7687a: d4 4b                        	ldr	r3, [pc, #848]
+   7687c: e3 58                        	ldr	r3, [r4, r3]
+   7687e: 18 46                        	mov	r0, r3
+   76880: e1 4b                        	ldr	r3, [pc, #900]
+   76882: 7b 44                        	add	r3, pc
+   76884: 19 46                        	mov	r1, r3
+   76886: 4f f4 00 72                  	mov.w	r2, #512
+   7688a: e9 f7 90 eb                  	blx	#-92384
+   7688e: 07 9b                        	ldr	r3, [sp, #28]
+   76890: 00 93                        	str	r3, [sp]
+   76892: d3 4b                        	ldr	r3, [pc, #844]
+   76894: e3 58                        	ldr	r3, [r4, r3]
+   76896: 18 46                        	mov	r0, r3
+   76898: 4f f4 00 71                  	mov.w	r1, #512
+   7689c: cb 4b                        	ldr	r3, [pc, #812]
+   7689e: e3 58                        	ldr	r3, [r4, r3]
+   768a0: 1a 46                        	mov	r2, r3
+   768a2: da 4b                        	ldr	r3, [pc, #872]
+   768a4: 7b 44                        	add	r3, pc
+   768a6: 0e f0 fb ff                  	bl	#61430
+   768aa: 4f f0 01 00                  	mov.w	r0, #1
+   768ae: ee f7 43 fe                  	bl	#-70522
+   768b2: 03 46                        	mov	r3, r0
+   768b4: 00 2b                        	cmp	r3, #0
+   768b6: 0c d0                        	beq	#24 <RIL_Init+0x286>
+   768b8: fd f7 fa ff                  	bl	#-8204
+   768bc: 03 46                        	mov	r3, r0
+   768be: 01 2b                        	cmp	r3, #1
+   768c0: 07 d1                        	bne	#14 <RIL_Init+0x286>
+   768c2: 4f f0 02 00                  	mov.w	r0, #2
+   768c6: c6 4b                        	ldr	r3, [pc, #792]
+   768c8: e3 58                        	ldr	r3, [r4, r3]
+   768ca: 19 46                        	mov	r1, r3
+   768cc: 10 f0 a2 fe                  	bl	#68932
+   768d0: 0f e0                        	b	#30 <RIL_Init+0x2a6>
+   768d2: 4f f0 02 00                  	mov.w	r0, #2
+   768d6: c2 4b                        	ldr	r3, [pc, #776]
+   768d8: e3 58                        	ldr	r3, [r4, r3]
+   768da: 19 46                        	mov	r1, r3
+   768dc: 0f f0 66 fc                  	bl	#63692
+   768e0: bf 4b                        	ldr	r3, [pc, #764]
+   768e2: e3 58                        	ldr	r3, [r4, r3]
+   768e4: 1a 46                        	mov	r2, r3
+   768e6: ca 4b                        	ldr	r3, [pc, #808]
+   768e8: 7b 44                        	add	r3, pc
+   768ea: 18 46                        	mov	r0, r3
+   768ec: 11 46                        	mov	r1, r2
+   768ee: e9 f7 64 eb                  	blx	#-92472
+   768f2: b4 4b                        	ldr	r3, [pc, #720]
+   768f4: e3 58                        	ldr	r3, [r4, r3]
+   768f6: 18 46                        	mov	r0, r3
+   768f8: e9 f7 d8 e9                  	blx	#-93264
+   768fc: 00 bf                        	nop
+   768fe: 04 98                        	ldr	r0, [sp, #16]
+   76900: 03 99                        	ldr	r1, [sp, #12]
+   76902: c4 4b                        	ldr	r3, [pc, #784]
+   76904: 7b 44                        	add	r3, pc
+   76906: 1a 46                        	mov	r2, r3
+   76908: e9 f7 f2 eb                  	blx	#-92188
+   7690c: 03 46                        	mov	r3, r0
+   7690e: 07 93                        	str	r3, [sp, #28]
+   76910: 07 9b                        	ldr	r3, [sp, #28]
+   76912: b3 f1 ff 3f                  	cmp.w	r3, #4294967295
+   76916: 7f f4 b4 ae                  	bne.w	#-664 <RIL_Init+0x36>
+   7691a: aa 4b                        	ldr	r3, [pc, #680]
+   7691c: e3 58                        	ldr	r3, [r4, r3]
+   7691e: 18 46                        	mov	r0, r3
+   76920: e9 f7 be e9                  	blx	#-93316
+   76924: e9 f7 36 eb                  	blx	#-92564
+   76928: 03 46                        	mov	r3, r0
+   7692a: 18 46                        	mov	r0, r3
+   7692c: a6 4b                        	ldr	r3, [pc, #664]
+   7692e: e3 58                        	ldr	r3, [r4, r3]
+   76930: 19 46                        	mov	r1, r3
+   76932: 11 f0 c7 f8                  	bl	#70030
+   76936: 03 46                        	mov	r3, r0
+   76938: 01 2b                        	cmp	r3, #1
+   7693a: 2f d1                        	bne	#94 <RIL_Init+0x350>
+   7693c: a3 4b                        	ldr	r3, [pc, #652]
+   7693e: e3 58                        	ldr	r3, [r4, r3]
+   76940: 18 46                        	mov	r0, r3
+   76942: b5 4b                        	ldr	r3, [pc, #724]
+   76944: 7b 44                        	add	r3, pc
+   76946: 19 46                        	mov	r1, r3
+   76948: 4f f4 00 72                  	mov.w	r2, #512
+   7694c: e9 f7 28 eb                  	blx	#-92592
+   76950: 9e 4b                        	ldr	r3, [pc, #632]
+   76952: e3 58                        	ldr	r3, [r4, r3]
+   76954: 18 46                        	mov	r0, r3
+   76956: b1 4b                        	ldr	r3, [pc, #708]
+   76958: 7b 44                        	add	r3, pc
+   7695a: 19 46                        	mov	r1, r3
+   7695c: 4f f4 00 72                  	mov.w	r2, #512
+   76960: e9 f7 24 eb                  	blx	#-92600
+   76964: 99 4b                        	ldr	r3, [pc, #612]
+   76966: e3 58                        	ldr	r3, [r4, r3]
+   76968: 18 46                        	mov	r0, r3
+   7696a: ad 4b                        	ldr	r3, [pc, #692]
+   7696c: 7b 44                        	add	r3, pc
+   7696e: 19 46                        	mov	r1, r3
+   76970: 4f f4 00 72                  	mov.w	r2, #512
+   76974: e9 f7 1a eb                  	blx	#-92620
+   76978: aa 4b                        	ldr	r3, [pc, #680]
+   7697a: 7b 44                        	add	r3, pc
+   7697c: 00 93                        	str	r3, [sp]
+   7697e: 06 9b                        	ldr	r3, [sp, #24]
+   76980: 01 93                        	str	r3, [sp, #4]
+   76982: 97 4b                        	ldr	r3, [pc, #604]
+   76984: e3 58                        	ldr	r3, [r4, r3]
+   76986: 18 46                        	mov	r0, r3
+   76988: 4f f4 00 71                  	mov.w	r1, #512
+   7698c: 8f 4b                        	ldr	r3, [pc, #572]
+   7698e: e3 58                        	ldr	r3, [r4, r3]
+   76990: 1a 46                        	mov	r2, r3
+   76992: 8d 4b                        	ldr	r3, [pc, #564]
+   76994: e3 58                        	ldr	r3, [r4, r3]
+   76996: 0e f0 83 ff                  	bl	#61190
+   7699a: 21 e0                        	b	#66 <RIL_Init+0x394>
+   7699c: 8b 4b                        	ldr	r3, [pc, #556]
+   7699e: e3 58                        	ldr	r3, [r4, r3]
+   769a0: 18 46                        	mov	r0, r3
+   769a2: a1 4b                        	ldr	r3, [pc, #644]
+   769a4: 7b 44                        	add	r3, pc
+   769a6: 19 46                        	mov	r1, r3
+   769a8: 4f f4 00 72                  	mov.w	r2, #512
+   769ac: e9 f7 f8 ea                  	blx	#-92688
+   769b0: 86 4b                        	ldr	r3, [pc, #536]
+   769b2: e3 58                        	ldr	r3, [r4, r3]
+   769b4: 18 46                        	mov	r0, r3
+   769b6: 9d 4b                        	ldr	r3, [pc, #628]
+   769b8: 7b 44                        	add	r3, pc
+   769ba: 19 46                        	mov	r1, r3
+   769bc: 4f f4 00 72                  	mov.w	r2, #512
+   769c0: e9 f7 f4 ea                  	blx	#-92696
+   769c4: 06 9b                        	ldr	r3, [sp, #24]
+   769c6: 00 93                        	str	r3, [sp]
+   769c8: 85 4b                        	ldr	r3, [pc, #532]
+   769ca: e3 58                        	ldr	r3, [r4, r3]
+   769cc: 18 46                        	mov	r0, r3
+   769ce: 4f f4 00 71                  	mov.w	r1, #512
+   769d2: 7e 4b                        	ldr	r3, [pc, #504]
+   769d4: e3 58                        	ldr	r3, [r4, r3]
+   769d6: 1a 46                        	mov	r2, r3
+   769d8: 95 4b                        	ldr	r3, [pc, #596]
+   769da: 7b 44                        	add	r3, pc
+   769dc: 0e f0 60 ff                  	bl	#61120
+   769e0: 4f f0 01 00                  	mov.w	r0, #1
+   769e4: ee f7 a8 fd                  	bl	#-70832
+   769e8: 03 46                        	mov	r3, r0
+   769ea: 00 2b                        	cmp	r3, #0
+   769ec: 0c d0                        	beq	#24 <RIL_Init+0x3bc>
+   769ee: fd f7 5f ff                  	bl	#-8514
+   769f2: 03 46                        	mov	r3, r0
+   769f4: 01 2b                        	cmp	r3, #1
+   769f6: 07 d1                        	bne	#14 <RIL_Init+0x3bc>
+   769f8: 4f f0 02 00                  	mov.w	r0, #2
+   769fc: 78 4b                        	ldr	r3, [pc, #480]
+   769fe: e3 58                        	ldr	r3, [r4, r3]
+   76a00: 19 46                        	mov	r1, r3
+   76a02: 10 f0 07 fe                  	bl	#68622
+   76a06: 0f e0                        	b	#30 <RIL_Init+0x3dc>
+   76a08: 4f f0 02 00                  	mov.w	r0, #2
+   76a0c: 74 4b                        	ldr	r3, [pc, #464]
+   76a0e: e3 58                        	ldr	r3, [r4, r3]
+   76a10: 19 46                        	mov	r1, r3
+   76a12: 0f f0 cb fb                  	bl	#63382
+   76a16: 72 4b                        	ldr	r3, [pc, #456]
+   76a18: e3 58                        	ldr	r3, [r4, r3]
+   76a1a: 1a 46                        	mov	r2, r3
+   76a1c: 85 4b                        	ldr	r3, [pc, #532]
+   76a1e: 7b 44                        	add	r3, pc
+   76a20: 18 46                        	mov	r0, r3
+   76a22: 11 46                        	mov	r1, r2
+   76a24: e9 f7 c8 ea                  	blx	#-92784
+   76a28: 66 4b                        	ldr	r3, [pc, #408]
+   76a2a: e3 58                        	ldr	r3, [r4, r3]
+   76a2c: 18 46                        	mov	r0, r3
+   76a2e: e9 f7 3e e9                  	blx	#-93572
+   76a32: 06 9b                        	ldr	r3, [sp, #24]
+   76a34: 01 2b                        	cmp	r3, #1
+   76a36: 05 d1                        	bne	#10 <RIL_Init+0x3f8>
+   76a38: 7f 4b                        	ldr	r3, [pc, #508]
+   76a3a: 7b 44                        	add	r3, pc
+   76a3c: 4f f0 01 02                  	mov.w	r2, #1
+   76a40: 1a 60                        	str	r2, [r3]
+   76a42: 04 e0                        	b	#8 <RIL_Init+0x402>
+   76a44: 7d 4b                        	ldr	r3, [pc, #500]
+   76a46: 7b 44                        	add	r3, pc
+   76a48: 4f f0 00 02                  	mov.w	r2, #0
+   76a4c: 1a 60                        	str	r2, [r3]
+   76a4e: 4f f0 01 00                  	mov.w	r0, #1
+   76a52: ee f7 71 fd                  	bl	#-70942
+   76a56: 03 46                        	mov	r3, r0
+   76a58: 00 2b                        	cmp	r3, #0
+   76a5a: 01 d0                        	beq	#2 <RIL_Init+0x414>
+   76a5c: 10 f0 6c fc                  	bl	#67800
+   76a60: 58 4b                        	ldr	r3, [pc, #352]
+   76a62: e3 58                        	ldr	r3, [r4, r3]
+   76a64: 18 46                        	mov	r0, r3
+   76a66: e9 f7 1c e9                  	blx	#-93640
+   76a6a: e9 f7 94 ea                  	blx	#-92888
+   76a6e: 03 46                        	mov	r3, r0
+   76a70: 18 46                        	mov	r0, r3
+   76a72: 55 4b                        	ldr	r3, [pc, #340]
+   76a74: e3 58                        	ldr	r3, [r4, r3]
+   76a76: 19 46                        	mov	r1, r3
+   76a78: 11 f0 24 f8                  	bl	#69704
+   76a7c: 03 46                        	mov	r3, r0
+   76a7e: 01 2b                        	cmp	r3, #1
+   76a80: 31 d1                        	bne	#98 <RIL_Init+0x49a>
+   76a82: 52 4b                        	ldr	r3, [pc, #328]
+   76a84: e3 58                        	ldr	r3, [r4, r3]
+   76a86: 18 46                        	mov	r0, r3
+   76a88: 6d 4b                        	ldr	r3, [pc, #436]
+   76a8a: 7b 44                        	add	r3, pc
+   76a8c: 19 46                        	mov	r1, r3
+   76a8e: 4f f4 00 72                  	mov.w	r2, #512
+   76a92: e9 f7 86 ea                  	blx	#-92916
+   76a96: 4d 4b                        	ldr	r3, [pc, #308]
+   76a98: e3 58                        	ldr	r3, [r4, r3]
+   76a9a: 18 46                        	mov	r0, r3
+   76a9c: 69 4b                        	ldr	r3, [pc, #420]
+   76a9e: 7b 44                        	add	r3, pc
+   76aa0: 19 46                        	mov	r1, r3
+   76aa2: 4f f4 00 72                  	mov.w	r2, #512
+   76aa6: e9 f7 82 ea                  	blx	#-92924
+   76aaa: 48 4b                        	ldr	r3, [pc, #288]
+   76aac: e3 58                        	ldr	r3, [r4, r3]
+   76aae: 18 46                        	mov	r0, r3
+   76ab0: 65 4b                        	ldr	r3, [pc, #404]
+   76ab2: 7b 44                        	add	r3, pc
+   76ab4: 19 46                        	mov	r1, r3
+   76ab6: 4f f4 00 72                  	mov.w	r2, #512
+   76aba: e9 f7 78 ea                  	blx	#-92944
+   76abe: 63 4b                        	ldr	r3, [pc, #396]
+   76ac0: 7b 44                        	add	r3, pc
+   76ac2: 1a 68                        	ldr	r2, [r3]
+   76ac4: 62 4b                        	ldr	r3, [pc, #392]
+   76ac6: 7b 44                        	add	r3, pc
+   76ac8: 00 93                        	str	r3, [sp]
+   76aca: 01 92                        	str	r2, [sp, #4]
+   76acc: 44 4b                        	ldr	r3, [pc, #272]
+   76ace: e3 58                        	ldr	r3, [r4, r3]
+   76ad0: 18 46                        	mov	r0, r3
+   76ad2: 4f f4 00 71                  	mov.w	r1, #512
+   76ad6: 3d 4b                        	ldr	r3, [pc, #244]
+   76ad8: e3 58                        	ldr	r3, [r4, r3]
+   76ada: 1a 46                        	mov	r2, r3
+   76adc: 3a 4b                        	ldr	r3, [pc, #232]
+   76ade: e3 58                        	ldr	r3, [r4, r3]
+   76ae0: 0e f0 de fe                  	bl	#60860
+   76ae4: 23 e0                        	b	#70 <RIL_Init+0x4e2>
+   76ae6: 39 4b                        	ldr	r3, [pc, #228]
+   76ae8: e3 58                        	ldr	r3, [r4, r3]
+   76aea: 18 46                        	mov	r0, r3
+   76aec: 59 4b                        	ldr	r3, [pc, #356]
+   76aee: 7b 44                        	add	r3, pc
+   76af0: 19 46                        	mov	r1, r3
+   76af2: 4f f4 00 72                  	mov.w	r2, #512
+   76af6: e9 f7 54 ea                  	blx	#-93016
+   76afa: 34 4b                        	ldr	r3, [pc, #208]
+   76afc: e3 58                        	ldr	r3, [r4, r3]
+   76afe: 18 46                        	mov	r0, r3
+   76b00: 55 4b                        	ldr	r3, [pc, #340]
+   76b02: 7b 44                        	add	r3, pc
+   76b04: 19 46                        	mov	r1, r3
+   76b06: 4f f4 00 72                  	mov.w	r2, #512
+   76b0a: e9 f7 50 ea                  	blx	#-93024
+   76b0e: 53 4b                        	ldr	r3, [pc, #332]
+   76b10: 7b 44                        	add	r3, pc
+   76b12: 1b 68                        	ldr	r3, [r3]
+   76b14: 00 93                        	str	r3, [sp]
+   76b16: 32 4b                        	ldr	r3, [pc, #200]
+   76b18: e3 58                        	ldr	r3, [r4, r3]
+   76b1a: 18 46                        	mov	r0, r3
+   76b1c: 4f f4 00 71                  	mov.w	r1, #512
+   76b20: 2a 4b                        	ldr	r3, [pc, #168]
+   76b22: e3 58                        	ldr	r3, [r4, r3]
+   76b24: 1a 46                        	mov	r2, r3
+   76b26: 4e 4b                        	ldr	r3, [pc, #312]
+   76b28: 7b 44                        	add	r3, pc
+   76b2a: 0e f0 b9 fe                  	bl	#60786
+   76b2e: 4f f0 01 00                  	mov.w	r0, #1
+   76b32: ee f7 01 fd                  	bl	#-71166
+   76b36: 03 46                        	mov	r3, r0
+   76b38: 00 2b                        	cmp	r3, #0
+   76b3a: 0c d0                        	beq	#24 <RIL_Init+0x50a>
+   76b3c: fd f7 b8 fe                  	bl	#-8848
+   76b40: 03 46                        	mov	r3, r0
+   76b42: 01 2b                        	cmp	r3, #1
+   76b44: 07 d1                        	bne	#14 <RIL_Init+0x50a>
+   76b46: 4f f0 04 00                  	mov.w	r0, #4
+   76b4a: 25 4b                        	ldr	r3, [pc, #148]
+   76b4c: e3 58                        	ldr	r3, [r4, r3]
+   76b4e: 19 46                        	mov	r1, r3
+   76b50: 10 f0 60 fd                  	bl	#68288
+   76b54: 0f e0                        	b	#30 <RIL_Init+0x52a>
+   76b56: 4f f0 04 00                  	mov.w	r0, #4
+   76b5a: 21 4b                        	ldr	r3, [pc, #132]
+   76b5c: e3 58                        	ldr	r3, [r4, r3]
+   76b5e: 19 46                        	mov	r1, r3
+   76b60: 0f f0 24 fb                  	bl	#63048
+   76b64: 1e 4b                        	ldr	r3, [pc, #120]
+   76b66: e3 58                        	ldr	r3, [r4, r3]
+   76b68: 1a 46                        	mov	r2, r3
+   76b6a: 3e 4b                        	ldr	r3, [pc, #248]
+   76b6c: 7b 44                        	add	r3, pc
+   76b6e: 18 46                        	mov	r0, r3
+   76b70: 11 46                        	mov	r1, r2
+   76b72: e9 f7 22 ea                  	blx	#-93116
+   76b76: 13 4b                        	ldr	r3, [pc, #76]
+   76b78: e3 58                        	ldr	r3, [r4, r3]
+   76b7a: 18 46                        	mov	r0, r3
+   76b7c: e9 f7 96 e8                  	blx	#-93908
+   76b80: 39 4b                        	ldr	r3, [pc, #228]
+   76b82: e3 58                        	ldr	r3, [r4, r3]
+   76b84: 05 9a                        	ldr	r2, [sp, #20]
+   76b86: 1a 60                        	str	r2, [r3]
+   76b88: 37 4b                        	ldr	r3, [pc, #220]
+   76b8a: e3 58                        	ldr	r3, [r4, r3]
+   76b8c: 05 9a                        	ldr	r2, [sp, #20]
+   76b8e: 5a 60                        	str	r2, [r3, #4]
+   76b90: 00 f0 cc fe                  	bl	#3480
+   76b94: 03 f0 20 fd                  	bl	#14912
+   76b98: 0d f0 a8 fd                  	bl	#56144
+   76b9c: fc f7 9e fa                  	bl	#-15044
+   76ba0: 0e f0 86 f9                  	bl	#58124
+   76ba4: fc f7 f4 ff                  	bl	#-12312
+   76ba8: ea f7 bc fe                  	bl	#-86664
+   76bac: 2f 4b                        	ldr	r3, [pc, #188]
+   76bae: 7b 44                        	add	r3, pc
+   76bb0: 18 46                        	mov	r0, r3
+   76bb2: 08 b0                        	add	sp, #32
+   76bb4: 10 bd                        	pop	{r4, pc}
+   76bb6: 00 bf                        	nop
+   76bb8: 52 45                        	cmp	r2, r10
+   76bba: 32 00                        	movs	r2, r6
+   76bbc: 28 98                        	ldr	r0, [sp, #160]
+   76bbe: 2c 00                        	movs	r4, r5
+   76bc0: d4 fe ff ff                  	mrc2	p15, #6, apsr_nzcv, c4, c15, #7
+   76bc4: c4 fe ff ff                  	mcr2	p15, #6, pc, c4, c15, #7
+   76bc8: c8 fe ff ff                  	mcr2	p15, #6, pc, c8, c15, #7
+   76bcc: cc fe ff ff                  	mcr2	p15, #6, pc, c12, c15, #7
+   76bd0: 7a 7c                        	ldrb	r2, [r7, #17]
+   76bd2: 2c 00                        	movs	r4, r5
+   76bd4: 6a 7c                        	ldrb	r2, [r5, #17]
+   76bd6: 2c 00                        	movs	r4, r5
+   76bd8: 9a 97                        	str	r7, [sp, #616]
+   76bda: 2c 00                        	movs	r4, r5
+   76bdc: 22 9f                        	ldr	r7, [sp, #136]
+   76bde: 2c 00                        	movs	r4, r5
+   76be0: d0 fe ff ff                  	mrc2	p15, #6, apsr_nzcv, c0, c15, #7
+   76be4: 0e 7c                        	ldrb	r6, [r1, #16]
+   76be6: 2c 00                        	movs	r4, r5
+   76be8: 3e 97                        	str	r7, [sp, #248]
+   76bea: 2c 00                        	movs	r4, r5
+   76bec: ae 9e                        	ldr	r6, [sp, #696]
+   76bee: 2c 00                        	movs	r4, r5
+   76bf0: e6 5e                        	ldrsh	r6, [r4, r3]
+   76bf2: 30 00                        	movs	r0, r6
+   76bf4: 3a 7b                        	ldrb	r2, [r7, #12]
+   76bf6: 2c 00                        	movs	r4, r5
+   76bf8: 2e 7b                        	ldrb	r6, [r5, #12]
+   76bfa: 2c 00                        	movs	r4, r5
+   76bfc: 8a 96                        	str	r6, [sp, #552]
+   76bfe: 2c 00                        	movs	r4, r5
+   76c00: ec 9d                        	ldr	r5, [sp, #944]
+   76c02: 2c 00                        	movs	r4, r5
+   76c04: e2 7a                        	ldrb	r2, [r4, #11]
+   76c06: 2c 00                        	movs	r4, r5
+   76c08: 3e 96                        	str	r6, [sp, #248]
+   76c0a: 2c 00                        	movs	r4, r5
+   76c0c: 8c 9d                        	ldr	r5, [sp, #560]
+   76c0e: 2c 00                        	movs	r4, r5
+   76c10: dc 5d                        	ldrb	r4, [r3, r7]
+   76c12: 30 00                        	movs	r0, r6
+   76c14: f8 95                        	str	r5, [sp, #992]
+   76c16: 2c 00                        	movs	r4, r5
+   76c18: 04 7a                        	ldrb	r4, [r0, #8]
+   76c1a: 2c 00                        	movs	r4, r5
+   76c1c: f8 79                        	ldrb	r0, [r7, #7]
+   76c1e: 2c 00                        	movs	r4, r5
+   76c20: 9c 95                        	str	r5, [sp, #624]
+   76c22: 2c 00                        	movs	r4, r5
+   76c24: b6 9c                        	ldr	r4, [sp, #728]
+   76c26: 2c 00                        	movs	r4, r5
+   76c28: ac 79                        	ldrb	r4, [r5, #6]
+   76c2a: 2c 00                        	movs	r4, r5
+   76c2c: 50 95                        	str	r5, [sp, #320]
+   76c2e: 2c 00                        	movs	r4, r5
+   76c30: 56 9c                        	ldr	r4, [sp, #344]
+   76c32: 2c 00                        	movs	r4, r5
+   76c34: b6 5c                        	ldrb	r6, [r6, r2]
+   76c36: 30 00                        	movs	r0, r6
+   76c38: de 7b                        	ldrb	r6, [r3, #15]
+   76c3a: 32 00                        	movs	r2, r6
+   76c3c: d2 7b                        	ldrb	r2, [r2, #15]
+   76c3e: 32 00                        	movs	r2, r6
+   76c40: be 78                        	ldrb	r6, [r7, #2]
+   76c42: 2c 00                        	movs	r4, r5
+   76c44: b2 78                        	ldrb	r2, [r6, #2]
+   76c46: 2c 00                        	movs	r4, r5
+   76c48: 7a 94                        	str	r4, [sp, #488]
+   76c4a: 2c 00                        	movs	r4, r5
+   76c4c: 58 7b                        	ldrb	r0, [r3, #13]
+   76c4e: 32 00                        	movs	r2, r6
+   76c50: 6a 9b                        	ldr	r3, [sp, #424]
+   76c52: 2c 00                        	movs	r4, r5
+   76c54: 62 78                        	ldrb	r2, [r4, #1]
+   76c56: 2c 00                        	movs	r4, r5
+   76c58: 2a 94                        	str	r4, [sp, #168]
+   76c5a: 2c 00                        	movs	r4, r5
+   76c5c: 08 7b                        	ldrb	r0, [r1, #12]
+   76c5e: 32 00                        	movs	r2, r6
+   76c60: 08 9b                        	ldr	r3, [sp, #32]
+   76c62: 2c 00                        	movs	r4, r5
+   76c64: 78 5b                        	ldrh	r0, [r7, r5]
+   76c66: 30 00                        	movs	r0, r6
+   76c68: c0 fe ff ff                  	mcr2	p15, #6, pc, c0, c15, #7
+   76c6c: 7e 58                        	ldr	r6, [r7, r1]
+   76c6e: 30 00                        	movs	r0, r6
+   76c70: 84 b0                        	sub	sp, #16
+   76c72: 01 90                        	str	r0, [sp, #4]
+   76c74: 01 9b                        	ldr	r3, [sp, #4]
+   76c76: 3b 2b                        	cmp	r3, #59
+   76c78: 00 f0 8f 80                  	beq.w	#286 <RIL_Init+0x74e>
+   76c7c: 3b 2b                        	cmp	r3, #59
+   76c7e: 40 dc                        	bgt	#128 <RIL_Init+0x6b6>
+   76c80: 1d 2b                        	cmp	r3, #29
+   76c82: 00 f0 ac 80                  	beq.w	#344 <RIL_Init+0x792>
+   76c86: 1d 2b                        	cmp	r3, #29
+   76c88: 1c dc                        	bgt	#56 <RIL_Init+0x678>
+   76c8a: 16 2b                        	cmp	r3, #22
+   76c8c: 10 dc                        	bgt	#32 <RIL_Init+0x664>
+   76c8e: 13 2b                        	cmp	r3, #19
+   76c90: 7d da                        	bge	#250 <RIL_Init+0x742>
+   76c92: 0b 2b                        	cmp	r3, #11
+   76c94: 00 f0 81 80                  	beq.w	#258 <RIL_Init+0x74e>
+   76c98: 0b 2b                        	cmp	r3, #11
+   76c9a: 05 dc                        	bgt	#10 <RIL_Init+0x65c>
+   76c9c: 03 f1 ff 33                  	add.w	r3, r3, #4294967295
+   76ca0: 07 2b                        	cmp	r3, #7
+   76ca2: 00 f2 a0 80                  	bhi.w	#320 <RIL_Init+0x79a>
+   76ca6: 78 e0                        	b	#240 <RIL_Init+0x74e>
+   76ca8: 11 2b                        	cmp	r3, #17
+   76caa: 00 f3 9c 80                  	bgt.w	#312 <RIL_Init+0x79a>
+   76cae: 8a e0                        	b	#276 <RIL_Init+0x77a>
+   76cb0: 1a 2b                        	cmp	r3, #26
+   76cb2: 72 dc                        	bgt	#228 <RIL_Init+0x74e>
+   76cb4: 19 2b                        	cmp	r3, #25
+   76cb6: 80 f2 8c 80                  	bge.w	#280 <RIL_Init+0x786>
+   76cba: 17 2b                        	cmp	r3, #23
+   76cbc: 77 d0                        	beq	#238 <RIL_Init+0x762>
+   76cbe: 18 2b                        	cmp	r3, #24
+   76cc0: 7b d0                        	beq	#246 <RIL_Init+0x76e>
+   76cc2: 90 e0                        	b	#288 <RIL_Init+0x79a>
+   76cc4: 2f 2b                        	cmp	r3, #47
+   76cc6: 0e dc                        	bgt	#28 <RIL_Init+0x69a>
+   76cc8: 2e 2b                        	cmp	r3, #46
+   76cca: 6a da                        	bge	#212 <RIL_Init+0x756>
+   76ccc: 2b 2b                        	cmp	r3, #43
+   76cce: 07 dc                        	bgt	#14 <RIL_Init+0x694>
+   76cd0: 29 2b                        	cmp	r3, #41
+   76cd2: 62 da                        	bge	#196 <RIL_Init+0x74e>
+   76cd4: a3 f1 26 03                  	sub.w	r3, r3, #38
+   76cd8: 01 2b                        	cmp	r3, #1
+   76cda: 00 f2 84 80                  	bhi.w	#264 <RIL_Init+0x79a>
+   76cde: 56 e0                        	b	#172 <RIL_Init+0x742>
+   76ce0: 2d 2b                        	cmp	r3, #45
+   76ce2: 54 d0                        	beq	#168 <RIL_Init+0x742>
+   76ce4: 7f e0                        	b	#254 <RIL_Init+0x79a>
+   76ce6: 33 2b                        	cmp	r3, #51
+   76ce8: 51 d0                        	beq	#162 <RIL_Init+0x742>
+   76cea: 33 2b                        	cmp	r3, #51
+   76cec: 02 dc                        	bgt	#4 <RIL_Init+0x6a8>
+   76cee: 31 2b                        	cmp	r3, #49
+   76cf0: 79 db                        	blt	#242 <RIL_Init+0x79a>
+   76cf2: 62 e0                        	b	#196 <RIL_Init+0x76e>
+   76cf4: 34 2b                        	cmp	r3, #52
+   76cf6: 66 d0                        	beq	#204 <RIL_Init+0x77a>
+   76cf8: a3 f1 38 03                  	sub.w	r3, r3, #56
+   76cfc: 01 2b                        	cmp	r3, #1
+   76cfe: 72 d8                        	bhi	#228 <RIL_Init+0x79a>
+   76d00: 4b e0                        	b	#150 <RIL_Init+0x74e>
+   76d02: 5f 2b                        	cmp	r3, #95
+   76d04: 43 d0                        	beq	#134 <RIL_Init+0x742>
+   76d06: 5f 2b                        	cmp	r3, #95
+   76d08: 1f dc                        	bgt	#62 <RIL_Init+0x6fe>
+   76d0a: 4c 2b                        	cmp	r3, #76
+   76d0c: 0f dc                        	bgt	#30 <RIL_Init+0x6e2>
+   76d0e: 4a 2b                        	cmp	r3, #74
+   76d10: 3d da                        	bge	#122 <RIL_Init+0x742>
+   76d12: 42 2b                        	cmp	r3, #66
+   76d14: 3b d0                        	beq	#118 <RIL_Init+0x742>
+   76d16: 42 2b                        	cmp	r3, #66
+   76d18: 04 dc                        	bgt	#8 <RIL_Init+0x6d8>
+   76d1a: 3d 2b                        	cmp	r3, #61
+   76d1c: 37 d0                        	beq	#110 <RIL_Init+0x742>
+   76d1e: 3f 2b                        	cmp	r3, #63
+   76d20: 57 d0                        	beq	#174 <RIL_Init+0x786>
+   76d22: 60 e0                        	b	#192 <RIL_Init+0x79a>
+   76d24: 47 2b                        	cmp	r3, #71
+   76d26: 38 dd                        	ble	#112 <RIL_Init+0x74e>
+   76d28: 48 2b                        	cmp	r3, #72
+   76d2a: 4c d0                        	beq	#152 <RIL_Init+0x77a>
+   76d2c: 5b e0                        	b	#182 <RIL_Init+0x79a>
+   76d2e: 53 2b                        	cmp	r3, #83
+   76d30: 2d d0                        	beq	#90 <RIL_Init+0x742>
+   76d32: 53 2b                        	cmp	r3, #83
+   76d34: 04 dc                        	bgt	#8 <RIL_Init+0x6f4>
+   76d36: 4f 2b                        	cmp	r3, #79
+   76d38: 29 d0                        	beq	#82 <RIL_Init+0x742>
+   76d3a: 51 2b                        	cmp	r3, #81
+   76d3c: 27 d0                        	beq	#78 <RIL_Init+0x742>
+   76d3e: 52 e0                        	b	#164 <RIL_Init+0x79a>
+   76d40: 55 2b                        	cmp	r3, #85
+   76d42: 3a d0                        	beq	#116 <RIL_Init+0x76e>
+   76d44: 57 2b                        	cmp	r3, #87
+   76d46: 44 d0                        	beq	#136 <RIL_Init+0x786>
+   76d48: 4d e0                        	b	#154 <RIL_Init+0x79a>
+   76d4a: 6e 2b                        	cmp	r3, #110
+   76d4c: 41 d0                        	beq	#130 <RIL_Init+0x786>
+   76d4e: 6e 2b                        	cmp	r3, #110
+   76d50: 0d dc                        	bgt	#26 <RIL_Init+0x722>
+   76d52: 67 2b                        	cmp	r3, #103
+   76d54: 21 d0                        	beq	#66 <RIL_Init+0x74e>
+   76d56: 67 2b                        	cmp	r3, #103
+   76d58: 04 dc                        	bgt	#8 <RIL_Init+0x718>
+   76d5a: a3 f1 62 03                  	sub.w	r3, r3, #98
+   76d5e: 01 2b                        	cmp	r3, #1
+   76d60: 41 d8                        	bhi	#130 <RIL_Init+0x79a>
+   76d62: 14 e0                        	b	#40 <RIL_Init+0x742>
+   76d64: 68 2b                        	cmp	r3, #104
+   76d66: 12 d0                        	beq	#36 <RIL_Init+0x742>
+   76d68: 6c 2b                        	cmp	r3, #108
+   76d6a: 3c db                        	blt	#120 <RIL_Init+0x79a>
+   76d6c: 0f e0                        	b	#30 <RIL_Init+0x742>
+   76d6e: 7b 2b                        	cmp	r3, #123
+   76d70: 06 dc                        	bgt	#12 <RIL_Init+0x734>
+   76d72: 76 2b                        	cmp	r3, #118
+   76d74: 11 da                        	bge	#34 <RIL_Init+0x74e>
+   76d76: 6f 2b                        	cmp	r3, #111
+   76d78: 0f d0                        	beq	#30 <RIL_Init+0x74e>
+   76d7a: 75 2b                        	cmp	r3, #117
+   76d7c: 07 d0                        	beq	#14 <RIL_Init+0x742>
+   76d7e: 32 e0                        	b	#100 <RIL_Init+0x79a>
+   76d80: a3 f5 1c 53                  	sub.w	r3, r3, #9984
+   76d84: a3 f1 2a 03                  	sub.w	r3, r3, #42
+   76d88: 03 2b                        	cmp	r3, #3
+   76d8a: 2c d8                        	bhi	#88 <RIL_Init+0x79a>
+   76d8c: 05 e0                        	b	#10 <RIL_Init+0x74e>
+   76d8e: 4f f0 10 03                  	mov.w	r3, #16
+   76d92: c4 f2 00 03                  	movt	r3, #16384
+   76d96: 03 93                        	str	r3, [sp, #12]
+   76d98: 2b e0                        	b	#86 <RIL_Init+0x7a6>
+   76d9a: 4f f0 00 53                  	mov.w	r3, #536870912
+   76d9e: 03 93                        	str	r3, [sp, #12]
+   76da0: 27 e0                        	b	#78 <RIL_Init+0x7a6>
+   76da2: 4f f0 10 03                  	mov.w	r3, #16
+   76da6: c4 f6 00 43                  	movt	r3, #19456
+   76daa: 03 93                        	str	r3, [sp, #12]
+   76dac: 21 e0                        	b	#66 <RIL_Init+0x7a6>
+   76dae: 4f f0 10 03                  	mov.w	r3, #16
+   76db2: c4 f2 00 03                  	movt	r3, #16384
+   76db6: 03 93                        	str	r3, [sp, #12]
+   76db8: 1b e0                        	b	#54 <RIL_Init+0x7a6>
+   76dba: 4f f0 60 03                  	mov.w	r3, #96
+   76dbe: c5 f6 00 13                  	movt	r3, #22784
+   76dc2: 03 93                        	str	r3, [sp, #12]
+   76dc4: 15 e0                        	b	#42 <RIL_Init+0x7a6>
+   76dc6: 4f f0 10 03                  	mov.w	r3, #16
+   76dca: c5 f6 00 13                  	movt	r3, #22784
+   76dce: 03 93                        	str	r3, [sp, #12]
+   76dd0: 0f e0                        	b	#30 <RIL_Init+0x7a6>
+   76dd2: 4f f0 10 03                  	mov.w	r3, #16
+   76dd6: c5 f2 00 03                  	movt	r3, #20480
+   76dda: 03 93                        	str	r3, [sp, #12]
+   76ddc: 09 e0                        	b	#18 <RIL_Init+0x7a6>
+   76dde: 4f f0 00 53                  	mov.w	r3, #536870912
+   76de2: 03 93                        	str	r3, [sp, #12]
+   76de4: 05 e0                        	b	#10 <RIL_Init+0x7a6>
+   76de6: 4f f0 01 03                  	mov.w	r3, #1
+   76dea: c8 f2 00 03                  	movt	r3, #32768
+   76dee: 03 93                        	str	r3, [sp, #12]
+   76df0: 00 bf                        	nop
+   76df2: 03 9b                        	ldr	r3, [sp, #12]
+   76df4: 18 46                        	mov	r0, r3
+   76df6: 04 b0                        	add	sp, #16
+   76df8: 70 47                        	bx	lr
+   76dfa: 00 bf                        	nop
+   76dfc: 10 b5                        	push	{r4, lr}
+   76dfe: a0 b0                        	sub	sp, #128
+   76e00: 07 90                        	str	r0, [sp, #28]
+   76e02: 06 91                        	str	r1, [sp, #24]
+   76e04: 05 92                        	str	r2, [sp, #20]
+   76e06: 04 93                        	str	r3, [sp, #16]
+   76e08: df f8 54 45                  	ldr.w	r4, [pc, #1364]
+   76e0c: 7c 44                        	add	r4, pc
+   76e0e: 1a ab                        	add	r3, sp, #104
+   76e10: 4f f0 00 02                  	mov.w	r2, #0
+   76e14: 1a 60                        	str	r2, [r3]
+   76e16: 03 f1 04 03                  	add.w	r3, r3, #4
+   76e1a: 4f f0 00 02                  	mov.w	r2, #0
+   76e1e: 1a 60                        	str	r2, [r3]
+   76e20: 03 f1 04 03                  	add.w	r3, r3, #4
+   76e24: 4f f0 00 02                  	mov.w	r2, #0
+   76e28: 1a 60                        	str	r2, [r3]
+   76e2a: 03 f1 04 03                  	add.w	r3, r3, #4
+   76e2e: 4f f0 00 02                  	mov.w	r2, #0
+   76e32: 1a 60                        	str	r2, [r3]
+   76e34: 03 f1 04 03                  	add.w	r3, r3, #4
+   76e38: 4f f0 00 02                  	mov.w	r2, #0
+   76e3c: 1a 60                        	str	r2, [r3]
+   76e3e: 03 f1 04 03                  	add.w	r3, r3, #4
+   76e42: 4f f0 00 02                  	mov.w	r2, #0
+   76e46: 1a 60                        	str	r2, [r3]
+   76e48: 03 f1 04 03                  	add.w	r3, r3, #4
+   76e4c: 06 9b                        	ldr	r3, [sp, #24]
+   76e4e: 1c 93                        	str	r3, [sp, #112]
+   76e50: 05 9b                        	ldr	r3, [sp, #20]
+   76e52: 1d 93                        	str	r3, [sp, #116]
+   76e54: 04 9b                        	ldr	r3, [sp, #16]
+   76e56: 1e 93                        	str	r3, [sp, #120]
+   76e58: 07 9b                        	ldr	r3, [sp, #28]
+   76e5a: 1f 93                        	str	r3, [sp, #124]
+   76e5c: 22 9b                        	ldr	r3, [sp, #136]
+   76e5e: 1a 93                        	str	r3, [sp, #104]
+   76e60: 4f f0 00 03                  	mov.w	r3, #0
+   76e64: 1b 93                        	str	r3, [sp, #108]
+   76e66: 4f f0 02 03                  	mov.w	r3, #2
+   76e6a: 0e 93                        	str	r3, [sp, #56]
+   76e6c: df f8 f4 34                  	ldr.w	r3, [pc, #1268]
+   76e70: e3 58                        	ldr	r3, [r4, r3]
+   76e72: 18 46                        	mov	r0, r3
+   76e74: e8 f7 14 ef                  	blx	#-94680
+   76e78: e9 f7 8c e8                  	blx	#-93928
+   76e7c: 03 46                        	mov	r3, r0
+   76e7e: 18 46                        	mov	r0, r3
+   76e80: df f8 e4 34                  	ldr.w	r3, [pc, #1252]
+   76e84: e3 58                        	ldr	r3, [r4, r3]
+   76e86: 19 46                        	mov	r1, r3
+   76e88: 10 f0 1c fe                  	bl	#68664
+   76e8c: 03 46                        	mov	r3, r0
+   76e8e: 01 2b                        	cmp	r3, #1
+   76e90: 3c d1                        	bne	#120 <RIL_Init+0x8c0>
+   76e92: df f8 d8 34                  	ldr.w	r3, [pc, #1240]
+   76e96: e3 58                        	ldr	r3, [r4, r3]
+   76e98: 18 46                        	mov	r0, r3
+   76e9a: df f8 d4 34                  	ldr.w	r3, [pc, #1236]
+   76e9e: 7b 44                        	add	r3, pc
+   76ea0: 19 46                        	mov	r1, r3
+   76ea2: 4f f4 00 72                  	mov.w	r2, #512
+   76ea6: e9 f7 7c e8                  	blx	#-93960
+   76eaa: df f8 c0 34                  	ldr.w	r3, [pc, #1216]
+   76eae: e3 58                        	ldr	r3, [r4, r3]
+   76eb0: 18 46                        	mov	r0, r3
+   76eb2: df f8 c0 34                  	ldr.w	r3, [pc, #1216]
+   76eb6: 7b 44                        	add	r3, pc
+   76eb8: 19 46                        	mov	r1, r3
+   76eba: 4f f4 00 72                  	mov.w	r2, #512
+   76ebe: e9 f7 76 e8                  	blx	#-93972
+   76ec2: df f8 a8 34                  	ldr.w	r3, [pc, #1192]
+   76ec6: e3 58                        	ldr	r3, [r4, r3]
+   76ec8: 18 46                        	mov	r0, r3
+   76eca: df f8 ac 34                  	ldr.w	r3, [pc, #1196]
+   76ece: 7b 44                        	add	r3, pc
+   76ed0: 19 46                        	mov	r1, r3
+   76ed2: 4f f4 00 72                  	mov.w	r2, #512
+   76ed6: e9 f7 6a e8                  	blx	#-93996
+   76eda: 07 98                        	ldr	r0, [sp, #28]
+   76edc: 0f f0 de f9                  	bl	#62396
+   76ee0: 02 46                        	mov	r2, r0
+   76ee2: df f8 98 34                  	ldr.w	r3, [pc, #1176]
+   76ee6: 7b 44                        	add	r3, pc
+   76ee8: 00 93                        	str	r3, [sp]
+   76eea: 01 92                        	str	r2, [sp, #4]
+   76eec: df f8 90 34                  	ldr.w	r3, [pc, #1168]
+   76ef0: e3 58                        	ldr	r3, [r4, r3]
+   76ef2: 18 46                        	mov	r0, r3
+   76ef4: 4f f4 00 71                  	mov.w	r1, #512
+   76ef8: df f8 70 34                  	ldr.w	r3, [pc, #1136]
+   76efc: e3 58                        	ldr	r3, [r4, r3]
+   76efe: 1a 46                        	mov	r2, r3
+   76f00: df f8 64 34                  	ldr.w	r3, [pc, #1124]
+   76f04: e3 58                        	ldr	r3, [r4, r3]
+   76f06: 0e f0 cb fc                  	bl	#59798
+   76f0a: 2b e0                        	b	#86 <RIL_Init+0x918>
+   76f0c: df f8 5c 34                  	ldr.w	r3, [pc, #1116]
+   76f10: e3 58                        	ldr	r3, [r4, r3]
+   76f12: 18 46                        	mov	r0, r3
+   76f14: df f8 6c 34                  	ldr.w	r3, [pc, #1132]
+   76f18: 7b 44                        	add	r3, pc
+   76f1a: 19 46                        	mov	r1, r3
+   76f1c: 4f f4 00 72                  	mov.w	r2, #512
+   76f20: e9 f7 3e e8                  	blx	#-94084
+   76f24: df f8 44 34                  	ldr.w	r3, [pc, #1092]
+   76f28: e3 58                        	ldr	r3, [r4, r3]
+   76f2a: 18 46                        	mov	r0, r3
+   76f2c: df f8 58 34                  	ldr.w	r3, [pc, #1112]
+   76f30: 7b 44                        	add	r3, pc
+   76f32: 19 46                        	mov	r1, r3
+   76f34: 4f f4 00 72                  	mov.w	r2, #512
+   76f38: e9 f7 38 e8                  	blx	#-94096
+   76f3c: 07 98                        	ldr	r0, [sp, #28]
+   76f3e: 0f f0 ad f9                  	bl	#62298
+   76f42: 03 46                        	mov	r3, r0
+   76f44: 00 93                        	str	r3, [sp]
+   76f46: df f8 38 34                  	ldr.w	r3, [pc, #1080]
+   76f4a: e3 58                        	ldr	r3, [r4, r3]
+   76f4c: 18 46                        	mov	r0, r3
+   76f4e: 4f f4 00 71                  	mov.w	r1, #512
+   76f52: df f8 18 34                  	ldr.w	r3, [pc, #1048]
+   76f56: e3 58                        	ldr	r3, [r4, r3]
+   76f58: 1a 46                        	mov	r2, r3
+   76f5a: df f8 30 34                  	ldr.w	r3, [pc, #1072]
+   76f5e: 7b 44                        	add	r3, pc
+   76f60: 0e f0 9e fc                  	bl	#59708
+   76f64: 4f f0 01 00                  	mov.w	r0, #1
+   76f68: ee f7 e6 fa                  	bl	#-72244
+   76f6c: 03 46                        	mov	r3, r0
+   76f6e: 00 2b                        	cmp	r3, #0
+   76f70: 0c d0                        	beq	#24 <RIL_Init+0x940>
+   76f72: fd f7 9d fc                  	bl	#-9926
+   76f76: 03 46                        	mov	r3, r0
+   76f78: 01 2b                        	cmp	r3, #1
+   76f7a: 07 d1                        	bne	#14 <RIL_Init+0x940>
+   76f7c: 4f f0 04 00                  	mov.w	r0, #4
+   76f80: ff 4b                        	ldr	r3, [pc, #1020]
+   76f82: e3 58                        	ldr	r3, [r4, r3]
+   76f84: 19 46                        	mov	r1, r3
+   76f86: 10 f0 45 fb                  	bl	#67210
+   76f8a: 0f e0                        	b	#30 <RIL_Init+0x960>
+   76f8c: 4f f0 04 00                  	mov.w	r0, #4
+   76f90: fb 4b                        	ldr	r3, [pc, #1004]
+   76f92: e3 58                        	ldr	r3, [r4, r3]
+   76f94: 19 46                        	mov	r1, r3
+   76f96: 0f f0 09 f9                  	bl	#61970
+   76f9a: f9 4b                        	ldr	r3, [pc, #996]
+   76f9c: e3 58                        	ldr	r3, [r4, r3]
+   76f9e: 1a 46                        	mov	r2, r3
+   76fa0: fb 4b                        	ldr	r3, [pc, #1004]
+   76fa2: 7b 44                        	add	r3, pc
+   76fa4: 18 46                        	mov	r0, r3
+   76fa6: 11 46                        	mov	r1, r2
+   76fa8: e9 f7 06 e8                  	blx	#-94196
+   76fac: ed 4b                        	ldr	r3, [pc, #948]
+   76fae: e3 58                        	ldr	r3, [r4, r3]
+   76fb0: 18 46                        	mov	r0, r3
+   76fb2: e8 f7 7c ee                  	blx	#-94984
+   76fb6: 4f f0 00 03                  	mov.w	r3, #0
+   76fba: 09 93                        	str	r3, [sp, #36]
+   76fbc: 1c 9b                        	ldr	r3, [sp, #112]
+   76fbe: 1a 46                        	mov	r2, r3
+   76fc0: 09 ab                        	add	r3, sp, #36
+   76fc2: 10 46                        	mov	r0, r2
+   76fc4: 19 46                        	mov	r1, r3
+   76fc6: f3 f7 65 f9                  	bl	#-52534
+   76fca: 03 46                        	mov	r3, r0
+   76fcc: 00 2b                        	cmp	r3, #0
+   76fce: 02 d1                        	bne	#4 <RIL_Init+0x98a>
+   76fd0: 09 9b                        	ldr	r3, [sp, #36]
+   76fd2: 00 2b                        	cmp	r3, #0
+   76fd4: 03 d1                        	bne	#6 <RIL_Init+0x992>
+   76fd6: 4f f0 06 03                  	mov.w	r3, #6
+   76fda: 0e 93                        	str	r3, [sp, #56]
+   76fdc: bc e1                        	b	#888 <RIL_Init+0xd0c>
+   76fde: ed 4b                        	ldr	r3, [pc, #948]
+   76fe0: 7b 44                        	add	r3, pc
+   76fe2: 0f 93                        	str	r3, [sp, #60]
+   76fe4: 0f 9b                        	ldr	r3, [sp, #60]
+   76fe6: 1b 68                        	ldr	r3, [r3]
+   76fe8: 11 93                        	str	r3, [sp, #68]
+   76fea: 0f 9b                        	ldr	r3, [sp, #60]
+   76fec: 03 f1 04 03                  	add.w	r3, r3, #4
+   76ff0: 0f 93                        	str	r3, [sp, #60]
+   76ff2: 11 9b                        	ldr	r3, [sp, #68]
+   76ff4: 00 2b                        	cmp	r3, #0
+   76ff6: 03 d0                        	beq	#6 <RIL_Init+0x9b4>
+   76ff8: 1c 9a                        	ldr	r2, [sp, #112]
+   76ffa: 11 9b                        	ldr	r3, [sp, #68]
+   76ffc: 9a 42                        	cmp	r2, r3
+   76ffe: f1 d1                        	bne	#-30 <RIL_Init+0x998>
+   77000: 1c 9a                        	ldr	r2, [sp, #112]
+   77002: 11 9b                        	ldr	r3, [sp, #68]
+   77004: 9a 42                        	cmp	r2, r3
+   77006: 40 f0 97 81                  	bne.w	#814 <RIL_Init+0xcec>
+   7700a: 4f f0 14 00                  	mov.w	r0, #20
+   7700e: fd f7 93 f9                  	bl	#-11482
+   77012: 03 46                        	mov	r3, r0
+   77014: 10 93                        	str	r3, [sp, #64]
+   77016: 10 9b                        	ldr	r3, [sp, #64]
+   77018: 00 2b                        	cmp	r3, #0
+   7701a: 03 d1                        	bne	#6 <RIL_Init+0x9d8>
+   7701c: 4f f0 02 03                  	mov.w	r3, #2
+   77020: 0e 93                        	str	r3, [sp, #56]
+   77022: 99 e1                        	b	#818 <RIL_Init+0xd0c>
+   77024: 10 9b                        	ldr	r3, [sp, #64]
+   77026: 1a 46                        	mov	r2, r3
+   77028: 4f f0 14 03                  	mov.w	r3, #20
+   7702c: 10 46                        	mov	r0, r2
+   7702e: 4f f0 00 01                  	mov.w	r1, #0
+   77032: 1a 46                        	mov	r2, r3
+   77034: e8 f7 ac ee                  	blx	#-94888
+   77038: 1c 9a                        	ldr	r2, [sp, #112]
+   7703a: 10 9b                        	ldr	r3, [sp, #64]
+   7703c: 1a 60                        	str	r2, [r3]
+   7703e: 1f 9a                        	ldr	r2, [sp, #124]
+   77040: 10 9b                        	ldr	r3, [sp, #64]
+   77042: 5a 60                        	str	r2, [r3, #4]
+   77044: 0a ab                        	add	r3, sp, #40
+   77046: 0b aa                        	add	r2, sp, #44
+   77048: 00 92                        	str	r2, [sp]
+   7704a: 0c aa                        	add	r2, sp, #48
+   7704c: 01 92                        	str	r2, [sp, #4]
+   7704e: 0d aa                        	add	r2, sp, #52
+   77050: 02 92                        	str	r2, [sp, #8]
+   77052: 06 98                        	ldr	r0, [sp, #24]
+   77054: 05 99                        	ldr	r1, [sp, #20]
+   77056: 04 9a                        	ldr	r2, [sp, #16]
+   77058: 01 f0 96 ff                  	bl	#7980
+   7705c: 03 46                        	mov	r3, r0
+   7705e: 12 93                        	str	r3, [sp, #72]
+   77060: 10 9b                        	ldr	r3, [sp, #64]
+   77062: 12 9a                        	ldr	r2, [sp, #72]
+   77064: da 60                        	str	r2, [r3, #12]
+   77066: 12 9b                        	ldr	r3, [sp, #72]
+   77068: 02 2b                        	cmp	r3, #2
+   7706a: 07 d0                        	beq	#14 <RIL_Init+0xa30>
+   7706c: 03 2b                        	cmp	r3, #3
+   7706e: 10 d0                        	beq	#32 <RIL_Init+0xa46>
+   77070: 01 2b                        	cmp	r3, #1
+   77072: 07 d1                        	bne	#14 <RIL_Init+0xa38>
+   77074: 0a 9a                        	ldr	r2, [sp, #40]
+   77076: 10 9b                        	ldr	r3, [sp, #64]
+   77078: 1a 61                        	str	r2, [r3, #16]
+   7707a: 0b e0                        	b	#22 <RIL_Init+0xa48>
+   7707c: 0c 9a                        	ldr	r2, [sp, #48]
+   7707e: 10 9b                        	ldr	r3, [sp, #64]
+   77080: 1a 61                        	str	r2, [r3, #16]
+   77082: 07 e0                        	b	#14 <RIL_Init+0xa48>
+   77084: 10 98                        	ldr	r0, [sp, #64]
+   77086: fd f7 15 fa                  	bl	#-11222
+   7708a: 4f f0 00 03                  	mov.w	r3, #0
+   7708e: 10 93                        	str	r3, [sp, #64]
+   77090: 00 e0                        	b	#0 <RIL_Init+0xa48>
+   77092: 00 bf                        	nop
+   77094: 10 9b                        	ldr	r3, [sp, #64]
+   77096: 00 2b                        	cmp	r3, #0
+   77098: 03 d1                        	bne	#6 <RIL_Init+0xa56>
+   7709a: 4f f0 02 03                  	mov.w	r3, #2
+   7709e: 0e 93                        	str	r3, [sp, #56]
+   770a0: 5a e1                        	b	#692 <RIL_Init+0xd0c>
+   770a2: 04 9a                        	ldr	r2, [sp, #16]
+   770a4: 10 9b                        	ldr	r3, [sp, #64]
+   770a6: 9a 60                        	str	r2, [r3, #8]
+   770a8: 14 ab                        	add	r3, sp, #80
+   770aa: 18 46                        	mov	r0, r3
+   770ac: e8 f7 cc ef                  	blx	#-94312
+   770b0: 14 ab                        	add	r3, sp, #80
+   770b2: 18 46                        	mov	r0, r3
+   770b4: 4f f0 01 01                  	mov.w	r1, #1
+   770b8: e8 f7 cc ef                  	blx	#-94312
+   770bc: 08 aa                        	add	r2, sp, #32
+   770be: 14 ab                        	add	r3, sp, #80
+   770c0: 10 46                        	mov	r0, r2
+   770c2: 19 46                        	mov	r1, r3
+   770c4: b4 4b                        	ldr	r3, [pc, #720]
+   770c6: 7b 44                        	add	r3, pc
+   770c8: 1a 46                        	mov	r2, r3
+   770ca: 10 9b                        	ldr	r3, [sp, #64]
+   770cc: e8 f7 72 ee                  	blx	#-95004
+   770d0: 03 46                        	mov	r3, r0
+   770d2: 13 93                        	str	r3, [sp, #76]
+   770d4: 13 9b                        	ldr	r3, [sp, #76]
+   770d6: 00 2b                        	cmp	r3, #0
+   770d8: 00 f0 9e 80                  	beq.w	#316 <RIL_Init+0xbcc>
+   770dc: a1 4b                        	ldr	r3, [pc, #644]
+   770de: e3 58                        	ldr	r3, [r4, r3]
+   770e0: 18 46                        	mov	r0, r3
+   770e2: e8 f7 de ed                  	blx	#-95300
+   770e6: e8 f7 56 ef                  	blx	#-94548
+   770ea: 03 46                        	mov	r3, r0
+   770ec: 18 46                        	mov	r0, r3
+   770ee: 9e 4b                        	ldr	r3, [pc, #632]
+   770f0: e3 58                        	ldr	r3, [r4, r3]
+   770f2: 19 46                        	mov	r1, r3
+   770f4: 10 f0 e6 fc                  	bl	#68044
+   770f8: 03 46                        	mov	r3, r0
+   770fa: 01 2b                        	cmp	r3, #1
+   770fc: 2f d1                        	bne	#94 <RIL_Init+0xb12>
+   770fe: 9b 4b                        	ldr	r3, [pc, #620]
+   77100: e3 58                        	ldr	r3, [r4, r3]
+   77102: 18 46                        	mov	r0, r3
+   77104: a5 4b                        	ldr	r3, [pc, #660]
+   77106: 7b 44                        	add	r3, pc
+   77108: 19 46                        	mov	r1, r3
+   7710a: 4f f4 00 72                  	mov.w	r2, #512
+   7710e: e8 f7 48 ef                  	blx	#-94576
+   77112: 96 4b                        	ldr	r3, [pc, #600]
+   77114: e3 58                        	ldr	r3, [r4, r3]
+   77116: 18 46                        	mov	r0, r3
+   77118: a1 4b                        	ldr	r3, [pc, #644]
+   7711a: 7b 44                        	add	r3, pc
+   7711c: 19 46                        	mov	r1, r3
+   7711e: 4f f4 00 72                  	mov.w	r2, #512
+   77122: e8 f7 44 ef                  	blx	#-94584
+   77126: 91 4b                        	ldr	r3, [pc, #580]
+   77128: e3 58                        	ldr	r3, [r4, r3]
+   7712a: 18 46                        	mov	r0, r3
+   7712c: 9d 4b                        	ldr	r3, [pc, #628]
+   7712e: 7b 44                        	add	r3, pc
+   77130: 19 46                        	mov	r1, r3
+   77132: 4f f4 00 72                  	mov.w	r2, #512
+   77136: e8 f7 3a ef                  	blx	#-94604
+   7713a: 9b 4b                        	ldr	r3, [pc, #620]
+   7713c: 7b 44                        	add	r3, pc
+   7713e: 00 93                        	str	r3, [sp]
+   77140: 13 9b                        	ldr	r3, [sp, #76]
+   77142: 01 93                        	str	r3, [sp, #4]
+   77144: 8e 4b                        	ldr	r3, [pc, #568]
+   77146: e3 58                        	ldr	r3, [r4, r3]
+   77148: 18 46                        	mov	r0, r3
+   7714a: 4f f4 00 71                  	mov.w	r1, #512
+   7714e: 87 4b                        	ldr	r3, [pc, #540]
+   77150: e3 58                        	ldr	r3, [r4, r3]
+   77152: 1a 46                        	mov	r2, r3
+   77154: 84 4b                        	ldr	r3, [pc, #528]
+   77156: e3 58                        	ldr	r3, [r4, r3]
+   77158: 0e f0 a2 fb                  	bl	#59204
+   7715c: 21 e0                        	b	#66 <RIL_Init+0xb56>
+   7715e: 83 4b                        	ldr	r3, [pc, #524]
+   77160: e3 58                        	ldr	r3, [r4, r3]
+   77162: 18 46                        	mov	r0, r3
+   77164: 91 4b                        	ldr	r3, [pc, #580]
+   77166: 7b 44                        	add	r3, pc
+   77168: 19 46                        	mov	r1, r3
+   7716a: 4f f4 00 72                  	mov.w	r2, #512
+   7716e: e8 f7 18 ef                  	blx	#-94672
+   77172: 7e 4b                        	ldr	r3, [pc, #504]
+   77174: e3 58                        	ldr	r3, [r4, r3]
+   77176: 18 46                        	mov	r0, r3
+   77178: 8d 4b                        	ldr	r3, [pc, #564]
+   7717a: 7b 44                        	add	r3, pc
+   7717c: 19 46                        	mov	r1, r3
+   7717e: 4f f4 00 72                  	mov.w	r2, #512
+   77182: e8 f7 14 ef                  	blx	#-94680
+   77186: 13 9b                        	ldr	r3, [sp, #76]
+   77188: 00 93                        	str	r3, [sp]
+   7718a: 7d 4b                        	ldr	r3, [pc, #500]
+   7718c: e3 58                        	ldr	r3, [r4, r3]
+   7718e: 18 46                        	mov	r0, r3
+   77190: 4f f4 00 71                  	mov.w	r1, #512
+   77194: 75 4b                        	ldr	r3, [pc, #468]
+   77196: e3 58                        	ldr	r3, [r4, r3]
+   77198: 1a 46                        	mov	r2, r3
+   7719a: 86 4b                        	ldr	r3, [pc, #536]
+   7719c: 7b 44                        	add	r3, pc
+   7719e: 0e f0 7f fb                  	bl	#59134
+   771a2: 4f f0 01 00                  	mov.w	r0, #1
+   771a6: ee f7 c7 f9                  	bl	#-72818
+   771aa: 03 46                        	mov	r3, r0
+   771ac: 00 2b                        	cmp	r3, #0
+   771ae: 0c d0                        	beq	#24 <RIL_Init+0xb7e>
+   771b0: fd f7 7e fb                  	bl	#-10500
+   771b4: 03 46                        	mov	r3, r0
+   771b6: 01 2b                        	cmp	r3, #1
+   771b8: 07 d1                        	bne	#14 <RIL_Init+0xb7e>
+   771ba: 4f f0 08 00                  	mov.w	r0, #8
+   771be: 70 4b                        	ldr	r3, [pc, #448]
+   771c0: e3 58                        	ldr	r3, [r4, r3]
+   771c2: 19 46                        	mov	r1, r3
+   771c4: 10 f0 26 fa                  	bl	#66636
+   771c8: 0f e0                        	b	#30 <RIL_Init+0xb9e>
+   771ca: 4f f0 08 00                  	mov.w	r0, #8
+   771ce: 6c 4b                        	ldr	r3, [pc, #432]
+   771d0: e3 58                        	ldr	r3, [r4, r3]
+   771d2: 19 46                        	mov	r1, r3
+   771d4: 0e f0 ea ff                  	bl	#61396
+   771d8: 69 4b                        	ldr	r3, [pc, #420]
+   771da: e3 58                        	ldr	r3, [r4, r3]
+   771dc: 1a 46                        	mov	r2, r3
+   771de: 76 4b                        	ldr	r3, [pc, #472]
+   771e0: 7b 44                        	add	r3, pc
+   771e2: 18 46                        	mov	r0, r3
+   771e4: 11 46                        	mov	r1, r2
+   771e6: e8 f7 e8 ee                  	blx	#-94768
+   771ea: 5e 4b                        	ldr	r3, [pc, #376]
+   771ec: e3 58                        	ldr	r3, [r4, r3]
+   771ee: 18 46                        	mov	r0, r3
+   771f0: e8 f7 5c ed                  	blx	#-95560
+   771f4: 10 9b                        	ldr	r3, [sp, #64]
+   771f6: d9 68                        	ldr	r1, [r3, #12]
+   771f8: 10 9b                        	ldr	r3, [sp, #64]
+   771fa: 1b 69                        	ldr	r3, [r3, #16]
+   771fc: 1a 46                        	mov	r2, r3
+   771fe: 10 9b                        	ldr	r3, [sp, #64]
+   77200: 1b 69                        	ldr	r3, [r3, #16]
+   77202: 08 46                        	mov	r0, r1
+   77204: 06 99                        	ldr	r1, [sp, #24]
+   77206: 02 f0 19 fd                  	bl	#10802
+   7720a: 10 98                        	ldr	r0, [sp, #64]
+   7720c: fd f7 52 f9                  	bl	#-11612
+   77210: 4f f0 02 03                  	mov.w	r3, #2
+   77214: 0e 93                        	str	r3, [sp, #56]
+   77216: 9f e0                        	b	#318 <RIL_Init+0xd0c>
+   77218: 4f f0 00 03                  	mov.w	r3, #0
+   7721c: 0e 93                        	str	r3, [sp, #56]
+   7721e: 51 4b                        	ldr	r3, [pc, #324]
+   77220: e3 58                        	ldr	r3, [r4, r3]
+   77222: 18 46                        	mov	r0, r3
+   77224: e8 f7 3c ed                  	blx	#-95624
+   77228: e8 f7 b4 ee                  	blx	#-94872
+   7722c: 03 46                        	mov	r3, r0
+   7722e: 18 46                        	mov	r0, r3
+   77230: 4d 4b                        	ldr	r3, [pc, #308]
+   77232: e3 58                        	ldr	r3, [r4, r3]
+   77234: 19 46                        	mov	r1, r3
+   77236: 10 f0 45 fc                  	bl	#67722
+   7723a: 03 46                        	mov	r3, r0
+   7723c: 01 2b                        	cmp	r3, #1
+   7723e: 2f d1                        	bne	#94 <RIL_Init+0xc54>
+   77240: 4a 4b                        	ldr	r3, [pc, #296]
+   77242: e3 58                        	ldr	r3, [r4, r3]
+   77244: 18 46                        	mov	r0, r3
+   77246: 5d 4b                        	ldr	r3, [pc, #372]
+   77248: 7b 44                        	add	r3, pc
+   7724a: 19 46                        	mov	r1, r3
+   7724c: 4f f4 00 72                  	mov.w	r2, #512
+   77250: e8 f7 a6 ee                  	blx	#-94900
+   77254: 45 4b                        	ldr	r3, [pc, #276]
+   77256: e3 58                        	ldr	r3, [r4, r3]
+   77258: 18 46                        	mov	r0, r3
+   7725a: 59 4b                        	ldr	r3, [pc, #356]
+   7725c: 7b 44                        	add	r3, pc
+   7725e: 19 46                        	mov	r1, r3
+   77260: 4f f4 00 72                  	mov.w	r2, #512
+   77264: e8 f7 a2 ee                  	blx	#-94908
+   77268: 40 4b                        	ldr	r3, [pc, #256]
+   7726a: e3 58                        	ldr	r3, [r4, r3]
+   7726c: 18 46                        	mov	r0, r3
+   7726e: 55 4b                        	ldr	r3, [pc, #340]
+   77270: 7b 44                        	add	r3, pc
+   77272: 19 46                        	mov	r1, r3
+   77274: 4f f4 00 72                  	mov.w	r2, #512
+   77278: e8 f7 98 ee                  	blx	#-94928
+   7727c: 52 4b                        	ldr	r3, [pc, #328]
+   7727e: 7b 44                        	add	r3, pc
+   77280: 00 93                        	str	r3, [sp]
+   77282: 0e 9b                        	ldr	r3, [sp, #56]
+   77284: 01 93                        	str	r3, [sp, #4]
+   77286: 3e 4b                        	ldr	r3, [pc, #248]
+   77288: e3 58                        	ldr	r3, [r4, r3]
+   7728a: 18 46                        	mov	r0, r3
+   7728c: 4f f4 00 71                  	mov.w	r1, #512
+   77290: 36 4b                        	ldr	r3, [pc, #216]
+   77292: e3 58                        	ldr	r3, [r4, r3]
+   77294: 1a 46                        	mov	r2, r3
+   77296: 34 4b                        	ldr	r3, [pc, #208]
+   77298: e3 58                        	ldr	r3, [r4, r3]
+   7729a: 0e f0 01 fb                  	bl	#58882
+   7729e: 21 e0                        	b	#66 <RIL_Init+0xc98>
+   772a0: 32 4b                        	ldr	r3, [pc, #200]
+   772a2: e3 58                        	ldr	r3, [r4, r3]
+   772a4: 18 46                        	mov	r0, r3
+   772a6: 49 4b                        	ldr	r3, [pc, #292]
+   772a8: 7b 44                        	add	r3, pc
+   772aa: 19 46                        	mov	r1, r3
+   772ac: 4f f4 00 72                  	mov.w	r2, #512
+   772b0: e8 f7 76 ee                  	blx	#-94996
+   772b4: 2d 4b                        	ldr	r3, [pc, #180]
+   772b6: e3 58                        	ldr	r3, [r4, r3]
+   772b8: 18 46                        	mov	r0, r3
+   772ba: 45 4b                        	ldr	r3, [pc, #276]
+   772bc: 7b 44                        	add	r3, pc
+   772be: 19 46                        	mov	r1, r3
+   772c0: 4f f4 00 72                  	mov.w	r2, #512
+   772c4: e8 f7 72 ee                  	blx	#-95004
+   772c8: 0e 9b                        	ldr	r3, [sp, #56]
+   772ca: 00 93                        	str	r3, [sp]
+   772cc: 2c 4b                        	ldr	r3, [pc, #176]
+   772ce: e3 58                        	ldr	r3, [r4, r3]
+   772d0: 18 46                        	mov	r0, r3
+   772d2: 4f f4 00 71                  	mov.w	r1, #512
+   772d6: 25 4b                        	ldr	r3, [pc, #148]
+   772d8: e3 58                        	ldr	r3, [r4, r3]
+   772da: 1a 46                        	mov	r2, r3
+   772dc: 3d 4b                        	ldr	r3, [pc, #244]
+   772de: 7b 44                        	add	r3, pc
+   772e0: 0e f0 de fa                  	bl	#58812
+   772e4: 4f f0 01 00                  	mov.w	r0, #1
+   772e8: ee f7 26 f9                  	bl	#-73140
+   772ec: 03 46                        	mov	r3, r0
+   772ee: 00 2b                        	cmp	r3, #0
+   772f0: 0c d0                        	beq	#24 <RIL_Init+0xcc0>
+   772f2: fd f7 dd fa                  	bl	#-10822
+   772f6: 03 46                        	mov	r3, r0
+   772f8: 01 2b                        	cmp	r3, #1
+   772fa: 07 d1                        	bne	#14 <RIL_Init+0xcc0>
+   772fc: 4f f0 04 00                  	mov.w	r0, #4
+   77300: 1f 4b                        	ldr	r3, [pc, #124]
+   77302: e3 58                        	ldr	r3, [r4, r3]
+   77304: 19 46                        	mov	r1, r3
+   77306: 10 f0 85 f9                  	bl	#66314
+   7730a: 0f e0                        	b	#30 <RIL_Init+0xce0>
+   7730c: 4f f0 04 00                  	mov.w	r0, #4
+   77310: 1b 4b                        	ldr	r3, [pc, #108]
+   77312: e3 58                        	ldr	r3, [r4, r3]
+   77314: 19 46                        	mov	r1, r3
+   77316: 0e f0 49 ff                  	bl	#61074
+   7731a: 19 4b                        	ldr	r3, [pc, #100]
+   7731c: e3 58                        	ldr	r3, [r4, r3]
+   7731e: 1a 46                        	mov	r2, r3
+   77320: 2d 4b                        	ldr	r3, [pc, #180]
+   77322: 7b 44                        	add	r3, pc
+   77324: 18 46                        	mov	r0, r3
+   77326: 11 46                        	mov	r1, r2
+   77328: e8 f7 46 ee                  	blx	#-95092
+   7732c: 0d 4b                        	ldr	r3, [pc, #52]
+   7732e: e3 58                        	ldr	r3, [r4, r3]
+   77330: 18 46                        	mov	r0, r3
+   77332: e8 f7 bc ec                  	blx	#-95880
+   77336: 0f e0                        	b	#30 <RIL_Init+0xd0c>
+   77338: 09 9a                        	ldr	r2, [sp, #36]
+   7733a: 1a ab                        	add	r3, sp, #104
+   7733c: 10 46                        	mov	r0, r2
+   7733e: 19 46                        	mov	r1, r3
+   77340: f3 f7 ec fc                  	bl	#-50728
+   77344: 03 46                        	mov	r3, r0
+   77346: 02 2b                        	cmp	r3, #2
+   77348: 03 d1                        	bne	#6 <RIL_Init+0xd06>
+   7734a: 4f f0 01 03                  	mov.w	r3, #1
+   7734e: 0e 93                        	str	r3, [sp, #56]
+   77350: 02 e0                        	b	#4 <RIL_Init+0xd0c>
+   77352: 4f f0 00 03                  	mov.w	r3, #0
+   77356: 0e 93                        	str	r3, [sp, #56]
+   77358: 0e 9b                        	ldr	r3, [sp, #56]
+   7735a: 18 46                        	mov	r0, r3
+   7735c: 20 b0                        	add	sp, #128
+   7735e: 10 bd                        	pop	{r4, pc}
+   77360: a0 3d                        	subs	r5, #160
+   77362: 32 00                        	movs	r2, r6
+   77364: c4 fe ff ff                  	mcr2	p15, #6, pc, c4, c15, #7
+   77368: c8 fe ff ff                  	mcr2	p15, #6, pc, c8, c15, #7
+   7736c: cc fe ff ff                  	mcr2	p15, #6, pc, c12, c15, #7
+   77370: aa 74                        	strb	r2, [r5, #18]
+   77372: 2c 00                        	movs	r4, r5
+   77374: 9a 74                        	strb	r2, [r3, #18]
+   77376: 2c 00                        	movs	r4, r5
+   77378: 7a 90                        	str	r0, [sp, #488]
+   7737a: 2c 00                        	movs	r4, r5
+   7737c: 1e 97                        	str	r7, [sp, #120]
+   7737e: 2c 00                        	movs	r4, r5
+   77380: d0 fe ff ff                  	mrc2	p15, #6, apsr_nzcv, c0, c15, #7
+   77384: 38 74                        	strb	r0, [r7, #16]
+   77386: 2c 00                        	movs	r4, r5
+   77388: 18 90                        	str	r0, [sp, #96]
+   7738a: 2c 00                        	movs	r4, r5
+   7738c: a6 96                        	str	r6, [sp, #664]
+   7738e: 2c 00                        	movs	r4, r5
+   77390: e2 56                        	ldrsb	r2, [r4, r3]
+   77392: 30 00                        	movs	r0, r6
+   77394: cc 50                        	str	r4, [r1, r3]
+   77396: 32 00                        	movs	r2, r6
+   77398: 6f 97                        	str	r7, [sp, #444]
+   7739a: ff                           	<unknown>
+   7739b: ff 42                        	cmn	r7, r7
+   7739d: 72 2c                        	cmp	r4, #114
+   7739f: 00 36                        	adds	r6, #0
+   773a1: 72 2c                        	cmp	r4, #114
+   773a3: 00 3a                        	subs	r2, #0
+   773a5: 8e 2c                        	cmp	r4, #142
+   773a7: 00                           	<unknown>
+   773a8: c8 94                        	str	r4, [sp, #800]
+   773aa: 2c 00                        	movs	r4, r5
+   773ac: ea 71                        	strb	r2, [r5, #7]
+   773ae: 2c 00                        	movs	r4, r5
+   773b0: ee 8d                        	ldrh	r6, [r5, #46]
+   773b2: 2c 00                        	movs	r4, r5
+   773b4: 68 94                        	str	r4, [sp, #416]
+   773b6: 2c 00                        	movs	r4, r5
+   773b8: b4 54                        	strb	r4, [r6, r2]
+   773ba: 30 00                        	movs	r0, r6
+   773bc: 00 71                        	strb	r0, [r0, #4]
+   773be: 2c 00                        	movs	r4, r5
+   773c0: f4 70                        	strb	r4, [r6, #3]
+   773c2: 2c 00                        	movs	r4, r5
+   773c4: 1c 8d                        	ldrh	r4, [r3, #40]
+   773c6: 2c 00                        	movs	r4, r5
+   773c8: 86 93                        	str	r3, [sp, #536]
+   773ca: 2c 00                        	movs	r4, r5
+   773cc: a8 70                        	strb	r0, [r5, #2]
+   773ce: 2c 00                        	movs	r4, r5
+   773d0: d0 8c                        	ldrh	r0, [r2, #38]
+   773d2: 2c 00                        	movs	r4, r5
+   773d4: 26 93                        	str	r3, [sp, #152]
+   773d6: 2c 00                        	movs	r4, r5
+   773d8: 82 53                        	strh	r2, [r0, r6]
+   773da: 30 00                        	movs	r0, r6
+   773dc: 08 b5                        	push	{r3, lr}
+   773de: 03 4b                        	ldr	r3, [pc, #12]
+   773e0: 7b 44                        	add	r3, pc
+   773e2: 18 46                        	mov	r0, r3
+   773e4: e8 f7 5c ec                  	blx	#-96072
+   773e8: 08 bd                        	pop	{r3, pc}
+   773ea: 00 bf                        	nop
+   773ec: 60 72                        	strb	r0, [r4, #9]
+   773ee: 32 00                        	movs	r2, r6
+   773f0: 08 b5                        	push	{r3, lr}
+   773f2: 03 4b                        	ldr	r3, [pc, #12]
+   773f4: 7b 44                        	add	r3, pc
+   773f6: 18 46                        	mov	r0, r3
+   773f8: e8 f7 58 ec                  	blx	#-96080
+   773fc: 08 bd                        	pop	{r3, pc}
+   773fe: 00 bf                        	nop
+   77400: 4c 72                        	strb	r4, [r1, #9]
+   77402: 32 00                        	movs	r2, r6
+   77404: 30 b5                        	push	{r4, r5, lr}
+   77406: 93 b0                        	sub	sp, #76
+   77408: 03 90                        	str	r0, [sp, #12]
+   7740a: df f8 98 44                  	ldr.w	r4, [pc, #1176]
+   7740e: 7c 44                        	add	r4, pc
+   77410: 4f f0 02 03                  	mov.w	r3, #2
+   77414: 08 93                        	str	r3, [sp, #32]
+   77416: 03 9b                        	ldr	r3, [sp, #12]
+   77418: 00 2b                        	cmp	r3, #0
+   7741a: 00 f0 b5 81                  	beq.w	#874 <RIL_Init+0x113c>
+   7741e: 03 9b                        	ldr	r3, [sp, #12]
+   77420: 5b 68                        	ldr	r3, [r3, #4]
+   77422: 0b 93                        	str	r3, [sp, #44]
+   77424: 4f f0 00 03                  	mov.w	r3, #0
+   77428: 09 93                        	str	r3, [sp, #36]
+   7742a: ff f7 d7 ff                  	bl	#-82
+   7742e: 0b 98                        	ldr	r0, [sp, #44]
+   77430: 4f f0 00 01                  	mov.w	r1, #0
+   77434: 04 f0 60 fe                  	bl	#19648
+   77438: 03 46                        	mov	r3, r0
+   7743a: 0c 93                        	str	r3, [sp, #48]
+   7743c: 0b 9a                        	ldr	r2, [sp, #44]
+   7743e: 42 f2 44 73                  	movw	r3, #10052
+   77442: 9a 42                        	cmp	r2, r3
+   77444: 00 f3 8d 81                  	bgt.w	#794 <RIL_Init+0x1116>
+   77448: 0c 9b                        	ldr	r3, [sp, #48]
+   7744a: 00 2b                        	cmp	r3, #0
+   7744c: c0 f2 89 81                  	blt.w	#786 <RIL_Init+0x1116>
+   77450: df f8 54 34                  	ldr.w	r3, [pc, #1108]
+   77454: 7b 44                        	add	r3, pc
+   77456: 9a 68                        	ldr	r2, [r3, #8]
+   77458: 0c 9b                        	ldr	r3, [sp, #48]
+   7745a: 4f ea 43 13                  	lsl.w	r3, r3, #5
+   7745e: d3 18                        	adds	r3, r2, r3
+   77460: 0d 93                        	str	r3, [sp, #52]
+   77462: 0d 9b                        	ldr	r3, [sp, #52]
+   77464: 9b 69                        	ldr	r3, [r3, #24]
+   77466: 0e 93                        	str	r3, [sp, #56]
+   77468: 0e 9b                        	ldr	r3, [sp, #56]
+   7746a: 23 f0 7d 43                  	bic	r3, r3, #4244635648
+   7746e: 23 f4 7f 03                  	bic	r3, r3, #16711680
+   77472: 0f 93                        	str	r3, [sp, #60]
+   77474: 0d 98                        	ldr	r0, [sp, #52]
+   77476: 00 f0 9b ff                  	bl	#3894
+   7747a: 03 46                        	mov	r3, r0
+   7747c: 10 93                        	str	r3, [sp, #64]
+   7747e: 10 9b                        	ldr	r3, [sp, #64]
+   77480: 00 2b                        	cmp	r3, #0
+   77482: 03 d0                        	beq	#6 <RIL_Init+0xe40>
+   77484: 4f f0 00 03                  	mov.w	r3, #0
+   77488: 08 93                        	str	r3, [sp, #32]
+   7748a: 6a e1                        	b	#724 <RIL_Init+0x1116>
+   7748c: 04 aa                        	add	r2, sp, #16
+   7748e: 05 ab                        	add	r3, sp, #20
+   77490: 0d 98                        	ldr	r0, [sp, #52]
+   77492: 11 46                        	mov	r1, r2
+   77494: 1a 46                        	mov	r2, r3
+   77496: 01 f0 d3 f8                  	bl	#4518
+   7749a: 03 46                        	mov	r3, r0
+   7749c: 11 93                        	str	r3, [sp, #68]
+   7749e: df f8 0c 34                  	ldr.w	r3, [pc, #1036]
+   774a2: e3 58                        	ldr	r3, [r4, r3]
+   774a4: 18 46                        	mov	r0, r3
+   774a6: e8 f7 fc eb                  	blx	#-96264
+   774aa: e8 f7 74 ed                  	blx	#-95512
+   774ae: 03 46                        	mov	r3, r0
+   774b0: 18 46                        	mov	r0, r3
+   774b2: ff 4b                        	ldr	r3, [pc, #1020]
+   774b4: e3 58                        	ldr	r3, [r4, r3]
+   774b6: 19 46                        	mov	r1, r3
+   774b8: 10 f0 04 fb                  	bl	#67080
+   774bc: 03 46                        	mov	r3, r0
+   774be: 01 2b                        	cmp	r3, #1
+   774c0: 2f d1                        	bne	#94 <RIL_Init+0xed6>
+   774c2: fc 4b                        	ldr	r3, [pc, #1008]
+   774c4: e3 58                        	ldr	r3, [r4, r3]
+   774c6: 18 46                        	mov	r0, r3
+   774c8: fb 4b                        	ldr	r3, [pc, #1004]
+   774ca: 7b 44                        	add	r3, pc
+   774cc: 19 46                        	mov	r1, r3
+   774ce: 4f f4 00 72                  	mov.w	r2, #512
+   774d2: e8 f7 66 ed                  	blx	#-95540
+   774d6: f7 4b                        	ldr	r3, [pc, #988]
+   774d8: e3 58                        	ldr	r3, [r4, r3]
+   774da: 18 46                        	mov	r0, r3
+   774dc: f7 4b                        	ldr	r3, [pc, #988]
+   774de: 7b 44                        	add	r3, pc
+   774e0: 19 46                        	mov	r1, r3
+   774e2: 4f f4 00 72                  	mov.w	r2, #512
+   774e6: e8 f7 62 ed                  	blx	#-95548
+   774ea: f2 4b                        	ldr	r3, [pc, #968]
+   774ec: e3 58                        	ldr	r3, [r4, r3]
+   774ee: 18 46                        	mov	r0, r3
+   774f0: f3 4b                        	ldr	r3, [pc, #972]
+   774f2: 7b 44                        	add	r3, pc
+   774f4: 19 46                        	mov	r1, r3
+   774f6: 4f f4 00 72                  	mov.w	r2, #512
+   774fa: e8 f7 58 ed                  	blx	#-95568
+   774fe: f1 4b                        	ldr	r3, [pc, #964]
+   77500: 7b 44                        	add	r3, pc
+   77502: 00 93                        	str	r3, [sp]
+   77504: 11 9b                        	ldr	r3, [sp, #68]
+   77506: 01 93                        	str	r3, [sp, #4]
+   77508: ef 4b                        	ldr	r3, [pc, #956]
+   7750a: e3 58                        	ldr	r3, [r4, r3]
+   7750c: 18 46                        	mov	r0, r3
+   7750e: 4f f4 00 71                  	mov.w	r1, #512
+   77512: e8 4b                        	ldr	r3, [pc, #928]
+   77514: e3 58                        	ldr	r3, [r4, r3]
+   77516: 1a 46                        	mov	r2, r3
+   77518: e5 4b                        	ldr	r3, [pc, #916]
+   7751a: e3 58                        	ldr	r3, [r4, r3]
+   7751c: 0e f0 c0 f9                  	bl	#58240
+   77520: 21 e0                        	b	#66 <RIL_Init+0xf1a>
+   77522: e4 4b                        	ldr	r3, [pc, #912]
+   77524: e3 58                        	ldr	r3, [r4, r3]
+   77526: 18 46                        	mov	r0, r3
+   77528: e8 4b                        	ldr	r3, [pc, #928]
+   7752a: 7b 44                        	add	r3, pc
+   7752c: 19 46                        	mov	r1, r3
+   7752e: 4f f4 00 72                  	mov.w	r2, #512
+   77532: e8 f7 36 ed                  	blx	#-95636
+   77536: df 4b                        	ldr	r3, [pc, #892]
+   77538: e3 58                        	ldr	r3, [r4, r3]
+   7753a: 18 46                        	mov	r0, r3
+   7753c: e4 4b                        	ldr	r3, [pc, #912]
+   7753e: 7b 44                        	add	r3, pc
+   77540: 19 46                        	mov	r1, r3
+   77542: 4f f4 00 72                  	mov.w	r2, #512
+   77546: e8 f7 32 ed                  	blx	#-95644
+   7754a: 11 9b                        	ldr	r3, [sp, #68]
+   7754c: 00 93                        	str	r3, [sp]
+   7754e: de 4b                        	ldr	r3, [pc, #888]
+   77550: e3 58                        	ldr	r3, [r4, r3]
+   77552: 18 46                        	mov	r0, r3
+   77554: 4f f4 00 71                  	mov.w	r1, #512
+   77558: d6 4b                        	ldr	r3, [pc, #856]
+   7755a: e3 58                        	ldr	r3, [r4, r3]
+   7755c: 1a 46                        	mov	r2, r3
+   7755e: dd 4b                        	ldr	r3, [pc, #884]
+   77560: 7b 44                        	add	r3, pc
+   77562: 0e f0 9d f9                  	bl	#58170
+   77566: 4f f0 01 00                  	mov.w	r0, #1
+   7756a: ed f7 e5 ff                  	bl	#-73782
+   7756e: 03 46                        	mov	r3, r0
+   77570: 00 2b                        	cmp	r3, #0
+   77572: 0c d0                        	beq	#24 <RIL_Init+0xf42>
+   77574: fd f7 9c f9                  	bl	#-11464
+   77578: 03 46                        	mov	r3, r0
+   7757a: 01 2b                        	cmp	r3, #1
+   7757c: 07 d1                        	bne	#14 <RIL_Init+0xf42>
+   7757e: 4f f0 02 00                  	mov.w	r0, #2
+   77582: d1 4b                        	ldr	r3, [pc, #836]
+   77584: e3 58                        	ldr	r3, [r4, r3]
+   77586: 19 46                        	mov	r1, r3
+   77588: 10 f0 44 f8                  	bl	#65672
+   7758c: 0f e0                        	b	#30 <RIL_Init+0xf62>
+   7758e: 4f f0 02 00                  	mov.w	r0, #2
+   77592: cd 4b                        	ldr	r3, [pc, #820]
+   77594: e3 58                        	ldr	r3, [r4, r3]
+   77596: 19 46                        	mov	r1, r3
+   77598: 0e f0 08 fe                  	bl	#60432
+   7759c: ca 4b                        	ldr	r3, [pc, #808]
+   7759e: e3 58                        	ldr	r3, [r4, r3]
+   775a0: 1a 46                        	mov	r2, r3
+   775a2: cd 4b                        	ldr	r3, [pc, #820]
+   775a4: 7b 44                        	add	r3, pc
+   775a6: 18 46                        	mov	r0, r3
+   775a8: 11 46                        	mov	r1, r2
+   775aa: e8 f7 06 ed                  	blx	#-95732
+   775ae: bf 4b                        	ldr	r3, [pc, #764]
+   775b0: e3 58                        	ldr	r3, [r4, r3]
+   775b2: 18 46                        	mov	r0, r3
+   775b4: e8 f7 7a eb                  	blx	#-96524
+   775b8: 11 9b                        	ldr	r3, [sp, #68]
+   775ba: 00 2b                        	cmp	r3, #0
+   775bc: 03 d1                        	bne	#6 <RIL_Init+0xf7a>
+   775be: 4f f0 00 03                  	mov.w	r3, #0
+   775c2: 08 93                        	str	r3, [sp, #32]
+   775c4: cd e0                        	b	#410 <RIL_Init+0x1116>
+   775c6: 04 9b                        	ldr	r3, [sp, #16]
+   775c8: 9b 69                        	ldr	r3, [r3, #24]
+   775ca: 03 f4 7f 03                  	and	r3, r3, #16711680
+   775ce: 4f ea 13 43                  	lsr.w	r3, r3, #16
+   775d2: db b2                        	uxtb	r3, r3
+   775d4: 0a 93                        	str	r3, [sp, #40]
+   775d6: 04 9b                        	ldr	r3, [sp, #16]
+   775d8: 05 9a                        	ldr	r2, [sp, #20]
+   775da: 12 68                        	ldr	r2, [r2]
+   775dc: 1a 60                        	str	r2, [r3]
+   775de: b3 4b                        	ldr	r3, [pc, #716]
+   775e0: e3 58                        	ldr	r3, [r4, r3]
+   775e2: 18 46                        	mov	r0, r3
+   775e4: e8 f7 5c eb                  	blx	#-96584
+   775e8: e8 f7 d4 ec                  	blx	#-95832
+   775ec: 03 46                        	mov	r3, r0
+   775ee: 18 46                        	mov	r0, r3
+   775f0: af 4b                        	ldr	r3, [pc, #700]
+   775f2: e3 58                        	ldr	r3, [r4, r3]
+   775f4: 19 46                        	mov	r1, r3
+   775f6: 10 f0 65 fa                  	bl	#66762
+   775fa: 03 46                        	mov	r3, r0
+   775fc: 01 2b                        	cmp	r3, #1
+   775fe: 34 d1                        	bne	#104 <RIL_Init+0x101e>
+   77600: ac 4b                        	ldr	r3, [pc, #688]
+   77602: e3 58                        	ldr	r3, [r4, r3]
+   77604: 18 46                        	mov	r0, r3
+   77606: b5 4b                        	ldr	r3, [pc, #724]
+   77608: 7b 44                        	add	r3, pc
+   7760a: 19 46                        	mov	r1, r3
+   7760c: 4f f4 00 72                  	mov.w	r2, #512
+   77610: e8 f7 c6 ec                  	blx	#-95860
+   77614: a7 4b                        	ldr	r3, [pc, #668]
+   77616: e3 58                        	ldr	r3, [r4, r3]
+   77618: 18 46                        	mov	r0, r3
+   7761a: b1 4b                        	ldr	r3, [pc, #708]
+   7761c: 7b 44                        	add	r3, pc
+   7761e: 19 46                        	mov	r1, r3
+   77620: 4f f4 00 72                  	mov.w	r2, #512
+   77624: e8 f7 c2 ec                  	blx	#-95868
+   77628: a2 4b                        	ldr	r3, [pc, #648]
+   7762a: e3 58                        	ldr	r3, [r4, r3]
+   7762c: 18 46                        	mov	r0, r3
+   7762e: ad 4b                        	ldr	r3, [pc, #692]
+   77630: 7b 44                        	add	r3, pc
+   77632: 19 46                        	mov	r1, r3
+   77634: 4f f4 00 72                  	mov.w	r2, #512
+   77638: e8 f7 b8 ec                  	blx	#-95888
+   7763c: 04 9b                        	ldr	r3, [sp, #16]
+   7763e: 1b 68                        	ldr	r3, [r3]
+   77640: 18 46                        	mov	r0, r3
+   77642: 0e f0 2b fe                  	bl	#60502
+   77646: 02 46                        	mov	r2, r0
+   77648: a7 4b                        	ldr	r3, [pc, #668]
+   7764a: 7b 44                        	add	r3, pc
+   7764c: 00 93                        	str	r3, [sp]
+   7764e: 01 92                        	str	r2, [sp, #4]
+   77650: 9d 4b                        	ldr	r3, [pc, #628]
+   77652: e3 58                        	ldr	r3, [r4, r3]
+   77654: 18 46                        	mov	r0, r3
+   77656: 4f f4 00 71                  	mov.w	r1, #512
+   7765a: 96 4b                        	ldr	r3, [pc, #600]
+   7765c: e3 58                        	ldr	r3, [r4, r3]
+   7765e: 1a 46                        	mov	r2, r3
+   77660: 93 4b                        	ldr	r3, [pc, #588]
+   77662: e3 58                        	ldr	r3, [r4, r3]
+   77664: 0e f0 1c f9                  	bl	#57912
+   77668: 26 e0                        	b	#76 <RIL_Init+0x106c>
+   7766a: 92 4b                        	ldr	r3, [pc, #584]
+   7766c: e3 58                        	ldr	r3, [r4, r3]
+   7766e: 18 46                        	mov	r0, r3
+   77670: 9e 4b                        	ldr	r3, [pc, #632]
+   77672: 7b 44                        	add	r3, pc
+   77674: 19 46                        	mov	r1, r3
+   77676: 4f f4 00 72                  	mov.w	r2, #512
+   7767a: e8 f7 92 ec                  	blx	#-95964
+   7767e: 8d 4b                        	ldr	r3, [pc, #564]
+   77680: e3 58                        	ldr	r3, [r4, r3]
+   77682: 18 46                        	mov	r0, r3
+   77684: 9a 4b                        	ldr	r3, [pc, #616]
+   77686: 7b 44                        	add	r3, pc
+   77688: 19 46                        	mov	r1, r3
+   7768a: 4f f4 00 72                  	mov.w	r2, #512
+   7768e: e8 f7 8e ec                  	blx	#-95972
+   77692: 04 9b                        	ldr	r3, [sp, #16]
+   77694: 1b 68                        	ldr	r3, [r3]
+   77696: 18 46                        	mov	r0, r3
+   77698: 0e f0 00 fe                  	bl	#60416
+   7769c: 03 46                        	mov	r3, r0
+   7769e: 00 93                        	str	r3, [sp]
+   776a0: 89 4b                        	ldr	r3, [pc, #548]
+   776a2: e3 58                        	ldr	r3, [r4, r3]
+   776a4: 18 46                        	mov	r0, r3
+   776a6: 4f f4 00 71                  	mov.w	r1, #512
+   776aa: 82 4b                        	ldr	r3, [pc, #520]
+   776ac: e3 58                        	ldr	r3, [r4, r3]
+   776ae: 1a 46                        	mov	r2, r3
+   776b0: 90 4b                        	ldr	r3, [pc, #576]
+   776b2: 7b 44                        	add	r3, pc
+   776b4: 0e f0 f4 f8                  	bl	#57832
+   776b8: 4f f0 01 00                  	mov.w	r0, #1
+   776bc: ed f7 3c ff                  	bl	#-74120
+   776c0: 03 46                        	mov	r3, r0
+   776c2: 00 2b                        	cmp	r3, #0
+   776c4: 0c d0                        	beq	#24 <RIL_Init+0x1094>
+   776c6: fd f7 f3 f8                  	bl	#-11802
+   776ca: 03 46                        	mov	r3, r0
+   776cc: 01 2b                        	cmp	r3, #1
+   776ce: 07 d1                        	bne	#14 <RIL_Init+0x1094>
+   776d0: 4f f0 04 00                  	mov.w	r0, #4
+   776d4: 7c 4b                        	ldr	r3, [pc, #496]
+   776d6: e3 58                        	ldr	r3, [r4, r3]
+   776d8: 19 46                        	mov	r1, r3
+   776da: 0f f0 9b ff                  	bl	#65334
+   776de: 0f e0                        	b	#30 <RIL_Init+0x10b4>
+   776e0: 4f f0 04 00                  	mov.w	r0, #4
+   776e4: 78 4b                        	ldr	r3, [pc, #480]
+   776e6: e3 58                        	ldr	r3, [r4, r3]
+   776e8: 19 46                        	mov	r1, r3
+   776ea: 0e f0 5f fd                  	bl	#60094
+   776ee: 76 4b                        	ldr	r3, [pc, #472]
+   776f0: e3 58                        	ldr	r3, [r4, r3]
+   776f2: 1a 46                        	mov	r2, r3
+   776f4: 80 4b                        	ldr	r3, [pc, #512]
+   776f6: 7b 44                        	add	r3, pc
+   776f8: 18 46                        	mov	r0, r3
+   776fa: 11 46                        	mov	r1, r2
+   776fc: e8 f7 5c ec                  	blx	#-96072
+   77700: 6a 4b                        	ldr	r3, [pc, #424]
+   77702: e3 58                        	ldr	r3, [r4, r3]
+   77704: 18 46                        	mov	r0, r3
+   77706: e8 f7 d2 ea                  	blx	#-96860
+   7770a: 05 9b                        	ldr	r3, [sp, #20]
+   7770c: 9b 68                        	ldr	r3, [r3, #8]
+   7770e: 00 2b                        	cmp	r3, #0
+   77710: 06 da                        	bge	#12 <RIL_Init+0x10d4>
+   77712: 4f f0 00 03                  	mov.w	r3, #0
+   77716: 06 93                        	str	r3, [sp, #24]
+   77718: 4f f0 00 03                  	mov.w	r3, #0
+   7771c: 07 93                        	str	r3, [sp, #28]
+   7771e: 1b e0                        	b	#54 <RIL_Init+0x110c>
+   77720: 05 9b                        	ldr	r3, [sp, #20]
+   77722: 9b 68                        	ldr	r3, [r3, #8]
+   77724: 03 f0 80 43                  	and	r3, r3, #1073741824
+   77728: 00 2b                        	cmp	r3, #0
+   7772a: 07 d0                        	beq	#14 <RIL_Init+0x10f0>
+   7772c: 05 9b                        	ldr	r3, [sp, #20]
+   7772e: 03 f1 04 03                  	add.w	r3, r3, #4
+   77732: 06 93                        	str	r3, [sp, #24]
+   77734: 4f f0 04 03                  	mov.w	r3, #4
+   77738: 07 93                        	str	r3, [sp, #28]
+   7773a: 0d e0                        	b	#26 <RIL_Init+0x110c>
+   7773c: 05 9b                        	ldr	r3, [sp, #20]
+   7773e: 9b 68                        	ldr	r3, [r3, #8]
+   77740: 03 f0 00 53                  	and	r3, r3, #536870912
+   77744: 00 2b                        	cmp	r3, #0
+   77746: 0b d0                        	beq	#22 <RIL_Init+0x1114>
+   77748: 05 9b                        	ldr	r3, [sp, #20]
+   7774a: 5b 68                        	ldr	r3, [r3, #4]
+   7774c: 06 93                        	str	r3, [sp, #24]
+   7774e: 05 9b                        	ldr	r3, [sp, #20]
+   77750: 9b 68                        	ldr	r3, [r3, #8]
+   77752: 23 f0 72 43                  	bic	r3, r3, #4060086272
+   77756: 07 93                        	str	r3, [sp, #28]
+   77758: 4f f0 01 03                  	mov.w	r3, #1
+   7775c: 09 93                        	str	r3, [sp, #36]
+   7775e: 00 e0                        	b	#0 <RIL_Init+0x1116>
+   77760: 00 bf                        	nop
+   77762: ff f7 45 fe                  	bl	#-886
+   77766: 09 9b                        	ldr	r3, [sp, #36]
+   77768: 00 2b                        	cmp	r3, #0
+   7776a: 0d d0                        	beq	#26 <RIL_Init+0x113c>
+   7776c: 05 9b                        	ldr	r3, [sp, #20]
+   7776e: 1d 68                        	ldr	r5, [r3]
+   77770: fd f7 9e f8                  	bl	#-11972
+   77774: 03 46                        	mov	r3, r0
+   77776: 00 93                        	str	r3, [sp]
+   77778: 28 46                        	mov	r0, r5
+   7777a: 0a 99                        	ldr	r1, [sp, #40]
+   7777c: 06 9a                        	ldr	r2, [sp, #24]
+   7777e: 07 9b                        	ldr	r3, [sp, #28]
+   77780: ff f7 3c fb                  	bl	#-2440
+   77784: 03 46                        	mov	r3, r0
+   77786: 08 93                        	str	r3, [sp, #32]
+   77788: 48 4b                        	ldr	r3, [pc, #288]
+   7778a: e3 58                        	ldr	r3, [r4, r3]
+   7778c: 18 46                        	mov	r0, r3
+   7778e: e8 f7 88 ea                  	blx	#-97008
+   77792: e8 f7 00 ec                  	blx	#-96256
+   77796: 03 46                        	mov	r3, r0
+   77798: 18 46                        	mov	r0, r3
+   7779a: 45 4b                        	ldr	r3, [pc, #276]
+   7779c: e3 58                        	ldr	r3, [r4, r3]
+   7779e: 19 46                        	mov	r1, r3
+   777a0: 10 f0 90 f9                  	bl	#66336
+   777a4: 03 46                        	mov	r3, r0
+   777a6: 01 2b                        	cmp	r3, #1
+   777a8: 2f d1                        	bne	#94 <RIL_Init+0x11be>
+   777aa: 42 4b                        	ldr	r3, [pc, #264]
+   777ac: e3 58                        	ldr	r3, [r4, r3]
+   777ae: 18 46                        	mov	r0, r3
+   777b0: 52 4b                        	ldr	r3, [pc, #328]
+   777b2: 7b 44                        	add	r3, pc
+   777b4: 19 46                        	mov	r1, r3
+   777b6: 4f f4 00 72                  	mov.w	r2, #512
+   777ba: e8 f7 f2 eb                  	blx	#-96284
+   777be: 3d 4b                        	ldr	r3, [pc, #244]
+   777c0: e3 58                        	ldr	r3, [r4, r3]
+   777c2: 18 46                        	mov	r0, r3
+   777c4: 4e 4b                        	ldr	r3, [pc, #312]
+   777c6: 7b 44                        	add	r3, pc
+   777c8: 19 46                        	mov	r1, r3
+   777ca: 4f f4 00 72                  	mov.w	r2, #512
+   777ce: e8 f7 ee eb                  	blx	#-96292
+   777d2: 38 4b                        	ldr	r3, [pc, #224]
+   777d4: e3 58                        	ldr	r3, [r4, r3]
+   777d6: 18 46                        	mov	r0, r3
+   777d8: 4a 4b                        	ldr	r3, [pc, #296]
+   777da: 7b 44                        	add	r3, pc
+   777dc: 19 46                        	mov	r1, r3
+   777de: 4f f4 00 72                  	mov.w	r2, #512
+   777e2: e8 f7 e4 eb                  	blx	#-96312
+   777e6: 08 9a                        	ldr	r2, [sp, #32]
+   777e8: 47 4b                        	ldr	r3, [pc, #284]
+   777ea: 7b 44                        	add	r3, pc
+   777ec: 00 93                        	str	r3, [sp]
+   777ee: 01 92                        	str	r2, [sp, #4]
+   777f0: 35 4b                        	ldr	r3, [pc, #212]
+   777f2: e3 58                        	ldr	r3, [r4, r3]
+   777f4: 18 46                        	mov	r0, r3
+   777f6: 4f f4 00 71                  	mov.w	r1, #512
+   777fa: 2e 4b                        	ldr	r3, [pc, #184]
+   777fc: e3 58                        	ldr	r3, [r4, r3]
+   777fe: 1a 46                        	mov	r2, r3
+   77800: 2b 4b                        	ldr	r3, [pc, #172]
+   77802: e3 58                        	ldr	r3, [r4, r3]
+   77804: 0e f0 4c f8                  	bl	#57496
+   77808: 21 e0                        	b	#66 <RIL_Init+0x1202>
+   7780a: 2a 4b                        	ldr	r3, [pc, #168]
+   7780c: e3 58                        	ldr	r3, [r4, r3]
+   7780e: 18 46                        	mov	r0, r3
+   77810: 3e 4b                        	ldr	r3, [pc, #248]
+   77812: 7b 44                        	add	r3, pc
+   77814: 19 46                        	mov	r1, r3
+   77816: 4f f4 00 72                  	mov.w	r2, #512
+   7781a: e8 f7 c2 eb                  	blx	#-96380
+   7781e: 25 4b                        	ldr	r3, [pc, #148]
+   77820: e3 58                        	ldr	r3, [r4, r3]
+   77822: 18 46                        	mov	r0, r3
+   77824: 3a 4b                        	ldr	r3, [pc, #232]
+   77826: 7b 44                        	add	r3, pc
+   77828: 19 46                        	mov	r1, r3
+   7782a: 4f f4 00 72                  	mov.w	r2, #512
+   7782e: e8 f7 be eb                  	blx	#-96388
+   77832: 08 9b                        	ldr	r3, [sp, #32]
+   77834: 00 93                        	str	r3, [sp]
+   77836: 24 4b                        	ldr	r3, [pc, #144]
+   77838: e3 58                        	ldr	r3, [r4, r3]
+   7783a: 18 46                        	mov	r0, r3
+   7783c: 4f f4 00 71                  	mov.w	r1, #512
+   77840: 1c 4b                        	ldr	r3, [pc, #112]
+   77842: e3 58                        	ldr	r3, [r4, r3]
+   77844: 1a 46                        	mov	r2, r3
+   77846: 33 4b                        	ldr	r3, [pc, #204]
+   77848: 7b 44                        	add	r3, pc
+   7784a: 0e f0 29 f8                  	bl	#57426
+   7784e: 4f f0 01 00                  	mov.w	r0, #1
+   77852: ed f7 71 fe                  	bl	#-74526
+   77856: 03 46                        	mov	r3, r0
+   77858: 00 2b                        	cmp	r3, #0
+   7785a: 0c d0                        	beq	#24 <RIL_Init+0x122a>
+   7785c: fd f7 28 f8                  	bl	#-12208
+   77860: 03 46                        	mov	r3, r0
+   77862: 01 2b                        	cmp	r3, #1
+   77864: 07 d1                        	bne	#14 <RIL_Init+0x122a>
+   77866: 4f f0 02 00                  	mov.w	r0, #2
+   7786a: 17 4b                        	ldr	r3, [pc, #92]
+   7786c: e3 58                        	ldr	r3, [r4, r3]
+   7786e: 19 46                        	mov	r1, r3
+   77870: 0f f0 d0 fe                  	bl	#64928
+   77874: 0f e0                        	b	#30 <RIL_Init+0x124a>
+   77876: 4f f0 02 00                  	mov.w	r0, #2
+   7787a: 13 4b                        	ldr	r3, [pc, #76]
+   7787c: e3 58                        	ldr	r3, [r4, r3]
+   7787e: 19 46                        	mov	r1, r3
+   77880: 0e f0 94 fc                  	bl	#59688
+   77884: 10 4b                        	ldr	r3, [pc, #64]
+   77886: e3 58                        	ldr	r3, [r4, r3]
+   77888: 1a 46                        	mov	r2, r3
+   7788a: 23 4b                        	ldr	r3, [pc, #140]
+   7788c: 7b 44                        	add	r3, pc
+   7788e: 18 46                        	mov	r0, r3
+   77890: 11 46                        	mov	r1, r2
+   77892: e8 f7 92 eb                  	blx	#-96476
+   77896: 05 4b                        	ldr	r3, [pc, #20]
+   77898: e3 58                        	ldr	r3, [r4, r3]
+   7789a: 18 46                        	mov	r0, r3
+   7789c: e8 f7 06 ea                  	blx	#-97268
+   778a0: 13 b0                        	add	sp, #76
+   778a2: 30 bd                        	pop	{r4, r5, pc}
+   778a4: 9e 37                        	adds	r7, #158
+   778a6: 32 00                        	movs	r2, r6
+   778a8: ec 71                        	strb	r4, [r5, #7]
+   778aa: 32 00                        	movs	r2, r6
+   778ac: c4 fe ff ff                  	mcr2	p15, #6, pc, c4, c15, #7
+   778b0: c8 fe ff ff                  	mcr2	p15, #6, pc, c8, c15, #7
+   778b4: cc fe ff ff                  	mcr2	p15, #6, pc, c12, c15, #7
+   778b8: 7e 6e                        	ldr	r6, [r7, #100]
+   778ba: 2c 00                        	movs	r4, r5
+   778bc: 72 6e                        	ldr	r2, [r6, #100]
+   778be: 2c 00                        	movs	r4, r5
+   778c0: be 8a                        	ldrh	r6, [r7, #20]
+   778c2: 2c 00                        	movs	r4, r5
+   778c4: cc 90                        	str	r0, [sp, #816]
+   778c6: 2c 00                        	movs	r4, r5
+   778c8: d0 fe ff ff                  	mrc2	p15, #6, apsr_nzcv, c0, c15, #7
+   778cc: 26 6e                        	ldr	r6, [r4, #96]
+   778ce: 2c 00                        	movs	r4, r5
+   778d0: 72 8a                        	ldrh	r2, [r6, #18]
+   778d2: 2c 00                        	movs	r4, r5
+   778d4: 6c 90                        	str	r0, [sp, #432]
+   778d6: 2c 00                        	movs	r4, r5
+   778d8: b0 50                        	str	r0, [r6, r2]
+   778da: 30 00                        	movs	r0, r6
+   778dc: 40 6d                        	ldr	r0, [r0, #84]
+   778de: 2c 00                        	movs	r4, r5
+   778e0: 34 6d                        	ldr	r4, [r6, #80]
+   778e2: 2c 00                        	movs	r4, r5
+   778e4: 34 82                        	strh	r4, [r6, #16]
+   778e6: 2c 00                        	movs	r4, r5
+   778e8: 82 8f                        	ldrh	r2, [r0, #60]
+   778ea: 2c 00                        	movs	r4, r5
+   778ec: de 6c                        	ldr	r6, [r3, #76]
+   778ee: 2c 00                        	movs	r4, r5
+   778f0: de 81                        	strh	r6, [r3, #14]
+   778f2: 2c 00                        	movs	r4, r5
+   778f4: 1a 8f                        	ldrh	r2, [r3, #56]
+   778f6: 2c 00                        	movs	r4, r5
+   778f8: 6e 4f                        	ldr	r7, [pc, #440]
+   778fa: 30 00                        	movs	r0, r6
+   778fc: 96 6b                        	ldr	r6, [r2, #56]
+   778fe: 2c 00                        	movs	r4, r5
+   77900: 8a 6b                        	ldr	r2, [r1, #56]
+   77902: 2c 00                        	movs	r4, r5
+   77904: f2 87                        	strh	r2, [r6, #62]
+   77906: 2c 00                        	movs	r4, r5
+   77908: e2 8d                        	ldrh	r2, [r4, #46]
+   7790a: 2c 00                        	movs	r4, r5
+   7790c: 3e 6b                        	ldr	r6, [r7, #48]
+   7790e: 2c 00                        	movs	r4, r5
+   77910: a6 87                        	strh	r6, [r4, #60]
+   77912: 2c 00                        	movs	r4, r5
+   77914: 84 8d                        	ldrh	r4, [r0, #44]
+   77916: 2c 00                        	movs	r4, r5
+   77918: e8 4d                        	ldr	r5, [pc, #928]
+   7791a: 30 00                        	movs	r0, r6

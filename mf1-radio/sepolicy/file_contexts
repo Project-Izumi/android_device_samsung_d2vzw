@@ -1,0 +1,3 @@
+/(vendor|system/vendor)/bin/qmiproxy       u:object_r:mf1_qmiproxy_exec:s0
+/(vendor|system/vendor)/bin/ds_fmc_appd     u:object_r:mf1_data_client_exec:s0
+/(vendor|system/vendor)/bin/radish          u:object_r:mf1_data_client_exec:s0

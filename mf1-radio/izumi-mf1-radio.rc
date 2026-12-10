@@ -1,0 +1,51 @@
+# Copyright 2026 Project Izumi
+# SPDX-License-Identifier: Apache-2.0
+# Keep MF1 QMI dependencies private to the radio processes. The Android 11
+# platform libraries and HIDL radio bridge remain source-built.
+service ril-daemon /vendor/bin/hw/rild -l /vendor/lib/mf1/libril-qc-qmi-1.so -- -d /dev/smd0
+    class main
+    user radio
+    group radio cache inet misc audio log readproc wakelock
+    capabilities BLOCK_SUSPEND NET_ADMIN NET_RAW
+    setenv LD_LIBRARY_PATH /vendor/lib/mf1:/vendor/lib:/system/lib
+
+service rmt_storage /vendor/bin/rmt_storage
+    override
+    class core
+    user root
+    group system
+    setenv LD_LIBRARY_PATH /vendor/lib/mf1:/vendor/lib:/system/lib
+
+service qmuxd /vendor/bin/qmuxd
+    override
+    class main
+    user radio
+    group radio audio bluetooth gps log
+    setenv LD_LIBRARY_PATH /vendor/lib/mf1:/vendor/lib:/system/lib
+
+service qmiproxy /vendor/bin/qmiproxy
+    class main
+    user radio
+    group radio
+    setenv LD_LIBRARY_PATH /vendor/lib/mf1:/vendor/lib:/system/lib
+
+service netmgrd /vendor/bin/netmgrd
+    class main
+    user root
+    group radio inet
+    capabilities NET_ADMIN NET_RAW
+    disabled
+    setenv LD_LIBRARY_PATH /vendor/lib/mf1:/vendor/lib:/system/lib
+
+on property:ro.use_data_netmgrd=true
+    start netmgrd
+
+# Optional legacy FMC service retains its existing explicit activation trigger.
+service ds_fmc_appd /vendor/bin/ds_fmc_appd -p rmnet0 -D
+    override
+    class late_start
+    user radio
+    group radio wifi inet
+    disabled
+    oneshot
+    setenv LD_LIBRARY_PATH /vendor/lib/mf1:/vendor/lib:/system/lib

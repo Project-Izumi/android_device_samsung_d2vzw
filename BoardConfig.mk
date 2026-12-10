@@ -28,3 +28,9 @@
 
 # Assert
 TARGET_OTA_ASSERT_DEVICE := d2vzw
+
+ifeq ($(IZUMI_USE_MF1_RADIO),true)
+TARGET_PROVIDES_RILD_INIT_RC := true
+DEVICE_MANIFEST_FILE += device/samsung/d2vzw/mf1-radio/manifest.xml
+BOARD_VENDOR_SEPOLICY_DIRS += device/samsung/d2vzw/mf1-radio/sepolicy
+endif

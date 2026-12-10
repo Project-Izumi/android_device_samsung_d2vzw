@@ -6,6 +6,7 @@ KASUMI_BUILD_TYPE := vanilla
 KASUMI_SHIP_LAWNCHAIR := false
 KASUMI_SHIP_ADAWAY := false
 WITH_SU := false
+IZUMI_USE_MF1_RADIO := true
 # Enable inherited Lineage kernel/Soong integration for the Izumi product name.
 LINEAGE_BUILD := d2vzw
 TARGET_SCREEN_WIDTH := 720
@@ -15,6 +16,7 @@ TARGET_BOOT_ANIMATION_RES := 720
 $(call inherit-product, vendor/izumi/config/common.mk)
 $(call inherit-product, vendor/kasumi/config/common_full_phone.mk)
 $(call inherit-product, device/samsung/d2vzw/full_d2vzw.mk)
+$(call inherit-product, device/samsung/d2vzw/mf1-radio/radio.mk)
 
 # Explicit inclusion: Kasumi's gapps/aurora switches do not bundle microG.
 # Modules come from the pinned lineageos4microg vendor/partner_gms tree.

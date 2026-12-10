@@ -1,0 +1,18 @@
+// SPDX-License-Identifier: Apache-2.0
+cc_library_shared {
+    name: "libmf1par",
+    host_supported: true,
+    srcs: ["ParcelCompat.cpp", "LegacyUtf.c"],
+    shared_libs: ["libbinder", "libutils"],
+    export_include_dirs: ["."],
+    cflags: ["-Wall", "-Wextra", "-Werror"],
+}
+
+cc_test {
+    name: "izumi_mf1_parcel_test",
+    host_supported: true,
+    srcs: ["ParcelCompatTest.cpp"],
+    shared_libs: ["libmf1par", "libbinder", "libutils"],
+    cflags: ["-Wall", "-Wextra", "-Werror"],
+    test_suites: ["general-tests"],
+}
