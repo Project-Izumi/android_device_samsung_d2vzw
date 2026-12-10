@@ -2,6 +2,8 @@
 # SPDX-License-Identifier: Apache-2.0
 # Bring-up product; hardware compatibility work remains in the common trees.
 TARGET_FACE_UNLOCK_SUPPORTED := false
+# Adreno 225 exposes OpenGL ES 2; requesting GLES 3 blur aborts SurfaceFlinger.
+TARGET_DISABLE_BACKGROUND_BLUR := true
 KASUMI_BUILD_TYPE := vanilla
 KASUMI_SHIP_LAWNCHAIR := false
 KASUMI_SHIP_ADAWAY := false
@@ -34,3 +36,9 @@ PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
 # Do not spoof a stock firmware fingerprint or raise PLATFORM_SECURITY_PATCH.
 # Startup audio defaults to enabled in native bootanimation; do not overwrite
 # persist.sys.bootanim.play_sound at boot, so the user's preference survives.
+
+# Bring-up USB transport is available before SystemUI on debug builds.
+# Keep ro.adb.secure=1: host authentication is still required.
+ifneq ($(filter userdebug eng,$(TARGET_BUILD_VARIANT)),)
+PRODUCT_SYSTEM_DEFAULT_PROPERTIES += persist.sys.usb.config=adb
+endif
