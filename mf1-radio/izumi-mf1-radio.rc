@@ -9,12 +9,12 @@ service ril-daemon /vendor/bin/hw/rild -l /vendor/lib/mf1/libril-qc-qmi-1.so -- 
     capabilities BLOCK_SUSPEND NET_ADMIN NET_RAW
     setenv LD_LIBRARY_PATH /vendor/lib/mf1:/vendor/lib:/system/lib
 
+# Established d2/deb UIO daemon; use common QMI libraries, not the MF1 private set.
 service rmt_storage /vendor/bin/rmt_storage
     override
     class core
     user root
     group system
-    setenv LD_LIBRARY_PATH /vendor/lib/mf1:/vendor/lib:/system/lib
 
 service qmuxd /vendor/bin/qmuxd
     override

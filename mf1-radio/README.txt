@@ -10,7 +10,11 @@ libril accepts versions >= 6 and exposes its Android radio HIDL 1.1 service.
 Use that bridge and its rild, not MF1's pre-HIDL stock libril/rild executables.
 Preserve d2vzw's existing NV/RUIM subscription options; do not reset provisioning.
 
-Twenty-two MF1 radio files are selected as a dependency cohort. Their QMI
+Twenty-two MF1 radio files are archived; 21 are selected for installation.
+The stock rmt_storage is replaced by the established d2/deb-mob30x UIO daemon
+(upstream commit 5e518461e894dfe2444f112ad8321c0f2c473f4d), avoiding /dev/mem.
+It uses the common d2 QMI libraries and has no MF1 LD_LIBRARY_PATH override.
+The selected MF1 QMI
 libraries live under /vendor/lib/mf1, with LD_LIBRARY_PATH set only for their
 radio processes. This avoids replacing the libraries used by the existing
 audio/GNSS stack. Shared QMUX behavior still requires device testing.

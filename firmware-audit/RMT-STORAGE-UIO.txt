@@ -1,0 +1,42 @@
+LineageOS 14.1 remote-storage precedent and Izumi MF1 selection
+============================================================
+
+TheMuppets/proprietary_vendor_samsung commit
+5e518461e894dfe2444f112ad8321c0f2c473f4d (Paul Keith, 2016-10-08)
+replaced d2's stock rmt_storage with the deb-mob30x binary. The commit states
+that this removes the old SELinux workarounds and legacy mmap requirement.
+https://github.com/TheMuppets/proprietary_vendor_samsung/commit/5e518461e894dfe2444f112ad8321c0f2c473f4d
+
+The replacement remains in the common d2 vendor tree used for Izumi:
+SHA-256 08a782a682da423ca0ce78882185a4d337517cb7a7cd75c6d21c41248177f7f5
+27836 bytes. It discovers /dev/uio%d and /sys/class/uio/uio%d; the /dev/mem
+path found in stock MF1 is absent. It uses the common d2 QMI libraries rather
+than the separate MF1 process library directory.
+
+The matching d2 kernel already enables CONFIG_UIO_MSM_SHAREDMEM. Its eMMC
+initialization registers msm_device_uio_rmtfs with a named "rmtfs" resource at
+0x8fb00000 of size 0x300000. drivers/uio/msm_sharedmem.c exports this resource;
+drivers/uio/uio.c bounds mapping size to that resource. The selected daemon
+therefore does not need the former SYS_RAWIO permission or a /dev/mem allow.
+
+Historical policy references inspected:
+- LineageOS/android_device_qcom_sepolicy cm-14.1:
+  fb88e713de861bdc270f47dd1998c2ecdac0d0e4
+- LineageOS/android_system_sepolicy cm-14.1:
+  83840c7f863cd30bd0df3c6db3701e39eee2a097
+The platform policy had debug-build rmt_placeholder exceptions for legacy
+raw-memory access. The d2 vendor replacement provides the preferable precedent;
+Izumi does not restore those old exceptions.
+
+Izumi archives the 22 extracted MF1 files for provenance but installs only 21.
+The unused stock MF1 rmt_storage is not copied into an image. The established
+UIO binary is installed as /vendor/bin/rmt_storage, with the matching common
+QMI dependencies. No modem, bootloader, EFS or NV image is installed by this
+selection. Owner's LE6 unlocked bootloader and MF1 modem remain the baseline.
+
+Static audit: no unresolved strong imports, including requested libc symbol
+versions, in the new daemon. One indirect platform library (libdl_android) had
+not yet been built at audit time. Full linking and MF1 modem behavior remain
+hardware-validation items; symbol availability is not ABI or radio proof.
+
+Reproduce the static audit with tools/audit_rmt_storage.py in the Izumi workspace.
