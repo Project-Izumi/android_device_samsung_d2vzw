@@ -37,3 +37,7 @@ TARGET_PROVIDES_RILD_INIT_RC := true
 DEVICE_MANIFEST_FILE += device/samsung/d2vzw/mf1-radio/manifest.xml
 BOARD_VENDOR_SEPOLICY_DIRS += device/samsung/d2vzw/mf1-radio/sepolicy
 endif
+
+# Fit Android 11 ramdisks in the measured 10 MiB boot/recovery partitions.
+# Kernel CONFIG_RD_XZ is enabled; separate TWRP uses its own LZMA configuration.
+BOARD_RAMDISK_USE_XZ := true
