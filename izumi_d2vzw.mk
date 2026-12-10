@@ -12,6 +12,7 @@ TARGET_SCREEN_WIDTH := 720
 TARGET_SCREEN_HEIGHT := 1280
 TARGET_BOOT_ANIMATION_RES := 720
 
+$(call inherit-product, vendor/izumi/config/common.mk)
 $(call inherit-product, vendor/kasumi/config/common_full_phone.mk)
 $(call inherit-product, device/samsung/d2vzw/full_d2vzw.mk)
 
