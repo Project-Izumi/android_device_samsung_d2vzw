@@ -6,6 +6,8 @@ KASUMI_BUILD_TYPE := vanilla
 KASUMI_SHIP_LAWNCHAIR := false
 KASUMI_SHIP_ADAWAY := false
 WITH_SU := false
+# Enable inherited Lineage kernel/Soong integration for the Izumi product name.
+LINEAGE_BUILD := d2vzw
 TARGET_SCREEN_WIDTH := 720
 TARGET_SCREEN_HEIGHT := 1280
 TARGET_BOOT_ANIMATION_RES := 720
