@@ -35,8 +35,9 @@ QMI dependencies. No modem, bootloader, EFS or NV image is installed by this
 selection. Owner's LE6 unlocked bootloader and MF1 modem remain the baseline.
 
 Static audit: no unresolved strong imports, including requested libc symbol
-versions, in the new daemon. One indirect platform library (libdl_android) had
-not yet been built at audit time. Full linking and MF1 modem behavior remain
-hardware-validation items; symbol availability is not ABI or radio proof.
+versions, in the new daemon. Every dependency is present after including the
+Android runtime APEX libdl_android.so. The product staging directory contains
+the exact UIO daemon hash recorded above. Dynamic loading and MF1 modem behavior
+remain hardware-validation items; symbol availability is not ABI or radio proof.
 
 Reproduce the static audit with tools/audit_rmt_storage.py in the Izumi workspace.
