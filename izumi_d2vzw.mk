@@ -13,6 +13,10 @@ TARGET_BOOT_ANIMATION_RES := 720
 $(call inherit-product, vendor/kasumi/config/common_full_phone.mk)
 $(call inherit-product, device/samsung/d2vzw/full_d2vzw.mk)
 
+# Explicit inclusion: Kasumi's gapps/aurora switches do not bundle microG.
+# Modules come from the pinned lineageos4microg vendor/partner_gms tree.
+PRODUCT_PACKAGES += GmsCore GsfProxy FakeStore
+
 PRODUCT_NAME := izumi_d2vzw
 PRODUCT_DEVICE := d2vzw
 PRODUCT_BRAND := samsung
