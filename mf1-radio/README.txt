@@ -9,6 +9,13 @@ The MF1 QCRIL plugin advertises RIL version 7. The source-built LineageOS 18.1
 libril accepts versions >= 6 and exposes its Android radio HIDL 1.1 service.
 Use that bridge and its rild, not MF1's pre-HIDL stock libril/rild executables.
 Preserve d2vzw's existing NV/RUIM subscription options; do not reset provisioning.
+The owner reports the stock ICS/4.1.x SVLTE arrangement as SIM-backed LTE data
+with CDMA femtocell voice/SMS, using the femtocell when available. This is an
+explicit compatibility requirement, not yet verified on Izumi. The current
+product retains ro.ril.svdo=true, lteOnCdmaDevice=1,
+ril.subscription.types=NV,RUIM, default RUIM subscription selection, and SIM
+IMSI use. Do not collapse this configuration to a single subscription or
+rewrite modem NV while diagnosing it.
 
 Twenty-two MF1 radio files are archived; 21 are selected for installation.
 The stock rmt_storage is replaced by the established d2/deb-mob30x UIO daemon
