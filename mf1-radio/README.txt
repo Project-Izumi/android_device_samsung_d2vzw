@@ -14,10 +14,13 @@ Twenty-two MF1 radio files are archived; 21 are selected for installation.
 The stock rmt_storage is replaced by the established d2/deb-mob30x UIO daemon
 (upstream commit 5e518461e894dfe2444f112ad8321c0f2c473f4d), avoiding /dev/mem.
 It uses the common d2 QMI libraries and has no MF1 LD_LIBRARY_PATH override.
-The selected MF1 QMI
-libraries live under /vendor/lib/mf1, with LD_LIBRARY_PATH set only for their
-radio processes. This avoids replacing the libraries used by the existing
-audio/GNSS stack. Shared QMUX behavior still requires device testing.
+The selected MF1 QMI libraries live under /vendor/lib/mf1. Android 11's
+vendor linker namespace does not search subdirectories through LD_LIBRARY_PATH
+alone, so Project-Izumi/android_system_linkerconfig adds this directory to the
+vendor namespace only when ro.izumi.radio.mf1=true. The product sets that
+property; the namespace's existing /vendor permitted path still bounds access.
+This avoids replacing the libraries used by the existing audio/GNSS stack.
+Shared QMUX behavior still requires device testing.
 The exact vendor archive and per-file hashes are in
 vendor/samsung/d2vzw/mf1/provenance.json. Twenty-one files are byte-identical to
 MF1. Only libril-qc-qmi-1.so is adapted, using patchelf:
