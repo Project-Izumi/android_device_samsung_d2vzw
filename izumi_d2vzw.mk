@@ -45,3 +45,8 @@ PRODUCT_SYSTEM_DEFAULT_PROPERTIES += persist.sys.usb.config=adb
 PRODUCT_COPY_FILES += \
     device/samsung/d2vzw/init.izumi-debug.rc:system/etc/init/init.izumi-debug.rc
 endif
+
+# HWC2On1 exposes unreliable HWC1 retire fences as present fences. Fix8
+# showed permanent present-fence backpressure with two animation buffers queued.
+# Keep acquire/release fence synchronization; avoid skipping all new frames.
+PRODUCT_SYSTEM_DEFAULT_PROPERTIES += debug.sf.disable_backpressure=1
