@@ -50,3 +50,6 @@ endif
 # showed permanent present-fence backpressure with two animation buffers queued.
 # Keep acquire/release fence synchronization; avoid skipping all new frames.
 PRODUCT_SYSTEM_DEFAULT_PROPERTIES += debug.sf.disable_backpressure=1
+
+# Linux 3.4 early-suspend requires an explicit resume before framebuffer unblank.
+PRODUCT_SYSTEM_DEFAULT_PROPERTIES += ro.izumi.legacy_early_suspend=true
