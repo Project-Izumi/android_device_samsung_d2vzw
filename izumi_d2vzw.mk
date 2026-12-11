@@ -41,4 +41,7 @@ PRODUCT_SYSTEM_DEFAULT_PROPERTIES += \
 # Keep ro.adb.secure=1: host authentication is still required.
 ifneq ($(filter userdebug eng,$(TARGET_BUILD_VARIANT)),)
 PRODUCT_SYSTEM_DEFAULT_PROPERTIES += persist.sys.usb.config=adb
+# Temporary authenticated ADB root for pre-SystemUI diagnosis. Not app root.
+PRODUCT_COPY_FILES += \
+    device/samsung/d2vzw/init.izumi-debug.rc:system/etc/init/init.izumi-debug.rc
 endif

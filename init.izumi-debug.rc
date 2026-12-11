@@ -1,0 +1,6 @@
+# Copyright 2026 Project Izumi
+# SPDX-License-Identifier: Apache-2.0
+# Debug products only. Run before USB starts; retain ADB host authentication.
+# adb unroot drops privileges until reboot; remove this file for release builds.
+on early-init && property:ro.debuggable=1
+    setprop service.adb.root 1
